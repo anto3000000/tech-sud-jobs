@@ -334,33 +334,54 @@ _SENT_SPLIT = re.compile(r"(?<=[.!?…])\s+|\n+")
 _HEADING = re.compile(r"^[^.!?]{0,60}:$")
 
 
-def _sent_key(s):
-    s = unicodedata.normalize("NFKD", s.lower())
-    return re.sub(r"[^a-z0-9]+", "", s)
+def _words(s):
+    s = unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()
+    return re.findall(r"[a-z0-9]+", s)
+
+
+def _shingles(words, n=5):
+    return {" ".join(words[i:i + n]) for i in range(max(1, len(words) - n + 1))}
 
 
 def strip_company_boilerplate(jobs):
     """Large employers prepend the same employer-brand intro to every posting
     (Airbus: "Envie de déployer vos ailes ?…"), so every card showed the same
-    excerpt. A sentence found in 3+ of a company's postings is boilerplate
-    (one employer can run several templates: internships vs CDI): rebuild the card excerpt from what's left. The full
-    description on the offer page is untouched."""
+    excerpt. Rebuild the card excerpt without the boilerplate; the full
+    description on the offer page is untouched.
+
+    Matching is on 5-word shingles, not whole sentences: the same intro comes
+    back with small edits (nbsp, a line break merging two sentences, one
+    reworded clause). A shingle seen in 2+ of a company's distinct postings is
+    shared text (intros are often per team or per site, not company-wide),
+    and a sentence that is at least half shared text is boilerplate. Near-identical
+    postings (one role posted per city: "Développeur JAVA - VITROLLES /
+    AVIGNON / …") count once, or their whole body would look shared."""
     by_co = {}
     for j in jobs:
         if j.get("description"):
             by_co.setdefault(j.get("company_slug") or _slug(j.get("company")), []).append(j)
     for group in by_co.values():
-        if len(group) < 3:
-            continue
         split = []
-        counts = {}
+        families = []   # shingle set of the first posting of each distinct body
         for j in group:
             sents = [s.strip() for s in _SENT_SPLIT.split(j["description"]) if s.strip()]
-            split.append(sents)
-            for k in {_sent_key(s) for s in sents}:
+            sh = [_shingles(_words(s)) for s in sents]
+            split.append((sents, sh))
+            body = set().union(*sh)
+            for fam in families:
+                if len(body & fam) >= 0.8 * max(len(body), len(fam)):
+                    break
+            else:
+                families.append(set(body))
+        if len(families) < 2:
+            continue
+        counts = {}
+        for fam in families:
+            for k in fam:
                 counts[k] = counts.get(k, 0) + 1
-        for j, sents in zip(group, split):
-            kept = [s for s in sents if counts.get(_sent_key(s), 0) < 3]
+        for j, (sents, sh) in zip(group, split):
+            kept = [s for s, ks in zip(sents, sh)
+                    if sum(counts.get(k, 0) >= 2 for k in ks) < 0.5 * len(ks)]
             # drop orphan section labels ("Job Description:", "Votre mission :")
             while kept and _HEADING.match(kept[0]):
                 kept.pop(0)
