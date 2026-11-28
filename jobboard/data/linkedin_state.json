@@ -1,7 +1,7 @@
 {
-  "last_generated_date": "2026-11-27",
+  "last_generated_date": "2026-11-28",
   "bucket_last_used": {
-    "eng-13": "2026-11-21",
+    "eng-13": "2026-11-28",
     "eng-06": "2026-11-27",
     "eng-83": "2026-11-23",
     "eng-84": "2026-11-17",
@@ -23,11 +23,6 @@
     "scalian-developpeur-csharp-avignon-h-f-7cc781": "2026-11-17",
     "scalian-developpeur-java-avignon-h-f-7787b3": "2026-11-17",
     "cgi-tech-lead-api-f-h-1d7693": "2026-11-17",
-    "alten-industrialisation-et-adaptation-d-un-logiciel-embarque-stm32-h-f-5b0e56": "2026-11-13",
-    "cs-ingenieur-e-developpeur-se-scientifique-nucleaire-aix-en-provence-7046ea": "2026-11-13",
-    "cea-post-doc-developpement-de-methodes-d-analyse-des-radionucleides-a-b6c836": "2026-11-13",
-    "bpce-solutions-informatiques-developpeur-f-h-produit-souscriptions-dig-683825": "2026-11-13",
-    "exalt-pmo-bureau-detudes-electronique-h-f-aed1a5": "2026-11-13",
     "sopra-steria-business-analyst-aix-en-provence-f7c839": "2026-11-14",
     "mailinblack-data-et-ml-engineer-h-f-a4645f": "2026-11-14",
     "scalian-data-analyst-senior-f-h-844879": "2026-11-14",
@@ -98,7 +93,12 @@
     "thales-ingenieur-integration-systemes-embarques-f-h-842378": "2026-11-27",
     "thales-software-engineering-manager-f-h-bcc6f6": "2026-11-27",
     "schneider-electric-assistant-ingenieur-scrum-master-f-h-8e605d": "2026-11-27",
-    "groupe-sii-developpeur-cpp-java-f-h-380430": "2026-11-27"
+    "groupe-sii-developpeur-cpp-java-f-h-380430": "2026-11-27",
+    "bpce-solutions-informatiques-tech-lead-h-f-a54574": "2026-11-28",
+    "monext-developpeur-se-autorisation-f-h-7a36db": "2026-11-28",
+    "alten-ingenieur-developpement-cpp-integration-logicielle-avionique-h-f-4e3d01": "2026-11-28",
+    "cea-etude-et-developpement-de-nouvelles-fonctionnalites-pour-un-system-d88c42": "2026-11-28",
+    "cs-developpeur-back-java-transport-aix-en-provence-8e5880": "2026-11-28"
   },
   "last_published_date": "2026-11-27"
 }
