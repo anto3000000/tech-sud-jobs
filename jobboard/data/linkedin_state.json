@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-11-28",
+  "last_generated_date": "2026-11-29",
   "bucket_last_used": {
     "eng-13": "2026-11-28",
     "eng-06": "2026-11-27",
@@ -14,7 +14,7 @@
     "product-13": "2026-11-20",
     "tech-adjacent-13": "2026-11-22",
     "tech-adjacent-06": "2026-11-24",
-    "product-paca": "2026-11-06",
+    "product-paca": "2026-11-29",
     "tech-adjacent-paca": "2026-11-07",
     "tech-adjacent-83": "2026-11-09",
     "product-06": "2026-10-29"
@@ -23,11 +23,6 @@
     "scalian-developpeur-csharp-avignon-h-f-7cc781": "2026-11-17",
     "scalian-developpeur-java-avignon-h-f-7787b3": "2026-11-17",
     "cgi-tech-lead-api-f-h-1d7693": "2026-11-17",
-    "sopra-steria-business-analyst-aix-en-provence-f7c839": "2026-11-14",
-    "mailinblack-data-et-ml-engineer-h-f-a4645f": "2026-11-14",
-    "scalian-data-analyst-senior-f-h-844879": "2026-11-14",
-    "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-38b483": "2026-11-14",
-    "thales-deploiement-dune-application-web-base-sur-lia-et-llm-sur-un-ord-fc1177": "2026-11-14",
     "naval-group-fr-ingenieur-systemes-embarques-lutte-air-surface-a-logici-8ebb15": "2026-11-15",
     "naval-group-fr-ingenieur-systemes-embarques-detection-sous-marine-h-f-74f9cf": "2026-11-15",
     "sopra-steria-developpeur-se-d-applications-de-simulation-cpp-qt-defens-fab77d": "2026-11-15",
@@ -98,7 +93,12 @@
     "monext-developpeur-se-autorisation-f-h-7a36db": "2026-11-28",
     "alten-ingenieur-developpement-cpp-integration-logicielle-avionique-h-f-4e3d01": "2026-11-28",
     "cea-etude-et-developpement-de-nouvelles-fonctionnalites-pour-un-system-d88c42": "2026-11-28",
-    "cs-developpeur-back-java-transport-aix-en-provence-8e5880": "2026-11-28"
+    "cs-developpeur-back-java-transport-aix-en-provence-8e5880": "2026-11-28",
+    "ferchau-france-ux-ui-designer-h-f-0ef2f8": "2026-11-29",
+    "thales-product-manager-f2c22d": "2026-11-29",
+    "airbus-helicopters-logiciel-r-d-digitalcampus-senior-sap-product-manag-08fed3": "2026-11-29",
+    "lemlist-senior-product-manager-paris-or-remote-1e5340": "2026-11-29",
+    "airbus-helicopters-logiciel-r-d-aircraft-technical-services-product-ma-c4e36b": "2026-11-29"
   },
   "last_published_date": "2026-11-28"
 }
