@@ -1,9 +1,9 @@
 {
-  "last_generated_date": "2026-11-29",
+  "last_generated_date": "2026-11-30",
   "bucket_last_used": {
     "eng-13": "2026-11-28",
     "eng-06": "2026-11-27",
-    "eng-83": "2026-11-23",
+    "eng-83": "2026-11-30",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-11-26",
     "data-13": "2026-11-23",
@@ -23,11 +23,6 @@
     "scalian-developpeur-csharp-avignon-h-f-7cc781": "2026-11-17",
     "scalian-developpeur-java-avignon-h-f-7787b3": "2026-11-17",
     "cgi-tech-lead-api-f-h-1d7693": "2026-11-17",
-    "naval-group-fr-ingenieur-systemes-embarques-lutte-air-surface-a-logici-8ebb15": "2026-11-15",
-    "naval-group-fr-ingenieur-systemes-embarques-detection-sous-marine-h-f-74f9cf": "2026-11-15",
-    "sopra-steria-developpeur-se-d-applications-de-simulation-cpp-qt-defens-fab77d": "2026-11-15",
-    "sopra-steria-developpeur-se-fullstack-java-angular-aeroline-toulon-1b0ade": "2026-11-15",
-    "the-adecco-group-tech-lead-angular-f-h-9fab8e": "2026-11-15",
     "hiphen-data-processing-client-support-specialist-ebc030": "2026-11-16",
     "inrae-ingenieur-e-en-calcul-et-analyses-des-donnees-dimpact-du-changem-70be58": "2026-11-16",
     "scalian-administrateur-bases-de-donnees-dba-n2-h-f-17e248": "2026-11-16",
@@ -98,7 +93,12 @@
     "thales-product-manager-f2c22d": "2026-11-29",
     "airbus-helicopters-logiciel-r-d-digitalcampus-senior-sap-product-manag-08fed3": "2026-11-29",
     "lemlist-senior-product-manager-paris-or-remote-1e5340": "2026-11-29",
-    "airbus-helicopters-logiciel-r-d-aircraft-technical-services-product-ma-c4e36b": "2026-11-29"
+    "airbus-helicopters-logiciel-r-d-aircraft-technical-services-product-ma-c4e36b": "2026-11-29",
+    "capgemini-developpeuse-developpeur-java-6be6aa": "2026-11-30",
+    "naval-group-fr-developpeur-logiciel-sous-marin-h-f-6fc96a": "2026-11-30",
+    "naval-group-fr-concepteur-logiciel-embarque-ssi-h-f-9dbf13": "2026-11-30",
+    "sopra-steria-developpeur-se-logiciel-embarque-cpp-aeroline-toulon-841d76": "2026-11-30",
+    "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-b74bca": "2026-11-30"
   },
   "last_published_date": "2026-11-29"
 }
