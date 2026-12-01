@@ -17,8 +17,15 @@ echo "::group::WTTJ browse (layer 1)"
 python3 jobboard/sources/wttj.py
 echo "::endgroup::"
 
+echo "::group::WTTJ full-remote France (layer 1, best effort)"
+python3 jobboard/sources/wttj.py --remote-fr \
+  || echo "WTTJ remote-fr browse failed — keeping the previous file"
+echo "::endgroup::"
+
 echo "::group::WTTJ enrich (layer 1b)"
 python3 jobboard/sources/wttj_enrich.py --workers 10
+python3 jobboard/sources/wttj_enrich.py --workers 10 -i jobboard/data/wttj_remote_fr.json \
+  || echo "WTTJ remote-fr enrich failed — building with thin rows"
 echo "::endgroup::"
 
 echo "::group::France Travail (layer 1c, best effort — needs FT_CLIENT_ID/SECRET)"

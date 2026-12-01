@@ -159,9 +159,11 @@ def build_buckets(offers):
                 "geo_hashtags": [hashtag(c) for c in top_cities],
             }
 
-        # repli PACA : toujours dispo, sert de filet pour les catégories fines
+        # repli PACA : toujours dispo, sert de filet pour les catégories fines.
+        # Sans les offres "Remote" (full remote France, bureau souvent à Paris) :
+        # la carte dit "PACA".
         buckets[f"{cat}-paca"] = {
-            "offers": cat_offers, "category": cat, "dept": False,
+            "offers": [o for o in cat_offers if o["city"] != "Remote"], "category": cat, "dept": False,
             "geo_label": "PACA", "geo_hashtags": ["#PACA"],
         }
     return buckets

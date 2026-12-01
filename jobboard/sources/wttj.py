@@ -12,6 +12,7 @@ with the shared title classifier (WTTJ's own `profession` facet only covers
     python jobboard/sources/wttj.py --state "Occitanie"   # another region
     python jobboard/sources/wttj.py --keep-adjacent       # + IT support / tech sales
     python jobboard/sources/wttj.py -o jobboard/data/wttj_paca.json
+    python jobboard/sources/wttj.py --remote-fr           # full-remote France -> wttj_remote_fr.json
 
 Credentials live in WTTJ's public `/api/env` (browser search key, referer
 restricted). Refresh them with `--refresh-keys` if the run starts 403-ing.
@@ -37,6 +38,9 @@ REFERER = "https://www.welcometothejungle.com/"
 ENV_URL = "https://www.welcometothejungle.com/api/env"
 
 STATE_PACA = "Provence-Alpes-Cote d'Azur"   # exact Algolia facet value (ascii-folded)
+# Full-remote roles open from anywhere in France: workable from Marseille even
+# when the office is in Paris. Kept in a separate file so build.py can tag them.
+REMOTE_FR_FILTERS = [["offices.country_code:FR"], ["remote:fulltime"]]
 
 ATTRS = [
     "name", "slug", "reference", "objectID", "organization", "offices", "office",
@@ -75,14 +79,15 @@ def refresh_keys():
             env.get("PUBLIC_ALGOLIA_API_KEY_CLIENT", DEFAULT_API_KEY))
 
 
-def browse_state(state, app_id, api_key, page_size=1000, sleep=0.3, verbose=True):
-    """Pull every hit for one region via the cursor-based browse endpoint
-    (bypasses Algolia's 1000-result window)."""
+def browse_state(state, app_id, api_key, page_size=1000, sleep=0.3, verbose=True,
+                 facet_filters=None):
+    """Pull every hit for one region (or any `facet_filters`) via the
+    cursor-based browse endpoint (bypasses Algolia's 1000-result window)."""
     base = "https://%s-dsn.algolia.net/1/indexes/%s/browse" % (app_id, INDEX)
     payload = {
         "query": "",
         "hitsPerPage": page_size,
-        "facetFilters": [["offices.state:%s" % state]],
+        "facetFilters": facet_filters or [["offices.state:%s" % state]],
         "attributesToRetrieve": ATTRS,
         "attributesToHighlight": [],
     }
@@ -170,16 +175,17 @@ def normalize(hit, category):
     }
 
 
-def run(state, tech_only=True, keep_adjacent=True, app_id=None, api_key=None):
+def run(state, tech_only=True, keep_adjacent=True, app_id=None, api_key=None,
+        facet_filters=None):
     app_id = app_id or DEFAULT_APP_ID
     api_key = api_key or DEFAULT_API_KEY
     try:
-        raw = browse_state(state, app_id, api_key)
+        raw = browse_state(state, app_id, api_key, facet_filters=facet_filters)
     except urllib.error.HTTPError as e:
         if e.code in (400, 401, 403):
             print("  %s -> refreshing keys from /api/env ..." % e.code, file=sys.stderr)
             app_id, api_key = refresh_keys()
-            raw = browse_state(state, app_id, api_key)
+            raw = browse_state(state, app_id, api_key, facet_filters=facet_filters)
         else:
             raise
 
@@ -207,8 +213,11 @@ def run(state, tech_only=True, keep_adjacent=True, app_id=None, api_key=None):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("-o", "--output", default=os.path.join(ROOT, "jobboard", "data", "wttj_paca.json"))
+    ap.add_argument("-o", "--output", default=None,
+                    help="default: data/wttj_paca.json (data/wttj_remote_fr.json with --remote-fr)")
     ap.add_argument("--state", default=STATE_PACA, help="Algolia offices.state facet value")
+    ap.add_argument("--remote-fr", action="store_true",
+                    help="full-remote postings anywhere in France instead of one region")
     ap.add_argument("--all", action="store_true", help="keep every role, not just tech")
     ap.add_argument("--keep-adjacent", action="store_true", default=True)
     ap.add_argument("--no-adjacent", dest="keep_adjacent", action="store_false",
@@ -217,11 +226,19 @@ def main():
     ap.add_argument("--raw-out", help="also dump the untouched Algolia hits here")
     args = ap.parse_args()
 
+    if not args.output:
+        args.output = os.path.join(ROOT, "jobboard", "data",
+                                   "wttj_remote_fr.json" if args.remote_fr else "wttj_paca.json")
+    facet_filters = REMOTE_FR_FILTERS if args.remote_fr else None
+
     app_id, api_key = (refresh_keys() if args.refresh_keys else (DEFAULT_APP_ID, DEFAULT_API_KEY))
-    print("Browsing WTTJ index=%s state=%r ..." % (INDEX, args.state), file=sys.stderr)
+    print("Browsing WTTJ index=%s %s ..." % (
+        INDEX, "remote=fulltime country=FR" if args.remote_fr else "state=%r" % args.state),
+        file=sys.stderr)
 
     raw, jobs, kept_cat = run(args.state, tech_only=not args.all,
-                              keep_adjacent=args.keep_adjacent, app_id=app_id, api_key=api_key)
+                              keep_adjacent=args.keep_adjacent, app_id=app_id, api_key=api_key,
+                              facet_filters=facet_filters)
 
     os.makedirs(os.path.dirname(args.output), exist_ok=True)
     with open(args.output, "w", encoding="utf-8") as f:

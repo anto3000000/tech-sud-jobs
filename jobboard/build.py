@@ -5,6 +5,7 @@
 
 Inputs (whichever exist):
     jobboard/data/wttj_paca.json          Layer 1  (already normalized, tech-filtered)
+    jobboard/data/wttj_remote_fr.json     Layer 1  full-remote France (city "Remote", scope "remote-fr")
     jobboard/data/francetravail_paca.json Layer 1c (already normalized, tech-filtered)
     jobboard/data/ats_jobs.json           Layer 3  (fetch_jobs.py output, raw shape)
 
@@ -56,7 +57,7 @@ FOREIGN_RX = re.compile(
     r"berlin|munich|münchen|hamburg|frankfurt|cologne|amsterdam|rotterdam|"
     r"brussels|bruxelles|antwerp|milan|milano|rome|roma|turin|madrid|"
     r"new york|nyc|san francisco|sfo|seattle|austin|boston|chicago|denver|"
-    r"atlanta|miami|los angeles|toronto|montreal|vancouver|"
+    r"atlanta|miami|los angeles|toronto|montreal|vancouver|qu[eé]bec|"
     r"sydney|melbourne|singapore|bangalore|bengaluru|mumbai|hyderabad|tokyo|"
     r"warsaw|warszawa|krakow|kraków|prague|praha|bucharest|bucurești|sofia|"
     r"tallinn|vilnius|casablanca|tunis|cairo|dubai|tel aviv|bangkok|"
@@ -83,6 +84,11 @@ BARE_REMOTE_RX = re.compile(r"^\W*(remote|anywhere|worldwide|global)?\W*$", re.I
 # layout (title flagged "[TEST]" / "NE PAS POSTULER" — e.g. La Poste Groupe,
 # Sept. 2026). Drop these before they ever reach the feed.
 TEST_POSTING_RX = re.compile(r"\btest\b.{0,20}ne pas postuler|ne pas postuler.{0,20}\btest\b", re.I)
+
+
+# Recruitment firms post the same full-remote role for their clients; the client's
+# own posting (when it exists) is the one worth linking.
+REMOTE_FR_SKIP_COMPANIES = {"bluecoders"}
 
 
 def _is_test_posting(title):
@@ -299,7 +305,34 @@ def load_wttj():
         # with rule changes without a re-scrape — e.g. "Business Developer" -> None
         # (dropped), "Business Analyst" -> data. None rows are filtered in main().
         r["category"] = classify(r.get("title"), r.get("profession"), stack=r.get("stack"))
-    return rows
+    return rows + load_wttj_remote_fr({r.get("id") for r in rows})
+
+
+def load_wttj_remote_fr(paca_ids):
+    """Full-remote France postings (sources/wttj.py --remote-fr): open to
+    someone living in Marseille even when the office is in Paris. Shown as
+    city "Remote" and tagged `scope: remote-fr` so the PACA market stats
+    (history.py ledger, barometer) can leave them out. Core tech only — the
+    adjacent bucket (growth, CSM, SEO consulting) is mostly noise here."""
+    p = os.path.join(DATA, "wttj_remote_fr.json")
+    if not os.path.exists(p):
+        return []
+    out = []
+    for r in json.load(open(p, encoding="utf-8")):
+        if r.get("id") in paca_ids:          # already listed with its PACA office
+            continue
+        if _slug(r.get("company")) in REMOTE_FR_SKIP_COMPANIES:
+            continue
+        if _is_foreign(r.get("title")):      # "Freelance – Québec", "Remote - UK"
+            continue
+        r.setdefault("source", "wttj")
+        r["category"] = classify(r.get("title"), r.get("profession"), stack=r.get("stack"))
+        if r["category"] not in CORE:
+            continue
+        r.update(city="Remote", cities=[], department=None, region=None, remote="full remote",
+                 scope="remote-fr")
+        out.append(r)
+    return out
 
 
 def load_ft():

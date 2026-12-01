@@ -4534,16 +4534,17 @@ def wipe_html(dirpath, keep):
             os.remove(os.path.join(dirpath, fn))
 
 
-def patch_home_count(n):
+def patch_home_count(n, n_remote):
     """site/index.html is hand-written (not rendered here) but its "about" block and
     meta description quote the live offer count, so crawlers that don't run
-    the page's JS still see today's number. Rewrite just those two spots."""
+    the page's JS still see today's number. Rewrite just those spots."""
     p = os.path.join(SITE, "index.html")
     try:
         html = open(p, encoding="utf-8").read()
     except OSError:
         return
     new = re.sub(r'(<b id="heroCount">)\d+(</b>)', r"\g<1>%d\g<2>" % n, html)
+    new = re.sub(r'(<b id="remoteCount">)\d+(</b>)', r"\g<1>%d\g<2>" % n_remote, new)
     new = re.sub(r'(<meta name="description" content=")\d+( offres)', r"\g<1>%d\g<2>" % n, new)
     if new != html:
         with open(p, "w", encoding="utf-8") as fh:
@@ -4973,7 +4974,7 @@ def main():
         fh.write(render_about())
     with open(os.path.join(SITE, "methodologie.html"), "w", encoding="utf-8") as fh:
         fh.write(render_methodology(jobs, generated))
-    patch_home_count(len(jobs))
+    patch_home_count(len(jobs), sum(1 for j in jobs if j.get("city") == "Remote"))
     with open(os.path.join(SITE, "dashboard.html"), "w", encoding="utf-8") as fh:
         fh.write(render_dashboard(jobs, generated))
     with open(os.path.join(SITE, "404.html"), "w", encoding="utf-8") as fh:

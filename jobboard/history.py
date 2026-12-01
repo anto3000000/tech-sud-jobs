@@ -83,15 +83,31 @@ def _run(cmd):
     return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True).stdout
 
 
+def _paca_jobs(jobs):
+    """The barometer measures the PACA market: leave out the full-remote France
+    postings build.py adds for PACA residents (scope "remote-fr")."""
+    return [j for j in jobs if j.get("scope") != "remote-fr"]
+
+
 def _snapshot_from_jobs(doc):
-    jobs = doc.get("jobs", [])
+    all_jobs = doc.get("jobs", [])
+    jobs = _paca_jobs(all_jobs)
     by_hub = collections.Counter(_bucket_hub(j.get("city")) for j in jobs)
     by_city = collections.Counter(j.get("city") for j in jobs if j.get("city"))
+    if len(jobs) == len(all_jobs):     # older snapshots: trust the feed header
+        return {
+            "count": doc.get("count", len(jobs)),
+            "new_count": doc.get("new_count"),
+            "by_category": doc.get("by_category", {}),
+            "by_source": doc.get("by_source", {}),
+            "by_hub": dict(by_hub),
+            "by_city": dict(by_city),
+        }
     return {
-        "count": doc.get("count", len(jobs)),
-        "new_count": doc.get("new_count"),
-        "by_category": doc.get("by_category", {}),
-        "by_source": doc.get("by_source", {}),
+        "count": len(jobs),
+        "new_count": sum(1 for j in jobs if j.get("is_new")),
+        "by_category": dict(collections.Counter(j.get("category") for j in jobs)),
+        "by_source": dict(collections.Counter(j.get("source") for j in jobs)),
         "by_hub": dict(by_hub),
         "by_city": dict(by_city),
     }
@@ -150,7 +166,7 @@ def cmd_record(_args):
     rows.sort(key=lambda r: r["date"])
     _write_history(rows)
     ledger = _load_ledger()
-    _ledger_merge(ledger, doc.get("jobs", []), date)
+    _ledger_merge(ledger, _paca_jobs(doc.get("jobs", [])), date)
     _write_ledger(ledger, date)
     print("recorded %s: %d offers live (%s new), ledger %d offers"
           % (date, row["count"], row["new_count"], len(ledger)))
@@ -268,7 +284,7 @@ def cmd_ledger(_args):
         except (subprocess.CalledProcessError, ValueError):
             continue
         last = (doc.get("generated_at") or iso_date)[:10]
-        _ledger_merge(ledger, doc.get("jobs", []), last)
+        _ledger_merge(ledger, _paca_jobs(doc.get("jobs", [])), last)
         if (i + 1) % 20 == 0:
             print("  ...%d/%d commits (%s)" % (i + 1, len(commits), last), file=sys.stderr)
     # the working-tree feed may be newer than the last commit
@@ -277,7 +293,7 @@ def cmd_ledger(_args):
         with open(path, encoding="utf-8") as f:
             doc = json.load(f)
         last = (doc.get("generated_at") or last)[:10]
-        _ledger_merge(ledger, doc.get("jobs", []), last)
+        _ledger_merge(ledger, _paca_jobs(doc.get("jobs", [])), last)
     _write_ledger(ledger, last)
     print("wrote %d offers to %s" % (len(ledger), LEDGER_PATH), file=sys.stderr)
 
