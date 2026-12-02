@@ -1,4 +1,64 @@
 {
+"360learning-analytics-engineer-9f8e7e": {
+"category": "data",
+"city": "Remote",
+"company": "360Learning",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Analytics Engineer"
+},
+"360learning-product-designer-311315": {
+"category": "design",
+"city": "Remote",
+"company": "360Learning",
+"expired_at": null,
+"facet_slug": "design",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Designer"
+},
+"360learning-product-manager-d05c4b": {
+"category": "product",
+"city": "Remote",
+"company": "360Learning",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Manager"
+},
+"360learning-senior-devsecops-engineer-352989": {
+"category": "devops",
+"city": "Remote",
+"company": "360Learning",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior DevSecOps Engineer"
+},
+"360learning-software-engineer-007691": {
+"category": "eng",
+"city": "Remote",
+"company": "360Learning",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer"
+},
+"360learning-technical-lead-engineering-e1794d": {
+"category": "eng",
+"city": "Remote",
+"company": "360Learning",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Technical Lead Engineering"
+},
 "abb-france-ingenieur-technicien-support-h-f-58ebd4": {
 "category": "tech-adjacent",
 "city": "Marseille",
@@ -2019,6 +2079,26 @@
 "last_seen": "2026-11-06",
 "title": "Software Engineer Internship (6 months from feb/march 2027)"
 },
+"alma-senior-software-engineer-e-commerce-php-993e4f": {
+"category": "eng",
+"city": "Remote",
+"company": "Alma",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Software Engineer - E-commerce (PHP)"
+},
+"alma-software-backend-engineer-senior-confirmed-paris-or-remote-france-775048": {
+"category": "eng",
+"city": "Remote",
+"company": "Alma",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Backend Engineer - Senior / Confirmed (Paris or Remote France)"
+},
 "alten-architecte-fonctionnel-data-environnement-plm-4f40b8": {
 "category": "data",
 "city": "Vitrolles",
@@ -2133,11 +2213,21 @@
 "category": "eng",
 "city": "Aix-en-Provence",
 "company": "Alten",
-"expired_at": null,
+"expired_at": "2026-12-02",
 "facet_slug": "eng-aix-en-provence",
 "first_seen": "2026-10-09",
 "last_seen": "2026-12-02",
 "title": "Developpeur JAVA / Architect JAVA"
+},
+"alten-developpeur-java-experimente-49bf7b": {
+"category": "eng",
+"city": "Aix-en-Provence",
+"company": "Alten",
+"expired_at": null,
+"facet_slug": "eng-aix-en-provence",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeur JAVA - Expérimenté"
 },
 "alten-developpeur-java-h-f-spring-boot-quarkus-e85921": {
 "category": "eng",
@@ -2559,6 +2649,16 @@
 "last_seen": "2026-09-22",
 "title": "Tech Lead Java SpringBoot - Secteur militaire"
 },
+"althea-ai-software-engineer-690f84": {
+"category": "data",
+"city": "Remote",
+"company": "Althéa",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "AI/Software Engineer"
+},
 "amazon-dceo-chief-engineer-data-center-engineering-operations-1be885": {
 "category": "data",
 "city": "Provence-Alpes-Côte d'Azur",
@@ -2608,6 +2708,26 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-09-22",
 "title": "EAU - Ingénieur études hydrogéologie à Aubagne (H/F) - ANT 197"
+},
+"aphp-direction-de-la-recherche-clinique-et-de-l-innovation-drci-biosta-f3760d": {
+"category": "data",
+"city": "Remote",
+"company": "APHP - Direction de la Recherche Clinique et de l'Innovation (DRCI)",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Biostatisticien sénior/méthodologiste F/H"
+},
+"aphp-direction-de-la-recherche-clinique-et-de-l-innovation-drci-data-m-b0c0b9": {
+"category": "data",
+"city": "Remote",
+"company": "APHP - Direction de la Recherche Clinique et de l'Innovation (DRCI)",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "data manager F/H"
 },
 "aroma-zone-traffic-manager-paid-social-junior-f-h-21009e": {
 "category": "tech-adjacent",
@@ -2788,6 +2908,16 @@
 "first_seen": "2026-10-14",
 "last_seen": "2026-11-15",
 "title": "Technicien IT H/F"
+},
+"atos-administrateur-reseaux-h-f-af3333": {
+"category": "devops",
+"city": "Remote",
+"company": "Atos",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Administrateur Réseaux (H/F)"
 },
 "atos-administrateur-systeme-devops-h-f-fe63f2": {
 "category": "eng",
@@ -3188,6 +3318,16 @@
 "first_seen": "2026-11-27",
 "last_seen": "2026-12-02",
 "title": "Développeur Full Stack Java H/F"
+},
+"atos-developpeur-fullstack-h-f-f71cb4": {
+"category": "eng",
+"city": "Remote",
+"company": "Atos",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeur FullStack H/F"
 },
 "atos-developpeur-java-confirme-f-h-16ca29": {
 "category": "eng",
@@ -3659,6 +3799,26 @@
 "last_seen": "2026-09-09",
 "title": "Testeur QA (F/H)"
 },
+"atyos-architecte-cloud-aws-8e4cb2": {
+"category": "architecte",
+"city": "Remote",
+"company": "Atyos",
+"expired_at": null,
+"facet_slug": "architecte",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Architecte Cloud AWS"
+},
+"atyos-practice-leader-genai-h-f-30e3ab": {
+"category": "data",
+"city": "Remote",
+"company": "Atyos",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Practice leader GenAI (H/F)"
+},
 "axa-ingenieur-data-et-modelisation-f-h-classe-6-nanterre-ou-marseille-1f9728": {
 "category": "data",
 "city": "Marseille",
@@ -3759,6 +3919,16 @@
 "last_seen": "2026-09-25",
 "title": "Référent FPGA F/H"
 },
+"basikon-developpeur-js-full-stack-senior-h-f-f321cb": {
+"category": "eng",
+"city": "Remote",
+"company": "Basikon",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeur JS Full-Stack Senior (H/F)"
+},
 "bdo-france-administrateur-systemes-et-reseaux-experimente-f-h-800749": {
 "category": "devops",
 "city": "Marseille",
@@ -3768,6 +3938,16 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-09-25",
 "title": "Administrateur systèmes et réseaux expérimenté - F/H"
+},
+"benefiz-data-analyst-senior-586808": {
+"category": "data",
+"city": "Remote",
+"company": "Benefiz",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Data Analyst senior"
 },
 "bertin-technologies-developpement-briques-traitement-du-signal-sur-fpg-efa504": {
 "category": "eng",
@@ -4369,6 +4549,26 @@
 "last_seen": "2026-12-02",
 "title": "Techlead API/Java - ESPACE CLIENT PARTICULIER &amp; EI"
 },
+"bsport-senior-fullstack-engineer-booking-team-35e5ef": {
+"category": "eng",
+"city": "Remote",
+"company": "Bsport",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Fullstack Engineer- Booking team"
+},
+"cafeyn-senior-front-end-developer-e3be8d": {
+"category": "eng",
+"city": "Remote",
+"company": "Cafeyn",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Front end developer"
+},
 "caisse-d-epargne-cote-d-azur-data-analyst-h-f-ae5e10": {
 "category": "data",
 "city": "Nice",
@@ -4718,6 +4918,16 @@
 "first_seen": "2026-09-18",
 "last_seen": "2026-12-02",
 "title": "Business Analyst Salesforce"
+},
+"capgemini-business-analyst-senior-transports-mobilites-f1e813": {
+"category": "data",
+"city": "Remote",
+"company": "Capgemini",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Business Analyst Senior Transports & Mobilités"
 },
 "capgemini-business-analyst-stage-6c9a4f": {
 "category": "data",
@@ -5169,6 +5379,16 @@
 "last_seen": "2026-12-02",
 "title": "Data Product Owner / Business Data Analyst"
 },
+"capgemini-developpement-en-intelligence-artificielle-acb1f9": {
+"category": "data",
+"city": "Remote",
+"company": "Capgemini",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développement en Intelligence Artificielle"
+},
 "capgemini-developpeuse-developpeur-angular-5ea848": {
 "category": "eng",
 "city": "Valbonne",
@@ -5268,6 +5488,16 @@
 "first_seen": "2026-11-30",
 "last_seen": "2026-12-02",
 "title": "Développeuse/Développeur Java"
+},
+"capgemini-developpeuse-developpeur-java-angular-stage-feb39d": {
+"category": "eng",
+"city": "Remote",
+"company": "Capgemini",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeuse / développeur Java Angular - Stage"
 },
 "capgemini-developpeuse-developpeur-java-stage-02724f": {
 "category": "eng",
@@ -5809,6 +6039,16 @@
 "last_seen": "2026-12-02",
 "title": "Tech Lead SAP BTP"
 },
+"captain-data-senior-software-engineer-typescript-apis-reverse-engineer-7b02f0": {
+"category": "eng",
+"city": "Remote",
+"company": "Captain Data",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Software Engineer (TypeScript) - APIs & Reverse Engineering"
+},
 "cba-informatique-administrateur-systemes-et-reseaux-sysops-h-f-27bf3d": {
 "category": "devops",
 "city": "Avignon",
@@ -5849,6 +6089,16 @@
 "last_seen": "2026-11-20",
 "title": "QA Manager (H/F)"
 },
+"cdiscount-account-developer-f-h-1f6214": {
+"category": "eng",
+"city": "Remote",
+"company": "Cdiscount",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "ACCOUNT DEVELOPER F/H"
+},
 "cea-de-l-angstrom-au-micron-un-modele-de-combustible-nucleaire-a-base-ca45d2": {
 "category": "data",
 "city": "Saint-Paul-lès-Durance",
@@ -5858,6 +6108,16 @@
 "first_seen": "2026-11-12",
 "last_seen": "2026-11-27",
 "title": "De l'Angström au micron : un modèle de combustible nucléaire à base de données atomistiques"
+},
+"cea-developpement-d-un-code-de-calcul-electromagnetique-dans-les-plasm-a0863e": {
+"category": "eng",
+"city": "Saint-Paul-lès-Durance",
+"company": "CEA",
+"expired_at": null,
+"facet_slug": "eng-saint-paul-les-durance",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développement d'un code de calcul électromagnétique dans les plasmas de fusion H/F"
 },
 "cea-developpement-d-un-conditionneur-integre-pour-capteurs-de-pression-6b657b": {
 "category": "eng",
@@ -7129,6 +7389,16 @@
 "last_seen": "2026-12-02",
 "title": "Tech Lead AI"
 },
+"cocoparks-ingenieur-e-mecanique-conception-industrialisation-de-produi-c3db59": {
+"category": "eng",
+"city": "Remote",
+"company": "Cocoparks",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Ingénieur(e) Mécanique : Conception & Industrialisation de produits IoT"
+},
 "commandement-de-la-cyberdefense-comcyber-administrateur-cybersecurite-8435ee": {
 "category": "cybersecurite",
 "city": "Toulon",
@@ -7548,6 +7818,16 @@
 "first_seen": "2026-09-17",
 "last_seen": "2026-12-02",
 "title": "Responsable Avant-vente Liaisons de données tactiques - Défense et Sécurité - Aix en Provence"
+},
+"cureety-senior-product-designer-us-515720": {
+"category": "design",
+"city": "Remote",
+"company": "Cureety",
+"expired_at": null,
+"facet_slug": "design",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Product Designer, US"
 },
 "cve-charge-de-gestion-documentaire-et-donnees-contractuelles-h-f-16c207": {
 "category": "data",
@@ -8009,6 +8289,46 @@
 "last_seen": "2026-09-25",
 "title": "Reconstruction par apprentissage IA d une programmation de machine-outil (F/H)"
 },
+"datadome-ai-engineer-5678b2": {
+"category": "data",
+"city": "Remote",
+"company": "DataDome",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "AI Engineer"
+},
+"datadome-cyber-security-analyst-f005d1": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "DataDome",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Cyber Security Analyst"
+},
+"datadome-senior-frontend-engineer-full-stack-growth-path-432811": {
+"category": "eng",
+"city": "Remote",
+"company": "DataDome",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Frontend Engineer (Full Stack growth path)"
+},
+"datadome-senior-security-engineer-7c784d": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "DataDome",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Security Engineer"
+},
 "deloitte-ou-alternance-consultant-e-electronique-micro-electronique-el-1e46e0": {
 "category": "eng",
 "city": "Sophia Antipolis",
@@ -8199,6 +8519,16 @@
 "last_seen": "2026-12-02",
 "title": "Account Growth Manager (Foodtech 🍔)"
 },
+"dobox-2-mois-game-dev-unity-jeux-musicaux-interactifs-7f9b75": {
+"category": "eng",
+"city": "Remote",
+"company": "Dobox",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "2 mois, Game dev Unity jeux musicaux interactifs"
+},
 "docaposte-chef-de-projet-infrastructure-alternance-f-h-f0e368": {
 "category": "tech-adjacent",
 "city": "Aix-en-Provence",
@@ -8309,6 +8639,26 @@
 "last_seen": "2026-11-30",
 "title": "Lead Dev / Développeur fullstack sénior F/H"
 },
+"dougs-senior-software-engineer-squad-portail-facturation-h-f-2afbad": {
+"category": "eng",
+"city": "Remote",
+"company": "Dougs",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Software Engineer - Squad Portail Facturation H/F"
+},
+"dougs-software-engineer-fullstack-squad-comptabilite-h-f-075bd1": {
+"category": "eng",
+"city": "Remote",
+"company": "Dougs",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer Fullstack - Squad Comptabilité H/F"
+},
 "drh-sirh-referent-paie-sirh-0b5554": {
 "category": "tech-adjacent",
 "city": "Aix-en-Provence",
@@ -8418,6 +8768,36 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-10-31",
 "title": "Data Analyst et Tracking H/F"
+},
+"elum-energy-developpeurse-python-django-oriente-devops-remote-6b7ee2": {
+"category": "devops",
+"city": "Remote",
+"company": "Elum Energy",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeur·se Python / Django orienté DevOps (remote)"
+},
+"enso-lead-platform-engineer-engineering-manager-cloud-infrastructure-c96638": {
+"category": "devops",
+"city": "Remote",
+"company": "ENSO",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Lead Platform Engineer / Engineering Manager (Cloud & Infrastructure)"
+},
+"enso-lead-software-engineer-ats-cdi-full-remote-49be63": {
+"category": "eng",
+"city": "Remote",
+"company": "ENSO",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Lead Software Engineer (ATS) - CDI (Full Remote)"
 },
 "ensol-customer-success-manager-relation-client-energie-solaire-residen-5eb475": {
 "category": "tech-adjacent",
@@ -8709,6 +9089,16 @@
 "last_seen": "2026-12-02",
 "title": "Ingénieur.e Robotique & Automatisation en stage"
 },
+"evaneos-full-stack-engineer-agentic-ai-4c1ef9": {
+"category": "data",
+"city": "Remote",
+"company": "Evaneos",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Full-stack Engineer (Agentic AI)"
+},
 "exalt-business-analyst-h-f-exalt-azur-59b477": {
 "category": "data",
 "city": "Valbonne",
@@ -8798,6 +9188,16 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-10-31",
 "title": "Développeur Java /Spring H/F @eXaltProvence"
+},
+"exalt-ingenieur-e-electronique-de-puissance-aeronautique-senior-8f9ac8": {
+"category": "eng",
+"city": "Remote",
+"company": "eXalt",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Ingénieur(e) Électronique de Puissance Aéronautique Senior"
 },
 "exalt-ingenieur-electronique-dessais-h-f-0b6c27": {
 "category": "eng",
@@ -9019,6 +9419,16 @@
 "last_seen": "2026-11-29",
 "title": "Technicien Intégration Systèmes Électriques et Électroniques Embarqués H/F."
 },
+"fabriq-ai-software-engineer-f-h-6277f2": {
+"category": "data",
+"city": "Remote",
+"company": "Fabriq",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "AI Software Engineer (F/H)"
+},
 "fasst-tech-lead-senior-f-h-1784c4": {
 "category": "eng",
 "city": "Marseille",
@@ -9108,6 +9518,36 @@
 "first_seen": "2026-11-26",
 "last_seen": "2026-12-02",
 "title": "UX/UI Designer (H/F)"
+},
+"filigran-senior-platform-engineer-d7fa27": {
+"category": "devops",
+"city": "Remote",
+"company": "Filigran",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Platform Engineer"
+},
+"filigran-senior-product-owner-opencrq-33497e": {
+"category": "product",
+"city": "Remote",
+"company": "Filigran",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Product Owner - OpenCRQ"
+},
+"filigran-senior-software-engineer-ai-native-engineering-xtm-foundation-20c7ff": {
+"category": "data",
+"city": "Remote",
+"company": "Filigran",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Software Engineer — AI-Native Engineering (XTM Foundation)"
 },
 "flying-eye-administrateur-infrastructure-securite-32ae46": {
 "category": "devops",
@@ -9208,6 +9648,36 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-12-02",
 "title": "Technicien Support Systèmes ou Réseaux"
+},
+"galadrim-ingenieur-e-ia-freelance-92d00e": {
+"category": "data",
+"city": "Remote",
+"company": "Galadrim",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Ingénieur(e) IA - Freelance"
+},
+"galadrim-software-engineer-freelance-8e334a": {
+"category": "eng",
+"city": "Remote",
+"company": "Galadrim",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer - Freelance"
+},
+"gatewatcher-full-stack-builder-ai-native-h-f-edd1b2": {
+"category": "eng",
+"city": "Remote",
+"company": "Gatewatcher",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Full Stack Builder - AI-native (H/F)"
 },
 "gojob-data-analyst-h-f-equipe-paie-facturation-169191": {
 "category": "data",
@@ -9348,6 +9818,26 @@
 "first_seen": "2026-11-06",
 "last_seen": "2026-12-02",
 "title": "Ingénieur Hardware (F/H) – Stage"
+},
+"greengo-developpeur-fullstack-senior-mid-2f509a": {
+"category": "eng",
+"city": "Remote",
+"company": "GreenGo",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeur Fullstack Senior/Mid"
+},
+"greengo-tech-lead-developpeur-fullstack-senior-mid-968d69": {
+"category": "eng",
+"city": "Remote",
+"company": "GreenGo",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Tech lead (Développeur Fullstack Senior/Mid)"
 },
 "groupe-lr-technologies-administrateur-systemes-devops-h-f-h-f-deb736": {
 "category": "devops",
@@ -10049,6 +10539,16 @@
 "last_seen": "2026-12-02",
 "title": "Product Builder - Expérience Digitale (DXP)"
 },
+"hiboo-systems-sas-senior-applied-ml-engineer-c105cb": {
+"category": "data",
+"city": "Remote",
+"company": "Hiboo Systems SAS",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Applied ML Engineer"
+},
 "highco-administrateur-base-de-donnees-azure-et-microsoft-fabrics-f-h-d81856": {
 "category": "data",
 "city": "Aix-en-Provence",
@@ -10169,6 +10669,16 @@
 "last_seen": "2026-09-28",
 "title": "Senior Product Manager (Juices, Conc. & Derivatives)"
 },
+"huwise-software-engineer-senior-46eb12": {
+"category": "eng",
+"city": "Remote",
+"company": "Huwise",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer senior"
+},
 "in-extenso-controleur-de-gestion-data-finance-h-f-cdd-9-mois-4fcd96": {
 "category": "data",
 "city": "Biot",
@@ -10178,6 +10688,26 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-09-26",
 "title": "Contrôleur de Gestion & Data Finance H/F - CDD 9 mois"
+},
+"inato-senior-ai-engineer-38a924": {
+"category": "data",
+"city": "Remote",
+"company": "Inato",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior AI Engineer"
+},
+"indy-software-engineer-developer-experience-eae7e6": {
+"category": "eng",
+"city": "Remote",
+"company": "Indy",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer - Developer Experience"
 },
 "inforca-developpeur-java-back-end-d136e2": {
 "category": "eng",
@@ -10208,6 +10738,56 @@
 "first_seen": "2026-09-26",
 "last_seen": "2026-10-02",
 "title": "Ingénieur(e) Commercial(e) IT F/H"
+},
+"inqom-head-of-data-ai-ops-58ab16": {
+"category": "data",
+"city": "Remote",
+"company": "Inqom",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Head of Data & AI Ops"
+},
+"inqom-product-manager-migrations-641225": {
+"category": "product",
+"city": "Remote",
+"company": "Inqom",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "🎯 Product Manager – Migrations"
+},
+"inqom-product-manager-modules-metier-fiscal-et-social-ac2e44": {
+"category": "product",
+"city": "Remote",
+"company": "Inqom",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "🎯 Product Manager – modules métier (fiscal et social)"
+},
+"inqom-product-manager-ventes-achats-paiements-inqom-gestion-aa2d25": {
+"category": "product",
+"city": "Remote",
+"company": "Inqom",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "🎯 Product Manager – Ventes, Achats & Paiements (Inqom Gestion)"
+},
+"inqom-senior-back-end-engineer-dotnet-90668f": {
+"category": "eng",
+"city": "Remote",
+"company": "Inqom",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Back-End Engineer (.net)"
 },
 "inrae-de-master-m2-phenotypage-a-haut-debit-des-varietes-de-ble-avec-d-f7aa61": {
 "category": "eng",
@@ -10319,6 +10899,26 @@
 "last_seen": "2026-12-02",
 "title": "Product Manager Billettique (H/F)"
 },
+"iraiser-data-platform-engineer-f-h-73c6cd": {
+"category": "data",
+"city": "Remote",
+"company": "iRaiser",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Data Platform Engineer F/H"
+},
+"isagri-dba-administrateur-de-donnees-h-f-598228": {
+"category": "data",
+"city": "Remote",
+"company": "ISAGRI",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "DBA / Administrateur de données (H/F)"
+},
 "isahit-compte-de-tests-backend-engineer-jed-3608-test-ff346d": {
 "category": "eng",
 "city": "Nice",
@@ -10328,6 +10928,16 @@
 "first_seen": "2026-10-13",
 "last_seen": "2026-12-02",
 "title": "Backend Engineer JED-3608 test"
+},
+"iwd-product-owner-6e42b8": {
+"category": "product",
+"city": "Remote",
+"company": "IWD",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Owner"
 },
 "job-link-group-product-owner-ai-lead-h-f-af7532": {
 "category": "product",
@@ -10348,6 +10958,106 @@
 "first_seen": "2026-11-25",
 "last_seen": "2026-12-02",
 "title": "Développeur Java Full Stack (H/F)"
+},
+"joko-ai-software-engineer-senior-staff-level-d4f7b3": {
+"category": "data",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "AI Software Engineer (senior/staff level)"
+},
+"joko-data-analyst-d817f1": {
+"category": "data",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Data Analyst"
+},
+"joko-growth-software-engineer-ccc270": {
+"category": "eng",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Growth Software Engineer"
+},
+"joko-lead-product-manager-ai-platform-6d8782": {
+"category": "data",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Lead Product Manager - AI Platform"
+},
+"joko-lead-product-manager-business-lines-187c5e": {
+"category": "product",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Lead Product Manager - Business Lines"
+},
+"joko-mobile-software-engineer-senior-staff-level-7ffc00": {
+"category": "eng",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Mobile Software Engineer (senior/staff level)"
+},
+"joko-platform-software-engineer-senior-staff-level-831858": {
+"category": "eng",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Platform Software Engineer (senior/staff level)"
+},
+"joko-product-designer-a48912": {
+"category": "design",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "design",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Designer"
+},
+"joko-software-engineer-intermediate-level-a876c3": {
+"category": "eng",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer (intermediate level)"
+},
+"joko-software-engineer-senior-staff-level-0befff": {
+"category": "eng",
+"city": "Remote",
+"company": "Joko",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer (senior/staff level)"
 },
 "keyrus-ai-engineer-h-f-nb-a714f9": {
 "category": "data",
@@ -10579,6 +11289,16 @@
 "last_seen": "2026-12-02",
 "title": "Technicien Systèmes & Réseaux – Support IT / Helpdesk (H/F) - Profil expatrié"
 },
+"kry-france-senior-software-engineer-h-f-c9ad69": {
+"category": "eng",
+"city": "Remote",
+"company": "Kry France",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Software Engineer (H/F)"
+},
 "la-bellenergie-backend-developer-h-f-fdebce": {
 "category": "eng",
 "city": "Toulon",
@@ -10718,6 +11438,16 @@
 "first_seen": "2026-10-28",
 "last_seen": "2026-12-02",
 "title": "Technicien Infrastructures Matériel Logiciel H/F"
+},
+"leetchi-security-engineer-f-h-f774c2": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "Leetchi",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Security Engineer (F/H)"
 },
 "lemlist-ai-growth-manager-ads-0415bf": {
 "category": "tech-adjacent",
@@ -10909,6 +11639,16 @@
 "last_seen": "2026-10-05",
 "title": "Tech Lead SAP BW (H/F)"
 },
+"link-consulting-technicien-electronique-h-f-93f202": {
+"category": "eng",
+"city": "Remote",
+"company": "Link Consulting",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Technicien Électronique (H/F)"
+},
 "linking-talents-conducteur-de-travaux-surete-electronique-h-f-ef3c00": {
 "category": "eng",
 "city": "Toulon",
@@ -11049,6 +11789,26 @@
 "last_seen": "2026-09-25",
 "title": "Ingénieur Cybersécurité H/F – Marseille (13)"
 },
+"livetrend-de-6-mois-des-que-possible-pilote-d-agents-ia-donnees-de-mod-1fe379": {
+"category": "data",
+"city": "Remote",
+"company": "LIVETREND",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "de 6 mois, dès que possible : pilote d'agents IA, données de mode (AI Operations), télétravail"
+},
+"livetrend-de-fin-d-etudes-developpeur-python-agents-ia-et-donnees-de-m-0301c7": {
+"category": "data",
+"city": "Remote",
+"company": "LIVETREND",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "de fin d'études, développeur Python, agents IA et données de mode (6 mois, à partir de janvier ou mars 2027)"
+},
 "loccitane-data-sciences-r-d-h-f-5c0de7": {
 "category": "data",
 "city": "Manosque",
@@ -11079,6 +11839,16 @@
 "last_seen": "2026-09-25",
 "title": "Customer Success Manager – projets d'adaptation du logement (CDI)"
 },
+"lucca-platform-engineer-dotnet-63aee8": {
+"category": "devops",
+"city": "Remote",
+"company": "Lucca",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Platform Engineer .NET"
+},
 "luma-arles-responsable-infrastructure-cybersecurite-h-f-x-789d94": {
 "category": "cybersecurite",
 "city": "Arles",
@@ -11088,6 +11858,16 @@
 "first_seen": "2026-11-02",
 "last_seen": "2026-12-02",
 "title": "Responsable Infrastructure & Cybersécurité (H/F/X)"
+},
+"lynx-educate-fractional-head-of-product-engineering-56e360": {
+"category": "product",
+"city": "Remote",
+"company": "Lynx Educate",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Fractional Head of Product Engineering"
 },
 "magora-ex-groupe-odalys-analyste-developpement-f-h-cdd-remplacement-11d1d4": {
 "category": "eng",
@@ -11168,6 +11948,16 @@
 "first_seen": "2026-09-18",
 "last_seen": "2026-11-03",
 "title": "SRE (h/f)"
+},
+"margo-senior-linux-hpc-infrastructure-engineer-sre-247aca": {
+"category": "devops",
+"city": "Remote",
+"company": "MARGO",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Linux / HPC Infrastructure Engineer (SRE)"
 },
 "matawan-qa-tester-fe6053": {
 "category": "qa",
@@ -11979,6 +12769,46 @@
 "last_seen": "2026-11-19",
 "title": "ENSOSP-Technicien audiovisuel et support informatique polyvalent (DSIC)"
 },
+"mistral-ai-ai-scientist-domain-expert-crashworthiness-3c474d": {
+"category": "data",
+"city": "Remote",
+"company": "Mistral Ai",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "AI Scientist - Domain Expert Crashworthiness"
+},
+"mistral-ai-product-manager-storage-ef855f": {
+"category": "product",
+"city": "Remote",
+"company": "Mistral Ai",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Manager - Storage"
+},
+"mistral-ai-site-reliability-engineer-fleet-health-delivery-9c6f85": {
+"category": "devops",
+"city": "Remote",
+"company": "Mistral Ai",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Site Reliability Engineer, Fleet Health & Delivery"
+},
+"mistral-ai-software-engineer-golang-sandbox-b6a28a": {
+"category": "eng",
+"city": "Remote",
+"company": "Mistral Ai",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer (Golang), Sandbox"
+},
 "moben-rooster-de-fin-d-etudes-developpeurse-full-stack-java-angular-r-7613a3": {
 "category": "eng",
 "city": "Marseille",
@@ -12069,6 +12899,26 @@
 "last_seen": "2026-09-25",
 "title": "Sales IT  F/H"
 },
+"mooncard-devsecops-engineer-c35cf0": {
+"category": "devops",
+"city": "Remote",
+"company": "Mooncard",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "DevSecOps Engineer"
+},
+"mozza-product-manager-freelance-ab69e8": {
+"category": "product",
+"city": "Remote",
+"company": "Mozza",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Manager [freelance]"
+},
 "n2jsoft-chef-fe-de-projet-deploiement-logiciel-4a3e37": {
 "category": "tech-adjacent",
 "city": "Vitrolles",
@@ -12143,11 +12993,21 @@
 "category": "cybersecurite",
 "city": "Ollioules",
 "company": "Naval Group [FR]",
-"expired_at": null,
+"expired_at": "2026-12-02",
 "facet_slug": "cybersecurite",
 "first_seen": "2026-10-27",
 "last_seen": "2026-12-02",
 "title": "Architecte Cybersécurité - Tech Lead - H/F"
+},
+"naval-group-fr-architecte-expert-cybersecurite-zero-trust-dcs-h-f-75bf38": {
+"category": "cybersecurite",
+"city": "Ollioules",
+"company": "Naval Group [FR]",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-10-27",
+"last_seen": "2026-12-02",
+"title": "Architecte expert cybersécurité - Zero Trust & DCS - H/F"
 },
 "naval-group-fr-architecte-logiciel-drones-cpp-h-f-496629": {
 "category": "architecte",
@@ -12539,6 +13399,16 @@
 "last_seen": "2026-11-19",
 "title": "Développement d'un système à logiciel prépondérant dans le domaine Optronique H/F"
 },
+"naval-group-fr-developpeur-developpeuse-agents-ia-h-f-1c8cc6": {
+"category": "data",
+"city": "Ollioules",
+"company": "Naval Group [FR]",
+"expired_at": null,
+"facet_slug": "data-ollioules",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Développeur/développeuse agents IA - H/F"
+},
 "naval-group-fr-developpeur-devsecops-programme-sous-marin-h-f-1d8171": {
 "category": "devops",
 "city": "Ollioules",
@@ -12713,7 +13583,7 @@
 "category": "data",
 "city": "Ollioules",
 "company": "Naval Group [FR]",
-"expired_at": null,
+"expired_at": "2026-12-02",
 "facet_slug": "data-ollioules",
 "first_seen": "2026-10-07",
 "last_seen": "2026-12-02",
@@ -14053,7 +14923,7 @@
 "category": "data",
 "city": "Marseille",
 "company": "Orange",
-"expired_at": null,
+"expired_at": "2026-12-02",
 "facet_slug": "data-marseille",
 "first_seen": "2026-09-26",
 "last_seen": "2026-12-02",
@@ -14088,6 +14958,36 @@
 "first_seen": "2026-10-28",
 "last_seen": "2026-12-02",
 "title": "Consultant Principal Data IA H/F"
+},
+"orange-cyberdefense-analyste-soc-76ef28": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "Orange Cyberdefense",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Analyste SOC"
+},
+"orange-cyberdefense-consultant-senior-en-cybersecurite-f9a679": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "Orange Cyberdefense",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Consultant Senior en Cybersécurité"
+},
+"orange-cyberdefense-specialiste-business-international-cybersecurite-f-003e48": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "Orange Cyberdefense",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Spécialiste Business International (Cybersécurité) F/H"
 },
 "orange-data-analyst-bi-developer-d9e46e": {
 "category": "data",
@@ -14133,7 +15033,7 @@
 "category": "eng",
 "city": "Biot",
 "company": "Orange",
-"expired_at": null,
+"expired_at": "2026-12-02",
 "facet_slug": "eng-biot",
 "first_seen": "2026-10-21",
 "last_seen": "2026-12-02",
@@ -14418,6 +15318,16 @@
 "first_seen": "2026-11-10",
 "last_seen": "2026-12-02",
 "title": "Technicien support IT H/F"
+},
+"organilog-product-owner-oriente-ux-logiciel-saas-teletravail-5023c9": {
+"category": "product",
+"city": "Remote",
+"company": "Organilog",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Owner orienté UX – Logiciel SaaS – Télétravail"
 },
 "orpi-gestionnaire-locatif-developpement-h-f-1a0431": {
 "category": "eng",
@@ -14969,6 +15879,16 @@
 "last_seen": "2026-12-02",
 "title": "Customer Success Manager - Nice"
 },
+"pigment-senior-genai-engineer-14b2d7": {
+"category": "data",
+"city": "Remote",
+"company": "PIGMENT",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior GenAI Engineer"
+},
 "players-developpeur-fullstack-h-f-e937ad": {
 "category": "eng",
 "city": "Sophia Antipolis",
@@ -15038,6 +15958,16 @@
 "first_seen": "2026-10-14",
 "last_seen": "2026-10-23",
 "title": "Digital Product Manager H/F"
+},
+"pretizi-2-mois-developpeur-se-informatique-h-f-full-remote-5cfcd9": {
+"category": "eng",
+"city": "Remote",
+"company": "Pretizi",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "2 mois – Développeur(se) informatique (H/F) - Full remote"
 },
 "preventeo-de-fin-detudes-csm-solution-cyber-f-h-d815e7": {
 "category": "cybersecurite",
@@ -15178,6 +16108,56 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-09-17",
 "title": "Pre-Sales & Integration Specialist (Fintech / Data SaaS B2B)"
+},
+"red-alert-labs-saas-project-manager-cybersecurity-75a8ea": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "Red Alert Labs",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "SaaS Project Manager - Cybersecurity"
+},
+"red-alert-labs-senior-full-stack-software-engineer-28e70a": {
+"category": "eng",
+"city": "Remote",
+"company": "Red Alert Labs",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Full Stack Software Engineer"
+},
+"resilience-care-clinical-data-quality-manager-cdd-18-mois-6d5779": {
+"category": "data",
+"city": "Remote",
+"company": "Resilience Care",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Clinical Data & Quality Manager (CDD 18 mois)"
+},
+"resilience-care-security-engineer-b60323": {
+"category": "cybersecurite",
+"city": "Remote",
+"company": "Resilience Care",
+"expired_at": null,
+"facet_slug": "cybersecurite",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Security Engineer"
+},
+"resilience-care-software-analytics-engineer-2708d8": {
+"category": "data",
+"city": "Remote",
+"company": "Resilience Care",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software & Analytics Engineer"
 },
 "rh-developpement-developpeur-back-end-642c02": {
 "category": "eng",
@@ -16559,6 +17539,56 @@
 "last_seen": "2026-12-02",
 "title": "Technicien tests et réparation en électronique - H/F"
 },
+"scoreplay-senior-product-manager-286b50": {
+"category": "product",
+"city": "Remote",
+"company": "ScorePlay",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Product Manager"
+},
+"second-brain-junior-backend-engineer-etl-data-pipelines-776056": {
+"category": "data",
+"city": "Remote",
+"company": "Second Brain",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Junior Backend Engineer — ETL & Data Pipelines"
+},
+"second-brain-junior-backend-engineer-llm-agentic-systems-454c79": {
+"category": "data",
+"city": "Remote",
+"company": "Second Brain",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Junior Backend Engineer — LLM & Agentic Systems"
+},
+"second-brain-senior-backend-engineer-etl-data-pipelines-49d426": {
+"category": "data",
+"city": "Remote",
+"company": "Second Brain",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Backend Engineer — ETL & Data Pipelines"
+},
+"second-brain-senior-backend-engineer-llm-agentic-systems-c86cae": {
+"category": "data",
+"city": "Remote",
+"company": "Second Brain",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Backend Engineer — LLM & Agentic Systems"
+},
 "septeo-backend-data-engineer-ia-h-f-b0ae88": {
 "category": "data",
 "city": "Valbonne",
@@ -16638,6 +17668,16 @@
 "first_seen": "2026-09-08",
 "last_seen": "2026-10-09",
 "title": "Senior Offensive Security Engineer H/F"
+},
+"servier-junior-global-product-manager-oncology-9439af": {
+"category": "product",
+"city": "Remote",
+"company": "SERVIER",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Junior Global Product Manager Oncology"
 },
 "sessun-assistant-e-developpement-et-collection-h-f-en-stage-0adef9": {
 "category": "eng",
@@ -16818,6 +17858,36 @@
 "first_seen": "2026-09-21",
 "last_seen": "2026-10-13",
 "title": "Formateur•rice IA Gen & Cyber - acculturation"
+},
+"skillcorner-senior-data-scientist-football-719e77": {
+"category": "data",
+"city": "Remote",
+"company": "SkillCorner",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Data Scientist - Football"
+},
+"slituo-fde-forward-deployed-engineers-consultant-ingenieur-ia-836c14": {
+"category": "data",
+"city": "Remote",
+"company": "Slituo",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "FDE Forward Deployed Engineers – Consultant & Ingénieur IA"
+},
+"slituo-fde-forward-deployed-engineers-freelance-consultant-ingenieur-i-0ee8b7": {
+"category": "data",
+"city": "Remote",
+"company": "Slituo",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "FDE Forward Deployed Engineers freelance– Consultant & Ingénieur IA"
 },
 "smart-tribune-manager-developpeur-front-end-marseille-h-f-x-68629b": {
 "category": "eng",
@@ -18108,6 +19178,26 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-12-02",
 "title": "Tech Lead - Java Angular - Développement Régional - Aix-en-provence"
+},
+"swan-software-engineer-backend-typescript-b210cc": {
+"category": "eng",
+"city": "Remote",
+"company": "Swan",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer - Backend TypeScript"
+},
+"talkspirit-product-designer-senior-ia-native-de-la-discovery-a-la-prod-49afd6": {
+"category": "design",
+"city": "Remote",
+"company": "Talkspirit",
+"expired_at": null,
+"facet_slug": "design",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Product Designer Senior — IA native, de la discovery à la production"
 },
 "technicatome-administrateur-systeme-windows-f-h-9e0821": {
 "category": "devops",
@@ -21409,6 +22499,36 @@
 "last_seen": "2026-12-02",
 "title": "Senior Staff Engineer – Architecture & Ownership F/H"
 },
+"wanteeed-cto-hands-on-62a0ba": {
+"category": "architecte",
+"city": "Remote",
+"company": "Wanteeed",
+"expired_at": null,
+"facet_slug": "architecte",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "CTO Hands on"
+},
+"wanteeed-engineering-manager-team-lead-dev-e6af5a": {
+"category": "eng",
+"city": "Remote",
+"company": "Wanteeed",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Engineering Manager / Team Lead Dev"
+},
+"wanteeed-software-engineer-product-builder-tech-c9fa33": {
+"category": "product",
+"city": "Remote",
+"company": "Wanteeed",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer / Product Builder Tech"
+},
 "wavestone-consultant-e-confirme-e-cybersecurite-expert-e-iam-marseille-ee0737": {
 "category": "cybersecurite",
 "city": "Marseille",
@@ -21558,5 +22678,55 @@
 "first_seen": "2026-09-05",
 "last_seen": "2026-12-02",
 "title": "Ingénieur DevOps (Confirmé à Expert) - Aix-en-Provence"
+},
+"yubo-senior-backend-engineer-8feae7": {
+"category": "eng",
+"city": "Remote",
+"company": "Yubo",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Backend Engineer"
+},
+"yubo-senior-product-manager-paris-36b254": {
+"category": "product",
+"city": "Remote",
+"company": "Yubo",
+"expired_at": null,
+"facet_slug": "product",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Senior Product Manager - Paris"
+},
+"yubo-sre-platform-manager-8a0bd7": {
+"category": "devops",
+"city": "Remote",
+"company": "Yubo",
+"expired_at": null,
+"facet_slug": "devops",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "SRE Platform Manager"
+},
+"zefir-analytics-lead-8e7e33": {
+"category": "data",
+"city": "Remote",
+"company": "Zefir",
+"expired_at": null,
+"facet_slug": "data",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Analytics Lead"
+},
+"zefir-software-engineer-c37396": {
+"category": "eng",
+"city": "Remote",
+"company": "Zefir",
+"expired_at": null,
+"facet_slug": "eng",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"title": "Software Engineer"
 }
 }
