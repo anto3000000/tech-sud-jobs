@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-11-30",
+  "last_generated_date": "2026-12-02",
   "bucket_last_used": {
     "eng-13": "2026-11-28",
     "eng-06": "2026-11-27",
@@ -8,7 +8,7 @@
     "eng-paca": "2026-11-26",
     "data-13": "2026-11-23",
     "data-06": "2026-11-25",
-    "data-83": "2026-11-12",
+    "data-83": "2026-12-02",
     "data-paca": "2026-11-14",
     "data-84": "2026-11-16",
     "product-13": "2026-11-20",
@@ -20,15 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "scalian-developpeur-csharp-avignon-h-f-7cc781": "2026-11-17",
-    "scalian-developpeur-java-avignon-h-f-7787b3": "2026-11-17",
-    "cgi-tech-lead-api-f-h-1d7693": "2026-11-17",
-    "hiphen-data-processing-client-support-specialist-ebc030": "2026-11-16",
-    "inrae-ingenieur-e-en-calcul-et-analyses-des-donnees-dimpact-du-changem-70be58": "2026-11-16",
-    "scalian-administrateur-bases-de-donnees-dba-n2-h-f-17e248": "2026-11-16",
-    "cgi-data-engineer-snowflake-f-h-fd312b": "2026-11-16",
-    "cgi-data-engineer-dbt-f-h-acd18f": "2026-11-16",
-    "cgi-developpeur-se-f-h-57b896": "2026-11-17",
     "airbus-helicopters-logiciel-r-d-digitalcampus-java-tech-lead-applicati-be0069": "2026-11-18",
     "cgi-ingenieur-e-csharp-f-h-641c17": "2026-11-18",
     "meritis-developpeur-c-cpp-logiciel-embarque-h-f-70f02f": "2026-11-18",
@@ -98,7 +89,12 @@
     "naval-group-fr-developpeur-logiciel-sous-marin-h-f-6fc96a": "2026-11-30",
     "naval-group-fr-concepteur-logiciel-embarque-ssi-h-f-9dbf13": "2026-11-30",
     "sopra-steria-developpeur-se-logiciel-embarque-cpp-aeroline-toulon-841d76": "2026-11-30",
-    "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-b74bca": "2026-11-30"
+    "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-b74bca": "2026-11-30",
+    "naval-group-fr-technicien-analyse-fonctionnelle-base-de-donnees-h-f-0bcd21": "2026-12-02",
+    "naval-group-fr-gestion-de-projet-pour-le-developpement-d-un-projet-de-0eb448": "2026-12-02",
+    "cs-developpeur-se-cpp-qt-ia-implementation-d-un-chatbot-dans-le-produi-466d6a": "2026-12-02",
+    "scalian-business-analyst-it-proxy-po-toulon-h-f-466c04": "2026-12-02",
+    "naval-group-fr-developpeur-se-agents-ia-open-lab-h-f-bbef3f": "2026-12-02"
   },
   "last_published_date": "2026-11-30"
 }
