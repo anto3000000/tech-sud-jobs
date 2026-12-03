@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-02",
+  "last_generated_date": "2026-12-03",
   "bucket_last_used": {
     "eng-13": "2026-11-28",
     "eng-06": "2026-11-27",
@@ -16,15 +16,10 @@
     "tech-adjacent-06": "2026-11-24",
     "product-paca": "2026-11-29",
     "tech-adjacent-paca": "2026-12-02",
-    "tech-adjacent-83": "2026-11-09",
+    "tech-adjacent-83": "2026-12-03",
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "airbus-helicopters-logiciel-r-d-digitalcampus-java-tech-lead-applicati-be0069": "2026-11-18",
-    "cgi-ingenieur-e-csharp-f-h-641c17": "2026-11-18",
-    "meritis-developpeur-c-cpp-logiciel-embarque-h-f-70f02f": "2026-11-18",
-    "meritis-developpeur-cpp-go-embarque-h-f-1db050": "2026-11-18",
-    "thales-ingenieur-integration-dune-boucle-fermee-de-rendez-vous-orbital-aebefa": "2026-11-18",
     "thales-pre-developpement-dun-systeme-re-armable-automatique-pour-appli-c4eb01": "2026-11-19",
     "sopra-steria-developpeur-euse-experimente-e-java-angular-sophia-antipo-fa8644": "2026-11-19",
     "la-securite-sociale-techlead-plateform-engineering-f-h-373448": "2026-11-19",
@@ -99,7 +94,12 @@
     "meritis-concepteur-moa-assurance-h-f-5396da": "2026-12-02",
     "open-pmo-it-h-f-70c107": "2026-12-02",
     "orange-technicien-informatique-windows-et-mac-soutien-de-proximite-aux-97a335": "2026-12-02",
-    "thales-senior-consultant-transformation-digitale-h-f-078336": "2026-12-02"
+    "thales-senior-consultant-transformation-digitale-h-f-078336": "2026-12-02",
+    "naval-group-fr-chef-de-projet-si-manufacturing-4-0-h-f-9fe13e": "2026-12-03",
+    "scalian-chef-de-projet-it-f-h-341c46": "2026-12-03",
+    "scalian-consultant-amoa-conduite-du-changement-erp-h-f-0868f0": "2026-12-03",
+    "la-securite-sociale-technicien-infrastructures-materiel-logiciel-h-f-f9e3e1": "2026-12-03",
+    "mc2i-consultant-e-transformation-digitale-naval-defense-toulon-h-f-746e57": "2026-12-03"
   },
   "last_published_date": "2026-12-02"
 }
