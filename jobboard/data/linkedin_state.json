@@ -1,11 +1,11 @@
 {
-  "last_generated_date": "2026-12-03",
+  "last_generated_date": "2026-12-04",
   "bucket_last_used": {
     "eng-13": "2026-11-28",
     "eng-06": "2026-11-27",
     "eng-83": "2026-11-30",
     "eng-84": "2026-11-17",
-    "eng-paca": "2026-11-26",
+    "eng-paca": "2026-12-04",
     "data-13": "2026-11-23",
     "data-06": "2026-11-25",
     "data-83": "2026-12-02",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "thales-pre-developpement-dun-systeme-re-armable-automatique-pour-appli-c4eb01": "2026-11-19",
-    "sopra-steria-developpeur-euse-experimente-e-java-angular-sophia-antipo-fa8644": "2026-11-19",
-    "la-securite-sociale-techlead-plateform-engineering-f-h-373448": "2026-11-19",
-    "greenerwave-hardware-engineer-f-m-internship-ed20a9": "2026-11-19",
-    "greenerwave-ingenieur-hardware-f-h-stage-5cec8d": "2026-11-19",
     "exalt-product-owner-ba-e-commerce-f-h-073623": "2026-11-20",
     "magora-ex-groupe-odalys-product-owner-f-h-cdi-1618c0": "2026-11-20",
     "omnidoc-senior-product-manager-1c2b63": "2026-11-20",
@@ -99,7 +94,12 @@
     "scalian-chef-de-projet-it-f-h-341c46": "2026-12-03",
     "scalian-consultant-amoa-conduite-du-changement-erp-h-f-0868f0": "2026-12-03",
     "la-securite-sociale-technicien-infrastructures-materiel-logiciel-h-f-f9e3e1": "2026-12-03",
-    "mc2i-consultant-e-transformation-digitale-naval-defense-toulon-h-f-746e57": "2026-12-03"
+    "mc2i-consultant-e-transformation-digitale-naval-defense-toulon-h-f-746e57": "2026-12-03",
+    "cgi-ingenieur-e-java-angular-f-h-6a542b": "2026-12-04",
+    "cs-ingenieur-e-developpement-logiciel-defense-securite-aix-en-provence-330cd7": "2026-12-04",
+    "meritis-developpeur-php-h-f-d288cd": "2026-12-04",
+    "the-adecco-group-chef-de-projet-iot-h-f-593357": "2026-12-04",
+    "naval-group-fr-responsable-de-service-ingenierie-systemes-embarques-h-ef2451": "2026-12-04"
   },
   "last_published_date": "2026-12-03"
 }
