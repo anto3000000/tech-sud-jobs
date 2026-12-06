@@ -1,5 +1,51 @@
 [
   {
+    "id": "wttj:4418427",
+    "title": "Stage – Ingénieur Full Stack – F/H",
+    "company": "Schneider Electric",
+    "company_slug": "schneider-electric",
+    "city": "Carros",
+    "cities": [
+      "Carros"
+    ],
+    "department": "Maritime Alps",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "Stage",
+    "remote": "",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-06T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/schneider-electric/jobs/stage-ingenieur-full-stack-f-h_carros_SE_JyJYoxw?o=SE_JyJYoxw",
+    "source": "wttj",
+    "stack": [
+      "GitHub",
+      "TypeScript",
+      "Angular",
+      "Tableau",
+      "Protégé",
+      "JavaScript",
+      "JIRA"
+    ],
+    "soft_skills": [
+      "Gestion de la sécurité"
+    ],
+    "description": "Environnement de travail\n\nNotre département de Recherche et Développement à Carros a pour mission de développer des solutions innovantes dans le domaine de l’automatisme pour le marché du process industriel. Notre équipe de test, d’environ 40 personnes, réalise des tests fonctionnels pour vérifier la qualité de nos offres d’automates et de systèmes d’entrées - sorties, afin de contribuer à livrer des produits de qualité à nos clients.\n\nAfin de diminuer l’impact carbone de notre laboratoire en réduisant sa consommation électrique, nous voulons mettre en place une solution permettant de programmer l’alimentation des équipements selon les besoins.\n\nVos missions\n\nEn tant que stagiaire ingénieur.e full stack, vous aurez pour missions de :\n\n• Développer une application Web permettant de représenter graphiquement l’ensemble des équipements du laboratoire qui auront été détectés, afin de pourvoir les identifier puis de les sélectionner.\n• Mettre en place une gestion sécurisée des utilisateurs, permettant aux membres de l’équipe de s’identifier, sélectionner un ou plusieurs équipements, de programmer les plages de mise en sommeil et de piloter les mises hors-tension.\nPour y parvenir, vous devrez identifier l’ensemble des besoins et réaliser une preuve de concept afin de présenter votre solution aux utilisateurs et de recueillir leurs retours. Riche de ces éléments, vous pourrez alors vous lancer dans la phase d’implémentation de cette application.\n\nLocalisation : Carros (06-Alpes-Maritimes)\n\nHoraires de travail : • journée \n\nTélétravail : 8j/mois\n\n Durée du stage souhaitée : 5-6 mois (Stage de fin d’études)\n\nDate de démarrage souhaitée : Q1 2027\n\n#JT\n\nProfil recherché\n\nFormation préparée : Ingénieur / Master / Bac+5 \n\nSpécialité : Informatique, orientée WEB\n\nCompétences requises : \n• Connaissance des langages TypeScript / NodeJS / JavaScript\n• Connaissance du Framework Angular\n• Compétent dans l’utilisation des outils d’ingénierie (GitHub, Jira)\n• Connaissances en cybersécurité sont un plus\n• Autonome, rigoureux, persévérant, curieux et créatif\n• Anglais : B2/C1\n\nProchaines étapes de notre processus de sélection :\n• Votre candidature sera étudiée par le recruteur\n• Si votre profil correspond aux prérequis, vous serez contacté pour effectuer un entretien de préqualification avec le recruteur\n• Si votre candidature est retenue, elle sera alors proposée au manager / tuteur pour un entretien. \n\nA noter que vous pouvez suivre à tout moment le statut de votre candidature via votre tableau de bord candidat sur le site carrières de Schneider Electric. \n\nIci, toutes les différences font la force : Chez Schneider Electric, nous sommes engagés pour l’inclusion et la diversité, nous accueillons chaque profil avec bienveillance et ouverture. \n\nEt parce qu’une belle mission mérite aussi de belles conditions, voici ce que nous vous proposons : • D’une gratification mensuelle déterminée selon votre niveau d’études (grilles Schneider au-delà du légal) \n• D’une prime de fin de stage à la discrétion du manager en fonction de votre évaluation tout au long de votre parcours \n• D’une participation aux frais de transport en commun à hauteur de 75% pour le trajet domicile-entreprise \n• D’une journée d’accueil dédiée pour les stages supérieurs à 3 mois \nD’autres avantages :• un accès au restaurant d’entreprise ou ticket restaurant pour les sites ne disposant pas de restaurant d’entreprise, \n• des activités culturelles et sportives (en fonction du CSE de rattachement et de la durée de stage) \n• jusqu’à 2 jours / semaine de télétravail pour les postes éligibles \nEt pour en savoir plus sur notre politique Diversité et Inclusion France : https://www.se.com/fr/fr/about-us/diversity-and-inclusion/ />\nVous cherchez à créer de l’IMPACT dans votre carrière?\n\nLorsque vous envisagez de rejoindre une nouvelle équipe, la culture d’entreprise est essentielle. Chez Schneider Electric, nos valeurs et nos comportements sont le fondement de la création d’une culture d’entrepris",
+    "description_excerpt": "Environnement de travail\n\nNotre département de Recherche et Développement à Carros a pour mission de développer des solutions innovantes dans le domaine de l’automatisme pour le marché du process industriel. Notre équipe de test, d’environ 40 personnes, réalise des tests fonctionnels pour vérifier la qualité de nos offres d’automates et…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://ars2.equest.com/?response_id=4e26e1d619f7612ddd99a6e727009b4d",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/COX2JZluoxSGs_uwKzipm78ZFsjxtwTdtFhkh8JWjXM/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8wMzkxLzE2NzE1My8zNmYwNjMwOS1mOGM3LTQ0OWUtOTdiOC1hZWU4MDBlZGEwMDQuanBn",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-06T14:27:49+00:00"
+  },
+  {
     "id": "wttj:4417896",
     "title": "CDI - Platform Engineer - Cloud & DevOps - H/F",
     "company": "Naval Group [FR]",
@@ -54,7 +100,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4311129",
@@ -101,7 +147,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4417234",
@@ -148,7 +194,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4417210",
@@ -201,7 +247,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4417204",
@@ -256,7 +302,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4417195",
@@ -327,7 +373,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4316825",
@@ -371,7 +417,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4316764",
@@ -420,7 +466,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4316759",
@@ -460,7 +506,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4416970",
@@ -505,7 +551,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -560,7 +606,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4416018",
@@ -604,7 +650,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4400478",
@@ -673,7 +719,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -726,7 +772,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-06T21:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414780",
@@ -786,7 +832,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414706",
@@ -836,7 +882,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414508",
@@ -881,7 +927,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4206667",
@@ -945,7 +991,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414367",
@@ -993,7 +1039,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414329",
@@ -1037,7 +1083,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4314600",
@@ -1083,7 +1129,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2974096",
@@ -1131,7 +1177,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414062",
@@ -1177,7 +1223,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414061",
@@ -1223,7 +1269,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4414060",
@@ -1269,7 +1315,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4413898",
@@ -1316,7 +1362,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3887337",
@@ -1381,7 +1427,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3880571",
@@ -1443,7 +1489,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3880566",
@@ -1496,7 +1542,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4358577",
@@ -1532,7 +1578,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4358576",
@@ -1568,7 +1614,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4413470",
@@ -1631,7 +1677,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4413469",
@@ -1694,7 +1740,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4413468",
@@ -1757,7 +1803,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412953",
@@ -1802,7 +1848,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412943",
@@ -1855,7 +1901,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412939",
@@ -1900,7 +1946,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412578",
@@ -1962,7 +2008,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412410",
@@ -2012,7 +2058,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4203426",
@@ -2071,7 +2117,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4185276",
@@ -2134,7 +2180,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412343",
@@ -2180,7 +2226,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412318",
@@ -2226,7 +2272,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4412255",
@@ -2282,7 +2328,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3867786",
@@ -2341,7 +2387,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4174239",
@@ -2404,7 +2450,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4174238",
@@ -2467,7 +2513,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4174237",
@@ -2530,7 +2576,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4411526",
@@ -2573,7 +2619,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4356495",
@@ -2622,7 +2668,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4356494",
@@ -2671,7 +2717,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4356493",
@@ -2720,7 +2766,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4356492",
@@ -2769,7 +2815,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4411018",
@@ -2819,7 +2865,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -2853,13 +2899,13 @@
       "Sens des affaires",
       "Analytics & Business Intelligence"
     ],
-    "description": "✨ About Voyage Privé\nFounded in France in 2006, Voyage Privé has grown from an ambitious startup into Europe's leading travel tech platform. Operating across 9 markets with tens of millions of users, we are not just another e-commerce success story – we are a tech powerhouse redefining online luxury travel.\nOur culture is mission-driven, blending performance with impact. Our innovative campus brings together tech talent, professional athletes, students, fostering an ecosystem where digital innovation fuels business growth and meaningful change.\nWe are now entering a new phase, upgrading our technical foundation with cloud architecture, AI, and real-time systems to become a top-of-mind platform for luxury travelers and a trusted high-performance partner for providers.\n\n🎯 Your Mission\nAs an Analytics Engineer, you will own the trusted analytical foundations behind Voyage Privé’s Shopping journey. You will transform Traffic, session, acquisition, attribution and booking data into reliable dbt models and contracts that help teams make faster, higher-quality decisions across our European travel platform.\nYour key responsibilities will include:\n• Build trusted traffic models: own session, landing-page and acquisition-source logic with explicit grain and tested business rules.\n\n• Own Shopping data products: develop maintainable dbt models and contracts that connect the funnel from first session to confirmed booking.\n\n• Reconcile critical funnel metrics: align TTV, session rules and Traffic-to-Booking joins, resolving discrepancies and documenting authoritative definitions.\n\n• Raise analytics engineering quality: strengthen PR reviews, automated tests, clean-code practices, Git workflows and technical documentation.\n\n• Influence business decisions: partner with Analytics Engineers, Data Partners, Digital teams and business consumers to increase trust in data and shorten time-to-insight.\n\n💡 What We’re Looking For\n\nWe’re looking for builders who move fast, think big, and care deeply about creating impact that lasts.\n• Relevant experience: you bring 5+ years of experience in analytics engineering, data engineering or a closely related field.\n\n• dbt and advanced SQL expertise: you have built production-grade transformations with clear grain, lineage, incremental logic and reusable modelling patterns.\n\n• BigQuery data-modelling experience: you understand how to balance correctness, analytical usability, performance and cloud cost.\n\n• Tracking and attribution knowledge: you can transform web or app events, ideally from Snowplow, into trustworthy sessions, acquisition sources and funnel metrics.\n\n• Strong engineering discipline: you use automated testing, documentation, data contracts, code review and Git to protect downstream consumers.\n\n• Autonomous and precise working style: you take end-to-end ownership, communicate clearly and spot inconsistencies before they undermine trust.\n\n• Professional English proficiency: you can collaborate and explain technical decisions in English at an intermediate professional working level.\n\nNice to have: experience in e-commerce, travel, adtech or tracking-intensive environments\n\nAdditional Information\n\n⚡ Our Recruitment Process \n\nWe believe in a fast, transparent, and human recruitment process. \n• Call with a Talent Acquisition Partner (30–45 min): Get to know each other! We’ll share more about the role, the team, and our culture.\n\n• Manager Interview (60 min): Meet your future manager to deep dive into your experience, missions, and ways of working.\n\n• Business Case: A practical exercise to showcase your analytical mindset, creativity, and strategic thinking. You’ll then have a 45-minute debrief session to discuss your approach and insights.\n\n• Onsite interview – Manager Insights & Analytics (45 min) + Data Partner (45 min) Chief Digital Officer (30 min) – Meet the leadership team to align on expectations, culture, and long-term impact.\n\n📍Location : Aix en Provence, France\n\n📅 Start Date : The sooner, the",
+    "description": "✨ About Voyage Privé\nFounded in France in 2006, Voyage Privé has grown from an ambitious startup into Europe's leading travel tech platform. Operating across 9 markets with tens of millions of users, we are not just another e-commerce success story – we are a tech powerhouse redefining online luxury travel.\nOur culture is mission-driven, blending performance with impact. Our innovative campus brings together tech talent, professional athletes, students, fostering an ecosystem where digital innovation fuels business growth and meaningful change.\nWe are now entering a new phase, upgrading our technical foundation with cloud architecture, AI, and real-time systems to become a top-of-mind platform for luxury travelers and a trusted high-performance partner for providers.\n\n🎯 Your Mission\nAs an Analytics Engineer, you will own the trusted analytical foundations behind Voyage Privé’s Shopping journey. You will transform Traffic, session, acquisition, attribution and booking data into reliable dbt models and contracts that help teams make faster, higher-quality decisions across our European travel platform.\nYour key responsibilities will include:\n• Build trusted traffic models: own session, landing-page and acquisition-source logic with explicit grain and tested business rules.\n\n• Own Shopping data products: develop maintainable dbt models and contracts that connect the funnel from first session to confirmed booking.\n\n• Reconcile critical funnel metrics: align TTV, session rules and Traffic-to-Booking joins, resolving discrepancies and documenting authoritative definitions.\n\n• Raise analytics engineering quality: strengthen PR reviews, automated tests, clean-code practices, Git workflows and technical documentation.\n\n• Influence business decisions: partner with Analytics Engineers, Data Partners, Digital teams and business consumers to increase trust in data and shorten time-to-insight.\n\n💡 What We’re Looking For\n\nWe’re looking for builders who move fast, think big, and care deeply about creating impact that lasts.\n• Relevant experience: you bring 5+ years of experience in analytics engineering, data engineering or a closely related field.\n\n• dbt and advanced SQL expertise: you have built production-grade transformations with clear grain, lineage, incremental logic and reusable modelling patterns.\n\n• BigQuery data-modelling experience: you understand how to balance correctness, analytical usability, performance and cloud cost.\n\n• Tracking and attribution knowledge: you can transform web or app events, ideally from Snowplow, into trustworthy sessions, acquisition sources and funnel metrics.\n\n• Strong engineering discipline: you use automated testing, documentation, data contracts, code review and Git to protect downstream consumers.\n\n• Autonomous and precise working style: you take end-to-end ownership, communicate clearly and spot inconsistencies before they undermine trust.\n\n• Professional English proficiency: you can collaborate and explain technical decisions in English at an intermediate professional working level.\n\nNice to have: experience in e-commerce, travel, adtech or tracking-intensive environments\n\nAdditional Information\n\n⚡ Our Recruitment Process \n\nWe believe in a fast, transparent, and human recruitment process. \n• Call with a Talent Acquisition Partner (30–45 min): Get to know each other! We’ll share more about the role, the team, and our culture.\n\n• Manager Interview (60 min): Meet your future manager to deep dive into your experience, missions, and ways of working.\n\n• Business Case: A practical exercise to showcase your analytical mindset, creativity, and strategic thinking. You’ll then have a 45-minute debrief session to discuss your approach and insights.\n\n• Onsite interview – Manager Insights & Analytics (45 min) + Data Partner (45 min) Chief Digital Officer (30 min) – Meet the leadership team to align on expectations, culture, and long-term impact.\n\n📍Location : Full Remote / Aix-en-Provence\n\n📅 Start Date : The soone",
     "description_excerpt": "✨ About Voyage Privé\nFounded in France in 2006, Voyage Privé has grown from an ambitious startup into Europe's leading travel tech platform. Operating across 9 markets with tens of millions of users, we are not just another e-commerce success story – we are a tech powerhouse redefining online luxury travel.\nOur culture is mission-driven,…",
     "profile_excerpt": null,
     "experience": null,
     "education_level": null,
     "remote_detail": "hybride",
-    "apply_url": "https://careers.people-voyage-prive.com/jobs/8458410-senior-analytics-engineer-m-f-d?utm_source=welcometothejungle",
+    "apply_url": "https://careers.people-voyage-prive.com/jobs/8458410-senior-analytics-engineer-m-f-d-full-remote-hybrid?utm_source=welcometothejungle",
     "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/K-Fx42lp3cs4KQOXsOWhoYepO6v13DXMQcn0CiS2clE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDk4LzE0NjczMC80YzFjZDc4Zi05NDBlLTQxYWEtOWE0MC0yMTk1NDUxMDhkZGYucG5n",
     "benefits_preview": [
@@ -2872,7 +2918,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4410388",
@@ -2918,7 +2964,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4410334",
@@ -2962,7 +3008,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4410307",
@@ -3008,7 +3054,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4410283",
@@ -3053,7 +3099,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4410281",
@@ -3111,7 +3157,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4410210",
@@ -3155,7 +3201,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2974037",
@@ -3203,7 +3249,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4409901",
@@ -3252,7 +3298,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-10-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4409900",
@@ -3301,7 +3347,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-10-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4409809",
@@ -3352,7 +3398,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4351034",
@@ -3403,7 +3449,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-01T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4409701",
@@ -3462,7 +3508,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4409700",
@@ -3521,7 +3567,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4395738",
@@ -3588,7 +3634,7 @@
     ],
     "benefits_count": 22,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4327875",
@@ -3638,7 +3684,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4408944",
@@ -3689,7 +3735,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4192540",
@@ -3745,7 +3791,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3938416",
@@ -3799,7 +3845,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4408334",
@@ -3845,7 +3891,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4408331",
@@ -3899,7 +3945,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3083845",
@@ -3945,7 +3991,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2974087",
@@ -3989,7 +4035,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2974083",
@@ -4035,7 +4081,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2974062",
@@ -4084,7 +4130,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2974047",
@@ -4131,7 +4177,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4103027",
@@ -4165,7 +4211,7 @@
     "experience": "Débutant",
     "education_level": "bac_5",
     "remote_detail": "sur site",
-    "apply_url": "https://www.aplitrak.com/?adid=bGVvLnNhbnRvcy4wNTQ0MS45MzgwQG1jMmlmci5hcGxpdHJhay5jb20",
+    "apply_url": "https://www.aplitrak.com/?adid=bGVvLnNhbnRvcy4wMTg5Mi45MzgwQG1jMmlmci5hcGxpdHJhay5jb20",
     "ats": "external",
     "logo": "https://cdn-images.welcometothejungle.com/9-EJZd9YiHHU4xF2Dtlg9Qteg8dF2AMxk8F0o3I9gSk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby80MTg4LzE1Mzk2MS81N2Y4ZjU1OS0yOWMxLTRjOWQtODc5OS0zN2Y4OWIxMDhjODMucG5n",
     "benefits_preview": [
@@ -4178,7 +4224,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4408043",
@@ -4224,7 +4270,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4407901",
@@ -4264,7 +4310,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3954104",
@@ -4338,7 +4384,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4407389",
@@ -4387,7 +4433,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4407387",
@@ -4426,7 +4472,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4407385",
@@ -4472,7 +4518,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4407379",
@@ -4518,7 +4564,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4157674",
@@ -4577,7 +4623,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4299598",
@@ -4629,7 +4675,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3813645",
@@ -4680,7 +4726,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4308724",
@@ -4731,7 +4777,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4308307",
@@ -4776,7 +4822,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4308294",
@@ -4821,7 +4867,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4308284",
@@ -4865,7 +4911,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4308174",
@@ -4912,7 +4958,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4406979",
@@ -4957,7 +5003,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4406967",
@@ -5004,7 +5050,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4312605",
@@ -5061,7 +5107,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4312604",
@@ -5110,7 +5156,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:22+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4305297",
@@ -5164,7 +5210,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4305265",
@@ -5218,7 +5264,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3992053",
@@ -5269,7 +5315,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4405697",
@@ -5326,7 +5372,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4405528",
@@ -5373,7 +5419,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4374549",
@@ -5417,7 +5463,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3901143",
@@ -5464,7 +5510,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4363262",
@@ -5512,7 +5558,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4213365",
@@ -5557,7 +5603,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4102107",
@@ -5604,7 +5650,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4405217",
@@ -5652,7 +5698,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4405216",
@@ -5700,7 +5746,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4291646",
@@ -5770,7 +5816,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4291645",
@@ -5840,7 +5886,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3990400",
@@ -5910,7 +5956,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3990399",
@@ -5980,7 +6026,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3893556",
@@ -6032,7 +6078,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3893555",
@@ -6084,7 +6130,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3893332",
@@ -6131,7 +6177,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3893331",
@@ -6178,7 +6224,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3488253",
@@ -6228,7 +6274,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3488252",
@@ -6278,7 +6324,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3407194",
@@ -6329,7 +6375,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3407193",
@@ -6380,7 +6426,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3100019",
@@ -6432,7 +6478,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-03-02T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3100018",
@@ -6484,7 +6530,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-03-02T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2889191",
@@ -6532,7 +6578,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2889190",
@@ -6580,7 +6626,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2738863",
@@ -6625,7 +6671,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:2738862",
@@ -6670,7 +6716,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4404726",
@@ -6732,7 +6778,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4404709",
@@ -6780,7 +6826,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4404229",
@@ -6830,7 +6876,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403947",
@@ -6882,7 +6928,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403838",
@@ -6935,7 +6981,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403837",
@@ -6988,7 +7034,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403836",
@@ -7041,7 +7087,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403619",
@@ -7079,7 +7125,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4302179",
@@ -7121,7 +7167,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4301875",
@@ -7177,7 +7223,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403019",
@@ -7230,7 +7276,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403018",
@@ -7283,7 +7329,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403014",
@@ -7352,7 +7398,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4403013",
@@ -7421,7 +7467,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4402937",
@@ -7475,7 +7521,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4402913",
@@ -7517,7 +7563,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4082818",
@@ -7575,7 +7621,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4402788",
@@ -7624,7 +7670,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4402433",
@@ -7680,7 +7726,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4401307",
@@ -7725,7 +7771,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4376996",
@@ -7774,7 +7820,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4196396",
@@ -7820,7 +7866,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4401242",
@@ -7866,7 +7912,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4401241",
@@ -7911,7 +7957,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4401197",
@@ -7957,7 +8003,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4208748",
@@ -8016,7 +8062,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4400031",
@@ -8066,7 +8112,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4400025",
@@ -8122,7 +8168,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4233327",
@@ -8177,7 +8223,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4233326",
@@ -8232,7 +8278,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399678",
@@ -8295,7 +8341,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399519",
@@ -8345,7 +8391,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399517",
@@ -8403,7 +8449,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399502",
@@ -8461,7 +8507,7 @@
     ],
     "benefits_count": 5,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4285607",
@@ -8519,7 +8565,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4399439",
@@ -8564,7 +8610,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399350",
@@ -8609,7 +8655,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399347",
@@ -8654,7 +8700,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399312",
@@ -8701,7 +8747,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399235",
@@ -8748,7 +8794,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4097079",
@@ -8791,7 +8837,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4097005",
@@ -8839,7 +8885,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4096941",
@@ -8887,7 +8933,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4181085",
@@ -8949,7 +8995,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399065",
@@ -9000,7 +9046,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4399064",
@@ -9054,7 +9100,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3801799",
@@ -9100,7 +9146,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:3801798",
@@ -9146,7 +9192,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4398340",
@@ -9204,7 +9250,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4398274",
@@ -9247,7 +9293,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4398149",
@@ -9290,7 +9336,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4397539",
@@ -9346,7 +9392,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4314620",
@@ -9401,7 +9447,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4396939",
@@ -9454,7 +9500,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4396817",
@@ -9498,7 +9544,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4181091",
@@ -9549,7 +9595,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4181086",
@@ -9600,7 +9646,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4396597",
@@ -9661,7 +9707,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4396596",
@@ -9722,7 +9768,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -9768,7 +9814,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -9814,7 +9860,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:48+00:00"
   },
   {
     "id": "wttj:4283504",
@@ -9864,7 +9910,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4283494",
@@ -9914,7 +9960,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4185857",
@@ -9967,7 +10013,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4182096",
@@ -10013,7 +10059,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4058419",
@@ -10063,7 +10109,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3847930",
@@ -10114,7 +10160,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4395345",
@@ -10158,7 +10204,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4284604",
@@ -10205,7 +10251,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4284577",
@@ -10254,7 +10300,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4284439",
@@ -10303,7 +10349,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4200690",
@@ -10364,7 +10410,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4395197",
@@ -10417,7 +10463,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4394675",
@@ -10459,7 +10505,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4394637",
@@ -10499,7 +10545,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4316935",
@@ -10547,7 +10593,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4255736",
@@ -10600,7 +10646,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4394186",
@@ -10664,7 +10710,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4394040",
@@ -10708,7 +10754,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4394024",
@@ -10752,7 +10798,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4394007",
@@ -10803,7 +10849,7 @@
     ],
     "benefits_count": 5,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4393914",
@@ -10860,7 +10906,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4393898",
@@ -10905,7 +10951,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4393877",
@@ -10963,7 +11009,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4393776",
@@ -11004,7 +11050,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3588722",
@@ -11049,7 +11095,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:23+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4393097",
@@ -11090,7 +11136,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4393058",
@@ -11131,7 +11177,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4299597",
@@ -11178,7 +11224,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4392056",
@@ -11227,7 +11273,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4249065",
@@ -11290,7 +11336,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4391910",
@@ -11334,7 +11380,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4391831",
@@ -11383,7 +11429,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4200312",
@@ -11428,7 +11474,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4388870",
@@ -11468,7 +11514,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4388662",
@@ -11525,7 +11571,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4342596",
@@ -11577,7 +11623,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4108290",
@@ -11629,7 +11675,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4056048",
@@ -11677,7 +11723,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4314618",
@@ -11727,7 +11773,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4387334",
@@ -11780,7 +11826,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4387103",
@@ -11836,7 +11882,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4194716",
@@ -11886,7 +11932,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4009455",
@@ -11941,7 +11987,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4396315",
@@ -11988,7 +12034,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4396314",
@@ -12036,7 +12082,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4396313",
@@ -12082,7 +12128,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384204",
@@ -12134,7 +12180,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384203",
@@ -12186,7 +12232,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384202",
@@ -12238,7 +12284,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4385859",
@@ -12280,7 +12326,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4385662",
@@ -12335,7 +12381,7 @@
     ],
     "benefits_count": 26,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4385661",
@@ -12390,7 +12436,7 @@
     ],
     "benefits_count": 26,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4385490",
@@ -12440,7 +12486,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4385476",
@@ -12497,7 +12543,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4169990",
@@ -12543,7 +12589,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4385141",
@@ -12590,7 +12636,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3979521",
@@ -12641,7 +12687,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384726",
@@ -12685,7 +12731,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384617",
@@ -12733,7 +12779,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384597",
@@ -12786,7 +12832,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3924533",
@@ -12834,7 +12880,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384398",
@@ -12884,7 +12930,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384249",
@@ -12939,7 +12985,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384246",
@@ -12993,7 +13039,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384188",
@@ -13049,7 +13095,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384187",
@@ -13105,7 +13151,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4384039",
@@ -13152,7 +13198,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3997964",
@@ -13210,7 +13256,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-14T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4273575",
@@ -13270,7 +13316,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4028936",
@@ -13322,7 +13368,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4004663",
@@ -13376,7 +13422,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3812851",
@@ -13434,7 +13480,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3812823",
@@ -13495,7 +13541,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3812812",
@@ -13547,7 +13593,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3812811",
@@ -13602,7 +13648,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3655472",
@@ -13652,7 +13698,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3997961",
@@ -13704,7 +13750,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-11-30T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4274147",
@@ -13761,7 +13807,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4161912",
@@ -13806,7 +13852,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4273164",
@@ -13863,7 +13909,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4382802",
@@ -13914,7 +13960,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4374590",
@@ -13959,7 +14005,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3781518",
@@ -14004,7 +14050,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:2854567",
@@ -14046,7 +14092,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:2198970",
@@ -14102,7 +14148,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4282756",
@@ -14143,7 +14189,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4382344",
@@ -14192,7 +14238,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4382189",
@@ -14243,7 +14289,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4381539",
@@ -14291,7 +14337,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4381498",
@@ -14335,7 +14381,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4381496",
@@ -14387,7 +14433,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -14431,7 +14477,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4173804",
@@ -14478,7 +14524,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4173803",
@@ -14525,7 +14571,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4173789",
@@ -14572,7 +14618,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4173788",
@@ -14619,7 +14665,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4380540",
@@ -14666,7 +14712,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4379931",
@@ -14722,7 +14768,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4321555",
@@ -14772,7 +14818,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4311472",
@@ -14825,7 +14871,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4379389",
@@ -14873,7 +14919,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4379386",
@@ -14925,7 +14971,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4379366",
@@ -14977,7 +15023,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4379359",
@@ -15031,7 +15077,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4379230",
@@ -15079,7 +15125,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3753845",
@@ -15136,7 +15182,7 @@
     ],
     "benefits_count": 11,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4311291",
@@ -15188,7 +15234,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4377636",
@@ -15240,7 +15286,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4377171",
@@ -15287,7 +15333,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4043800",
@@ -15338,7 +15384,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376888",
@@ -15383,7 +15429,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376848",
@@ -15445,7 +15491,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376808",
@@ -15488,7 +15534,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376564",
@@ -15533,7 +15579,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376532",
@@ -15576,7 +15622,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376531",
@@ -15617,7 +15663,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4376530",
@@ -15655,7 +15701,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4375873",
@@ -15712,7 +15758,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4245835",
@@ -15760,7 +15806,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4049862",
@@ -15808,7 +15854,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4374324",
@@ -15853,7 +15899,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4271321",
@@ -15898,7 +15944,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4373853",
@@ -15955,7 +16001,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4373822",
@@ -15996,7 +16042,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-08T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4276379",
@@ -16060,7 +16106,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4276378",
@@ -16124,7 +16170,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4276377",
@@ -16188,7 +16234,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4275953",
@@ -16251,7 +16297,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4275952",
@@ -16314,7 +16360,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4275951",
@@ -16377,7 +16423,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4275805",
@@ -16437,7 +16483,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4275804",
@@ -16497,7 +16543,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4275803",
@@ -16557,7 +16603,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3599981",
@@ -16607,7 +16653,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3599980",
@@ -16657,7 +16703,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4159182",
@@ -16708,7 +16754,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4157080",
@@ -16756,7 +16802,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4271165",
@@ -16813,7 +16859,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4372914",
@@ -16862,7 +16908,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4372912",
@@ -16909,7 +16955,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4372905",
@@ -16958,7 +17004,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4372898",
@@ -17015,7 +17061,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:24+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4371847",
@@ -17067,7 +17113,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4371200",
@@ -17111,7 +17157,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3962599",
@@ -17165,7 +17211,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3962594",
@@ -17223,56 +17269,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
-  },
-  {
-    "id": "wttj:4370120",
-    "title": "Stage Développement Logiciel - Défense (H/F)",
-    "company": "Atos",
-    "company_slug": "atos",
-    "city": "Six-Fours",
-    "cities": [
-      "Six-Fours"
-    ],
-    "department": "Var",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "Stage",
-    "remote": "",
-    "category": "eng",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 0,
-    "published_at": "2026-11-06T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/atos/jobs/stage-developpement-logiciel-defense-h-f_six-fours?o=ATOS_VzbRz0Q",
-    "source": "wttj",
-    "stack": [
-      "C++",
-      "Java",
-      "Angular",
-      "Python"
-    ],
-    "soft_skills": [
-      "Rédaction technique"
-    ],
-    "description": "Rejoignez une aventure qui a du sens. \nEt si votre prochain défi avait un impact direct sur la défense nationale ?\nContribuez aux systèmes numériques utilisés par les forces sur le terrain.\n\nAu sein de Defense Digital Solutions (DDS), entité d’Eviden spécialisée dans les systèmes critiques de défense, nous développons des logiciels utilisés par les forces armées pour partager, comprendre et exploiter l’information tactique en opération.\nPour cela vous rejoindrez une équipe pluridisciplinaire travaillant sur des systèmes tactiques opérationnels.\n\nVos missions à nos côtés :\n\n•Développement de fonctionnalités•Correction de faits techniques•Tests unitaires•Rédaction de spécifications fonctionnelles générales ;•Rédaction de spécifications fonctionnelles détaillées ;•Accompagnement à la recette  Vous interviendrez sur des systèmes qui doivent fonctionner en environnement contraint, parfois déconnecté, avec des exigences de fiabilité non négociables.\n Vous travaillerez aux côtés d'architectes logiciels, d'analystes fonctionnels, d'experts métier et d'anciens opérationnels militaires qui connaissent le terrain mieux que quiconque.\n\n Environnement technique\n (A adapter en fonction des compétences)\n\n Langages : Java, C++, Python, Angular\n Pratiques : DevSecOps, CI/CD, tests automatisés",
-    "description_excerpt": "Rejoignez une aventure qui a du sens. \nEt si votre prochain défi avait un impact direct sur la défense nationale ?\nContribuez aux systèmes numériques utilisés par les forces sur le terrain.\n\nAu sein de Defense Digital Solutions (DDS), entité d’Eviden spécialisée dans les systèmes critiques de défense, nous développons des logiciels…",
-    "profile_excerpt": "Description du profil :\n\nProfil recherché\n\nEtudiant BAC+5 (Ecole d’ingénieur ou université) en cours de validation ;\nDes notions en développement informatique ;\nTravail en équipe et excellentes qualités relationnelles et d’écoute ;\nVous disposez d’une rigueur d’analyse, êtes…",
-    "experience": "Débutant",
-    "education_level": "bac_5",
-    "remote_detail": null,
-    "apply_url": "https://atos.contactrh.com/jobs/10425/44556861",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/VWbbQMz2WwzAubHAY4D-kRNnVCKQD4vGA5IiJFwvtOs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8yODI1LzE1NjM5Ni85MDEzYmYxNS0xMWJkLTQ3MjAtOTk1MS1lY2Y3NWRjZGM3YTcuanBn",
-    "benefits_preview": [
-      "Plan de développement professionnel",
-      "Entre 3-4 jours de télétravail",
-      "Équipe dédiée à la Diversité & inclusivité",
-      "Prime de cooptation",
-      "Compte épargne-temps (CET)"
-    ],
-    "benefits_count": 12,
-    "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4369746",
@@ -17318,7 +17315,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4369728",
@@ -17368,7 +17365,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4319118",
@@ -17432,7 +17429,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4369323",
@@ -17503,7 +17500,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4369063",
@@ -17553,7 +17550,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4368763",
@@ -17597,46 +17594,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-04T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
-  },
-  {
-    "id": "wttj:4368712",
-    "title": "Architecte Cloud",
-    "company": "Capgemini",
-    "company_slug": "capgemini",
-    "city": "Valbonne",
-    "cities": [
-      "Valbonne"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "ponctuel",
-    "category": "architecte",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 10,
-    "published_at": "2026-11-05T17:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/architecte-cloud_valbonne_CAPGE_e9QXaxK?o=CAPGE_e9QXaxK",
-    "source": "wttj",
-    "stack": [
-      "Azure",
-      "AWS"
-    ],
-    "soft_skills": [],
-    "description": "Au sein d’une équipe pluridisciplinaire vos missions seront de :\n • Gérer des projets de transformation Cloud de bout en bout :  se positionner comme expert dans votre domaine, et participer à la construction de la réponse aux appels d’offre.\n • Concevoir et développer des solutions Cloud opérationnelles : en participant à création de l’architecture projet, en proposant des solutions innovantes et compétitives pour nos clients et en accompagnant les équipes techniques du développement au déploiement.\n • Garantir le respect des standards d’architecture : participer à la rédaction de la documentation, et à la définition des standards.\n • Participer à la stratégie de l’agence paloise : en capitalisant vos expériences et en développant l’offre proposée par les équipes.",
-    "description_excerpt": "Au sein d’une équipe pluridisciplinaire vos missions seront de :\n • Gérer des projets de transformation Cloud de bout en bout :  se positionner comme expert dans votre domaine, et participer à la construction de la réponse aux appels d’offre.\n • Concevoir et développer des solutions Cloud opérationnelles : en participant à création de…",
-    "profile_excerpt": "Description du profil :\n\n Votre profil : \n • Vous êtes de formation supérieure en informatique BAC +4/5,\n • Vous disposez d’une expérience de 5 ans minimum dans un poste similaire et d’une expertise spécifique sur les architectures cloud AWS et/ou AZURE,\n • Vous possédez des…",
-    "experience": null,
-    "education_level": "bac_5",
-    "remote_detail": "ponctuel",
-    "apply_url": "https://capgemini-service-sas.contactrh.com/jobs/10425/44555639",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/PZzi5QvhXoKjvO-JUEuZf0KR2edPciFYAF3dFVYia34/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81NTEwLzE0OTQzMy83MTk0Y2EzNy1mODIxLTQyOWQtOGI4NS02NjQwN2U3NWUxOTguanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4368567",
@@ -17681,7 +17639,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4368455",
@@ -17728,59 +17686,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
-  },
-  {
-    "id": "wttj:4368519",
-    "title": "Data Architect",
-    "company": "Capgemini",
-    "company_slug": "capgemini",
-    "city": "Aix En Provence",
-    "cities": [
-      "Aix En Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "hybride",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 10,
-    "published_at": "2026-11-05T16:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/data-architect_aix-en-provence_CAPGE_YbKmVmY?o=CAPGE_YbKmVmY",
-    "source": "wttj",
-    "stack": [
-      "Hadoop",
-      "Java",
-      "Kubernetes",
-      "NoSQL",
-      "Scala",
-      "Azure",
-      "Kafka",
-      "AWS",
-      "Docker",
-      "SQL",
-      "Python"
-    ],
-    "soft_skills": [
-      "Gestion des données",
-      "Communication",
-      "Collaboration et travail d'équipe"
-    ],
-    "description": "Nous recherchons un(e) Solution Architect Data passionné(e) et expérimenté(e) pour rejoindre notre département au sein de l’agence d’Aix en Provence. Vous jouerez un rôle clé dans la conception et la mise en œuvre de solutions de données robustes et innovantes pour soutenir nos projets stratégiques. \n Votre rôle consistera à :\n - Concevoir des architectures de données robustes et évolutives pour les projets.\n - Travailler en étroite collaboration avec les équipes de Data Engineering, Data Science et DevOps…\n - Évaluer et sélectionner les technologies et outils appropriés pour répondre aux besoins spécifiques des projets.\n - Assurer la gouvernance des données.\n - Participer à la définition des stratégies de gestion des données et des meilleures pratiques pour garantir la qualité et l’intégrité des données.\n - Encadrer et former les membres de l’équipe sur les meilleures pratiques en matière d’architecture de données et de solutions technologiques.\n - Participer aux appels d’offres et propositions commerciales\n - Contribuer à l’évolution de la pratique d’architecture des données en animant une communauté thématique ou dispensant des formations.",
-    "description_excerpt": "Nous recherchons un(e) Solution Architect Data passionné(e) et expérimenté(e) pour rejoindre notre département au sein de l’agence d’Aix en Provence. Vous jouerez un rôle clé dans la conception et la mise en œuvre de solutions de données robustes et innovantes pour soutenir nos projets stratégiques. \n Votre rôle consistera à :\n -…",
-    "profile_excerpt": "Description du profil :\n\n Profil \n\n- Diplôme en Informatique, Ingénierie des Données, ou domaine connexe.\n - Expérience significative en tant que Solution Architect Data, avec une expertise démontrée dans la conception d’architectures de données pour des projets complexes.\n -…",
-    "experience": null,
-    "education_level": "bac_5",
-    "remote_detail": "hybride",
-    "apply_url": "https://capgemini-service-sas.contactrh.com/jobs/10425/44555496",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/PZzi5QvhXoKjvO-JUEuZf0KR2edPciFYAF3dFVYia34/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81NTEwLzE0OTQzMy83MTk0Y2EzNy1mODIxLTQyOWQtOGI4NS02NjQwN2U3NWUxOTguanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:3566185",
@@ -17829,7 +17735,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4367126",
@@ -17877,7 +17783,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4366990",
@@ -17930,7 +17836,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4366954",
@@ -17976,7 +17882,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4365547",
@@ -18028,7 +17934,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:4273248",
@@ -18090,7 +17996,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:2076627",
@@ -18152,7 +18058,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:49+00:00"
   },
   {
     "id": "wttj:2076626",
@@ -18214,7 +18120,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4364356",
@@ -18277,7 +18183,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4364354",
@@ -18337,7 +18243,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4364353",
@@ -18390,7 +18296,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4364352",
@@ -18441,7 +18347,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4364351",
@@ -18500,7 +18406,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4132462",
@@ -18547,7 +18453,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023490",
@@ -18617,7 +18523,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4363783",
@@ -18664,7 +18570,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4363305",
@@ -18712,7 +18618,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4363303",
@@ -18757,7 +18663,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4363287",
@@ -18802,7 +18708,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4363285",
@@ -18849,7 +18755,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4363207",
@@ -18903,7 +18809,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4362669",
@@ -18952,7 +18858,7 @@
     ],
     "benefits_count": 11,
     "start_date": "2026-08-31T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4362166",
@@ -19011,7 +18917,7 @@
     ],
     "benefits_count": 5,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4142833",
@@ -19068,7 +18974,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023647",
@@ -19116,7 +19022,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023567",
@@ -19171,7 +19077,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023466",
@@ -19231,7 +19137,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4359535",
@@ -19276,7 +19182,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4358957",
@@ -19330,7 +19236,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4161792",
@@ -19379,7 +19285,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4159010",
@@ -19427,7 +19333,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3924358",
@@ -19474,7 +19380,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4358574",
@@ -19533,7 +19439,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4357774",
@@ -19587,7 +19493,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4357184",
@@ -19635,7 +19541,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4357102",
@@ -19674,7 +19580,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4159408",
@@ -19726,7 +19632,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4159407",
@@ -19778,7 +19684,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023748",
@@ -19845,7 +19751,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023636",
@@ -19901,7 +19807,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023601",
@@ -19959,7 +19865,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4023588",
@@ -20019,7 +19925,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355437",
@@ -20068,7 +19974,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355427",
@@ -20114,7 +20020,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355354",
@@ -20160,7 +20066,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355305",
@@ -20209,7 +20115,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355301",
@@ -20258,7 +20164,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355300",
@@ -20307,7 +20213,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355291",
@@ -20354,7 +20260,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355285",
@@ -20407,7 +20313,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355276",
@@ -20454,7 +20360,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355193",
@@ -20499,7 +20405,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4355146",
@@ -20545,7 +20451,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4353376",
@@ -20600,7 +20506,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4352910",
@@ -20652,7 +20558,7 @@
     ],
     "benefits_count": 19,
     "start_date": "2026-10-26T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4352721",
@@ -20706,7 +20612,7 @@
     ],
     "benefits_count": 20,
     "start_date": "2026-11-30T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4259996",
@@ -20757,7 +20663,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351944",
@@ -20817,7 +20723,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351931",
@@ -20866,7 +20772,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4135622",
@@ -20922,7 +20828,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351354",
@@ -20972,7 +20878,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351280",
@@ -21027,7 +20933,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351275",
@@ -21078,7 +20984,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351274",
@@ -21130,7 +21036,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351273",
@@ -21179,7 +21085,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351269",
@@ -21231,7 +21137,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351267",
@@ -21289,7 +21195,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351266",
@@ -21344,7 +21250,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4351237",
@@ -21394,7 +21300,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4249504",
@@ -21438,7 +21344,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4135623",
@@ -21494,7 +21400,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3744108",
@@ -21554,7 +21460,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4349124",
@@ -21606,7 +21512,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4348492",
@@ -21659,7 +21565,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4348322",
@@ -21706,7 +21612,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4348310",
@@ -21752,7 +21658,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4348230",
@@ -21816,7 +21722,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4348221",
@@ -21871,7 +21777,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4347053",
@@ -21917,7 +21823,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4347052",
@@ -21963,7 +21869,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4346543",
@@ -22012,7 +21918,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4346542",
@@ -22064,7 +21970,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4346538",
@@ -22115,7 +22021,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4118417",
@@ -22164,7 +22070,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4346305",
@@ -22213,7 +22119,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4346298",
@@ -22259,7 +22165,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4345700",
@@ -22318,7 +22224,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4343654",
@@ -22377,7 +22283,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4236836",
@@ -22435,7 +22341,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4343295",
@@ -22481,7 +22387,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4004733",
@@ -22543,7 +22449,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4004732",
@@ -22605,7 +22511,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4004731",
@@ -22667,7 +22573,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3758232",
@@ -22723,7 +22629,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339259",
@@ -22772,7 +22678,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339255",
@@ -22818,7 +22724,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339248",
@@ -22873,7 +22779,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339093",
@@ -22925,7 +22831,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339038",
@@ -22977,7 +22883,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339033",
@@ -23031,7 +22937,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339032",
@@ -23084,7 +22990,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339025",
@@ -23128,7 +23034,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4339015",
@@ -23181,7 +23087,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4338861",
@@ -23230,7 +23136,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4338735",
@@ -23295,7 +23201,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3723081",
@@ -23343,7 +23249,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3580377",
@@ -23400,7 +23306,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4336813",
@@ -23448,7 +23354,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4335947",
@@ -23498,7 +23404,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4334471",
@@ -23564,7 +23470,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2026-11-15T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4334470",
@@ -23630,7 +23536,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2026-11-15T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4334469",
@@ -23696,7 +23602,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2026-11-15T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4334337",
@@ -23756,7 +23662,7 @@
     ],
     "benefits_count": 20,
     "start_date": "2026-10-15T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4334025",
@@ -23801,7 +23707,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4331581",
@@ -23856,7 +23762,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4331037",
@@ -23898,7 +23804,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4331011",
@@ -23943,7 +23849,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4330965",
@@ -23995,7 +23901,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4330579",
@@ -24058,7 +23964,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4330578",
@@ -24121,7 +24027,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4330577",
@@ -24184,7 +24090,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4330070",
@@ -24224,7 +24130,7 @@
     ],
     "benefits_count": 3,
     "start_date": "2026-11-08T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4273257",
@@ -24289,7 +24195,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:2739126",
@@ -24354,7 +24260,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:2739125",
@@ -24419,7 +24325,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4329631",
@@ -24474,7 +24380,7 @@
     ],
     "benefits_count": 25,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4329097",
@@ -24521,7 +24427,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4329049",
@@ -24570,7 +24476,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4329044",
@@ -24615,7 +24521,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4328898",
@@ -24667,7 +24573,7 @@
     ],
     "benefits_count": 35,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4328879",
@@ -24724,7 +24630,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3781403",
@@ -24767,7 +24673,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3235984",
@@ -24816,7 +24722,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4325986",
@@ -24857,7 +24763,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-10-25T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4325861",
@@ -24961,7 +24867,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-24T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4109279",
@@ -25010,7 +24916,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4106856",
@@ -25073,7 +24979,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4324648",
@@ -25122,7 +25028,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4323818",
@@ -25173,7 +25079,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4323814",
@@ -25218,7 +25124,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4124699",
@@ -25269,7 +25175,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4322441",
@@ -25321,7 +25227,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4181100",
@@ -25389,7 +25295,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:25+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4319816",
@@ -25447,7 +25353,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-10-25T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4319815",
@@ -25505,7 +25411,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-10-25T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4319814",
@@ -25563,7 +25469,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-10-25T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4319813",
@@ -25621,7 +25527,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-10-25T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4094287",
@@ -25682,7 +25588,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4094286",
@@ -25743,7 +25649,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4094285",
@@ -25804,7 +25710,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316936",
@@ -25856,7 +25762,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316934",
@@ -25905,7 +25811,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316933",
@@ -25953,7 +25859,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316931",
@@ -26002,7 +25908,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316419",
@@ -26063,7 +25969,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316418",
@@ -26124,7 +26030,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4316417",
@@ -26185,7 +26091,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4314731",
@@ -26234,7 +26140,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4213660",
@@ -26285,7 +26191,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4314271",
@@ -26329,183 +26235,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
-  },
-  {
-    "id": "wttj:4207436",
-    "title": "Product Builder - Expérience Digitale (DXP)",
-    "company": "Hello Pomelo",
-    "company_slug": "hello-pomelo",
-    "city": "Marseille",
-    "cities": [
-      "Marseille"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "ponctuel",
-    "category": "product",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-05T14:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/hello-pomelo/jobs/product-builder-experience-digitale-dxp_marseille?o=HP_e4JDJZL",
-    "source": "wttj",
-    "stack": [
-      "Claude",
-      "Figma"
-    ],
-    "soft_skills": [
-      "Design visuel",
-      "Intégration de technologies",
-      "Design d'interfaces utilisateur",
-      "Design organisationnel",
-      "Communication"
-    ],
-    "description": "Nous recherchons un(e) Product Builder pour contribuer aux nouveaux projets d’expérience digitale, de la conception de parcours à fort impact ROI jusqu’à l’intégration front-end de la solution.\nTu es responsable de la vision produit tout au long du projet : identification des points d’impact business, déploiement d’une méthodologie de conception rigoureuse (composants, tokens, variables) et garant de la qualité finale front-end du produit, avec l’appui de l’IA agentique et des équipes techniques.\nTu t’adresses principalement à des décideurs métiers et digitaux (Direction Marketing, Digital, e-commerce, DSI, Direction Générale) d’ETI et de grands comptes.\n🎨 Tes missions\n• Assurer un conseil pro-actif sur les enjeux d’acquisition, de conversion et de fidélisation clients\n\n• Concevoir des produits grâce à ton expertise UX et UI, en garantissant une intégration front-end fluide des solutions (documentation, SEO, performances et accessibilité)\n\n• Poser les fondations de conception (architecture, choix technologiques, orientations produit) et incarner l’exigence de qualité\n\n• Intégrer les différents parcours de la solution en appliquant les bonnes pratiques de développement (MCP, sprints courts, workflow agentique)\n\n💻 Vision technique\n• Design System\n\n• CMS headless et architectures composables\n\n• Compétences d’intégration et maîtrise des technologies front-end\n\n• Recommandations techniques auprès des clients\n\n📈 Vision Growth UX\n• Parcours qui convertissent\n\n• Vision UX : comprendre les utilisateurs et la donnée\n\n• Vision UI : le sens du détail et la patte graphique\n\n• Conseil business et produit pour créer de la croissance",
-    "description_excerpt": "Nous recherchons un(e) Product Builder pour contribuer aux nouveaux projets d’expérience digitale, de la conception de parcours à fort impact ROI jusqu’à l’intégration front-end de la solution.\nTu es responsable de la vision produit tout au long du projet : identification des points d’impact business, déploiement d’une méthodologie de…",
-    "profile_excerpt": "Tu es reconnu(e) pour ta curiosité, ta sensibilité produit et ta capacité à creuser des sujets UX et techniques.\nTu intègres l’IA dans ton workflow quotidien, pour produire plus intelligemment et de manière structurée.\nTu disposes idéalement de :\n• Une première expérience en…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "ponctuel",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/paVzuXtncOL-MazazMSxu2viLkj07UMk17ctm84JRVI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8yNzMzLzE2Njg0NC80OTMwMzFlNC01ZTdmLTRjOTgtODZjZS03YTNlMTViZTE1ZTMucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": "2026-08-31T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
-  },
-  {
-    "id": "wttj:4207435",
-    "title": "Product Builder - Expérience Digitale (DXP)",
-    "company": "Hello Pomelo",
-    "company_slug": "hello-pomelo",
-    "city": "Marseille",
-    "cities": [
-      "Marseille"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "ponctuel",
-    "category": "product",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-05T14:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/hello-pomelo/jobs/product-builder-experience-digitale-dxp_marseille?o=HP_e4JDJZL",
-    "source": "wttj",
-    "stack": [
-      "Claude",
-      "Figma"
-    ],
-    "soft_skills": [
-      "Design visuel",
-      "Intégration de technologies",
-      "Design d'interfaces utilisateur",
-      "Design organisationnel",
-      "Communication"
-    ],
-    "description": "Nous recherchons un(e) Product Builder pour contribuer aux nouveaux projets d’expérience digitale, de la conception de parcours à fort impact ROI jusqu’à l’intégration front-end de la solution.\nTu es responsable de la vision produit tout au long du projet : identification des points d’impact business, déploiement d’une méthodologie de conception rigoureuse (composants, tokens, variables) et garant de la qualité finale front-end du produit, avec l’appui de l’IA agentique et des équipes techniques.\nTu t’adresses principalement à des décideurs métiers et digitaux (Direction Marketing, Digital, e-commerce, DSI, Direction Générale) d’ETI et de grands comptes.\n🎨 Tes missions\n• Assurer un conseil pro-actif sur les enjeux d’acquisition, de conversion et de fidélisation clients\n\n• Concevoir des produits grâce à ton expertise UX et UI, en garantissant une intégration front-end fluide des solutions (documentation, SEO, performances et accessibilité)\n\n• Poser les fondations de conception (architecture, choix technologiques, orientations produit) et incarner l’exigence de qualité\n\n• Intégrer les différents parcours de la solution en appliquant les bonnes pratiques de développement (MCP, sprints courts, workflow agentique)\n\n💻 Vision technique\n• Design System\n\n• CMS headless et architectures composables\n\n• Compétences d’intégration et maîtrise des technologies front-end\n\n• Recommandations techniques auprès des clients\n\n📈 Vision Growth UX\n• Parcours qui convertissent\n\n• Vision UX : comprendre les utilisateurs et la donnée\n\n• Vision UI : le sens du détail et la patte graphique\n\n• Conseil business et produit pour créer de la croissance",
-    "description_excerpt": "Nous recherchons un(e) Product Builder pour contribuer aux nouveaux projets d’expérience digitale, de la conception de parcours à fort impact ROI jusqu’à l’intégration front-end de la solution.\nTu es responsable de la vision produit tout au long du projet : identification des points d’impact business, déploiement d’une méthodologie de…",
-    "profile_excerpt": "Tu es reconnu(e) pour ta curiosité, ta sensibilité produit et ta capacité à creuser des sujets UX et techniques.\nTu intègres l’IA dans ton workflow quotidien, pour produire plus intelligemment et de manière structurée.\nTu disposes idéalement de :\n• Une première expérience en…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "ponctuel",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/paVzuXtncOL-MazazMSxu2viLkj07UMk17ctm84JRVI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8yNzMzLzE2Njg0NC80OTMwMzFlNC01ZTdmLTRjOTgtODZjZS03YTNlMTViZTE1ZTMucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": "2026-08-31T22:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
-  },
-  {
-    "id": "wttj:3616484",
-    "title": "Chef de Projet IA @eXalt PROVENCE",
-    "company": "eXalt",
-    "company_slug": "exalt",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "hybride",
-    "category": "data",
-    "profession": null,
-    "salary": "45000–55000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-10-05T09:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/exalt/jobs/chef-de-projet-ia-exalt-provence_aix-en-provence?o=EXALT_MGaQM6V",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [],
-    "description": "eXalt Provence poursuit son développement dans le domaine de l’intelligence artificielle et recherche un(e) Chef de Projet IA passionné(e) par les technologies d’agents intelligents, les solutions conversationnelles et les applications concrètes de l’IA dans l’entreprise.\nIntégré(e) à notre équipe d’Aix-en-Provence 📍, vous piloterez des projets d’intégration et d’implémentation d’agents IA (assistants, copilotes, chatbots, agents autonomes, etc.) pour nos clients grands comptes engagés dans leur transformation digitale.\nVos missions :\n🧩 Cadrer les besoins métiers et définir les cas d’usage IA pertinents en lien avec les équipes internes et les clients.\n🗺️ Piloter les projets IA de bout en bout : de la phase de conception à la mise en production, en garantissant la qualité, les délais et la satisfaction client.\n🤖 Concevoir et superviser l’implémentation d’agents IA (LLM, copilotes, chatbots, agents autonomes, assistants métiers, etc.) à l’aide des frameworks et API du marché (OpenAI, Anthropic, Hugging Face, LangChain, etc.).\n⚙️ Collaborer avec les équipes Data, Dev et Produit pour assurer l’intégration fluide des solutions IA dans les systèmes existants.\n📊 Assurer une veille technologique active sur les avancées en IA générative, agentic AI, NLP, et orchestration d’agents pour proposer des solutions toujours plus innovantes.\n💬 Accompagner les clients dans la conduite du changement et la compréhension des impacts métiers liés à l’IA.",
-    "description_excerpt": "eXalt Provence poursuit son développement dans le domaine de l’intelligence artificielle et recherche un(e) Chef de Projet IA passionné(e) par les technologies d’agents intelligents, les solutions conversationnelles et les applications concrètes de l’IA dans l’entreprise.\nIntégré(e) à notre équipe d’Aix-en-Provence 📍, vous piloterez des…",
-    "profile_excerpt": "🎓 Formation supérieure (Bac+5) en informatique, data ou équivalent.\n💼 Minimum 5 ans d’expérience dans la gestion de projets IT / Data / IA.\n🧠 Bonne compréhension des modèles de langage (LLM) et de leur intégration dans des environnements applicatifs.\n🛠️ Connaissance des technos…",
-    "experience": "5–7 ans",
-    "education_level": "bac_5",
-    "remote_detail": "hybride",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/AN8wJccTZZxIH3cefPgChVp2H89aNvuPrfCHeG6x5YA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby85NDkwLzE1ODYxNy9iZWU2MTBhMy05MmYxLTQwMDgtYjEzMC0xMmE2NjkwZWJiYjQucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Mentorat",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "RTT / Jour de repos",
-      "Partenariat avec des associations",
-      "Collations à volonté"
-    ],
-    "benefits_count": 17,
-    "start_date": "2025-11-30T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
-  },
-  {
-    "id": "wttj:3616483",
-    "title": "Chef de Projet IA @eXalt PROVENCE",
-    "company": "eXalt",
-    "company_slug": "exalt",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "hybride",
-    "category": "data",
-    "profession": null,
-    "salary": "45000–55000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-10-05T09:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/exalt/jobs/chef-de-projet-ia-exalt-provence_aix-en-provence?o=EXALT_MGaQM6V",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [],
-    "description": "eXalt Provence poursuit son développement dans le domaine de l’intelligence artificielle et recherche un(e) Chef de Projet IA passionné(e) par les technologies d’agents intelligents, les solutions conversationnelles et les applications concrètes de l’IA dans l’entreprise.\nIntégré(e) à notre équipe d’Aix-en-Provence 📍, vous piloterez des projets d’intégration et d’implémentation d’agents IA (assistants, copilotes, chatbots, agents autonomes, etc.) pour nos clients grands comptes engagés dans leur transformation digitale.\nVos missions :\n🧩 Cadrer les besoins métiers et définir les cas d’usage IA pertinents en lien avec les équipes internes et les clients.\n🗺️ Piloter les projets IA de bout en bout : de la phase de conception à la mise en production, en garantissant la qualité, les délais et la satisfaction client.\n🤖 Concevoir et superviser l’implémentation d’agents IA (LLM, copilotes, chatbots, agents autonomes, assistants métiers, etc.) à l’aide des frameworks et API du marché (OpenAI, Anthropic, Hugging Face, LangChain, etc.).\n⚙️ Collaborer avec les équipes Data, Dev et Produit pour assurer l’intégration fluide des solutions IA dans les systèmes existants.\n📊 Assurer une veille technologique active sur les avancées en IA générative, agentic AI, NLP, et orchestration d’agents pour proposer des solutions toujours plus innovantes.\n💬 Accompagner les clients dans la conduite du changement et la compréhension des impacts métiers liés à l’IA.",
-    "description_excerpt": "eXalt Provence poursuit son développement dans le domaine de l’intelligence artificielle et recherche un(e) Chef de Projet IA passionné(e) par les technologies d’agents intelligents, les solutions conversationnelles et les applications concrètes de l’IA dans l’entreprise.\nIntégré(e) à notre équipe d’Aix-en-Provence 📍, vous piloterez des…",
-    "profile_excerpt": "🎓 Formation supérieure (Bac+5) en informatique, data ou équivalent.\n💼 Minimum 5 ans d’expérience dans la gestion de projets IT / Data / IA.\n🧠 Bonne compréhension des modèles de langage (LLM) et de leur intégration dans des environnements applicatifs.\n🛠️ Connaissance des technos…",
-    "experience": "5–7 ans",
-    "education_level": "bac_5",
-    "remote_detail": "hybride",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/AN8wJccTZZxIH3cefPgChVp2H89aNvuPrfCHeG6x5YA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby85NDkwLzE1ODYxNy9iZWU2MTBhMy05MmYxLTQwMDgtYjEzMC0xMmE2NjkwZWJiYjQucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Mentorat",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "RTT / Jour de repos",
-      "Partenariat avec des associations",
-      "Collations à volonté"
-    ],
-    "benefits_count": 17,
-    "start_date": "2025-11-30T23:00:00Z",
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4311474",
@@ -26572,7 +26302,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4308904",
@@ -26639,7 +26369,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4308899",
@@ -26684,7 +26414,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4308896",
@@ -26730,7 +26460,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3283001",
@@ -26782,7 +26512,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3829043",
@@ -26853,7 +26583,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3828837",
@@ -26909,7 +26639,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3828807",
@@ -26962,7 +26692,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3829042",
@@ -27021,7 +26751,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3829002",
@@ -27073,7 +26803,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3828744",
@@ -27129,7 +26859,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:4083582",
@@ -27183,7 +26913,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:3921007",
@@ -27238,7 +26968,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   },
   {
     "id": "wttj:1128344",
@@ -27302,6 +27032,6 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-05T14:25:26+00:00"
+    "enriched_at": "2026-12-06T14:27:50+00:00"
   }
 ]
