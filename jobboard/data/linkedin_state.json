@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-06",
+  "last_generated_date": "2026-12-07",
   "bucket_last_used": {
     "eng-13": "2026-12-06",
     "eng-06": "2026-12-05",
@@ -9,7 +9,7 @@
     "data-13": "2026-11-23",
     "data-06": "2026-11-25",
     "data-83": "2026-12-02",
-    "data-paca": "2026-11-14",
+    "data-paca": "2026-12-07",
     "data-84": "2026-11-16",
     "product-13": "2026-11-20",
     "tech-adjacent-13": "2026-11-22",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "nexton-chef-de-projet-acquisition-digitale-traffic-manager-h-f-dcf586": "2026-11-22",
-    "voyage-prive-seo-growth-performance-analyst-m-f-d-d8ffc8": "2026-11-22",
-    "kincy-consultant-e-it-junior-pilotage-gouvernance-du-s-i-h-f-d58c70": "2026-11-22",
-    "airbus-helicopters-logiciel-r-d-chef-de-projet-deploiement-operationne-b6bcac": "2026-11-22",
-    "groupe-solly-azar-webmaster-referenceur-seo-h-f-af2d3a": "2026-11-22",
     "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-11-23",
     "b-hive-ingenieur-developpement-logiciel-embarque-fpga-6850c2": "2026-11-23",
     "expleo-technicien-integration-systemes-electriques-et-electroniques-em-f9baa4": "2026-11-23",
@@ -99,7 +94,12 @@
     "alten-developpeur-java-experimente-49bf7b": "2026-12-06",
     "cea-developpement-d-un-code-de-calcul-electromagnetique-dans-les-plasm-a0863e": "2026-12-06",
     "thales-architecture-et-mise-en-place-de-mecanismes-de-reaction-dans-de-958959": "2026-12-06",
-    "atos-developpeur-java-h-f-e737b0": "2026-12-06"
+    "atos-developpeur-java-h-f-e737b0": "2026-12-06",
+    "cma-cgm-group-tax-reporting-data-intern-automation-ai-january-2027-84a684": "2026-12-07",
+    "sopra-steria-expert-e-openshift-genai-aix-en-provence-91c38b": "2026-12-07",
+    "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-48576e": "2026-12-07",
+    "meritis-business-analyst-data-h-f-a72ce5": "2026-12-07",
+    "naval-group-fr-business-analyst-ingenierie-systeme-h-f-2d2226": "2026-12-07"
   },
   "last_published_date": "2026-12-06"
 }
