@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-07",
+  "last_generated_date": "2026-12-08",
   "bucket_last_used": {
     "eng-13": "2026-12-06",
     "eng-06": "2026-12-05",
@@ -10,7 +10,7 @@
     "data-06": "2026-11-25",
     "data-83": "2026-12-02",
     "data-paca": "2026-12-07",
-    "data-84": "2026-11-16",
+    "data-84": "2026-12-08",
     "product-13": "2026-11-20",
     "tech-adjacent-13": "2026-11-22",
     "tech-adjacent-06": "2026-11-24",
@@ -20,16 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-11-23",
-    "b-hive-ingenieur-developpement-logiciel-embarque-fpga-6850c2": "2026-11-23",
-    "expleo-technicien-integration-systemes-electriques-et-electroniques-em-f9baa4": "2026-11-23",
-    "expleo-ingenieur-developpement-logiciel-h-f-7f4e65": "2026-11-23",
-    "naval-group-fr-ingenieur-systeme-embarque-h-f-48c202": "2026-11-23",
-    "nexqt-geodata-scientist-junior-mobilite-routiere-carbone-dans-les-terr-f45552": "2026-11-23",
-    "bpce-solutions-informatiques-business-analyst-f-h-6455a4": "2026-11-23",
-    "vinci-energies-en-france-chef-fe-de-projet-innovation-ia-f-h-08f4a2": "2026-11-23",
-    "cgi-pmo-data-analyst-f-h-48fe2d": "2026-11-23",
-    "cve-charge-de-gestion-documentaire-et-donnees-contractuelles-h-f-16c207": "2026-11-23",
     "thales-ingenieur-customer-success-manager-h-f-3a0a86": "2026-11-24",
     "nalios-france-consultant-e-fonctionnel-odoo-69a267": "2026-11-24",
     "deloitte-ou-alternance-consultant-informatique-et-financement-de-l-inn-ed2ec1": "2026-11-24",
@@ -99,7 +89,11 @@
     "sopra-steria-expert-e-openshift-genai-aix-en-provence-91c38b": "2026-12-07",
     "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-48576e": "2026-12-07",
     "meritis-business-analyst-data-h-f-a72ce5": "2026-12-07",
-    "naval-group-fr-business-analyst-ingenierie-systeme-h-f-2d2226": "2026-12-07"
+    "naval-group-fr-business-analyst-ingenierie-systeme-h-f-2d2226": "2026-12-07",
+    "inrae-ingenieur-e-en-calcul-et-analyses-des-donnees-dimpact-du-changem-70be58": "2026-12-08",
+    "scalian-administrateur-bases-de-donnees-dba-n2-h-f-17e248": "2026-12-08",
+    "cgi-data-engineer-snowflake-f-h-fd312b": "2026-12-08",
+    "cgi-data-engineer-dbt-f-h-acd18f": "2026-12-08"
   },
   "last_published_date": "2026-12-06"
 }
