@@ -1,9 +1,9 @@
 {
-  "last_generated_date": "2026-12-08",
+  "last_generated_date": "2026-12-09",
   "bucket_last_used": {
     "eng-13": "2026-12-06",
     "eng-06": "2026-12-05",
-    "eng-83": "2026-11-30",
+    "eng-83": "2026-12-09",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-04",
     "data-13": "2026-11-23",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "thales-ingenieur-customer-success-manager-h-f-3a0a86": "2026-11-24",
-    "nalios-france-consultant-e-fonctionnel-odoo-69a267": "2026-11-24",
-    "deloitte-ou-alternance-consultant-informatique-et-financement-de-l-inn-ed2ec1": "2026-11-24",
-    "capgemini-consultante-consultant-transformation-digitale-senior-0e28b6": "2026-11-24",
-    "scalian-pmo-it-h-f-8635e7": "2026-11-24",
     "meritis-ingenieur-data-analyst-h-f-becb64": "2026-11-25",
     "vinci-energies-en-france-chef-fe-de-projet-innovation-ia-f-h-5b699e": "2026-11-25",
     "preventeo-ingenieur-logiciel-ia-preventeo-intelligence-f-h-7604c9": "2026-11-25",
@@ -93,7 +88,12 @@
     "inrae-ingenieur-e-en-calcul-et-analyses-des-donnees-dimpact-du-changem-70be58": "2026-12-08",
     "scalian-administrateur-bases-de-donnees-dba-n2-h-f-17e248": "2026-12-08",
     "cgi-data-engineer-snowflake-f-h-fd312b": "2026-12-08",
-    "cgi-data-engineer-dbt-f-h-acd18f": "2026-12-08"
+    "cgi-data-engineer-dbt-f-h-acd18f": "2026-12-08",
+    "naval-group-fr-developpeur-logiciel-digital-academie-h-f-9db7e0": "2026-12-09",
+    "cs-ingenieur-e-developpement-logiciel-cpp-defense-securite-toulon-f57227": "2026-12-09",
+    "naval-group-fr-concepteur-developpeur-logiciel-java-h-f-75814d": "2026-12-09",
+    "thales-ingenieur-developpeur-java-h-f-d76b17": "2026-12-09",
+    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-09"
   },
   "last_published_date": "2026-12-06"
 }

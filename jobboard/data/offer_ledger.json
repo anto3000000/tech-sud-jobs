@@ -1,4 +1,13 @@
 {
+"ats:amazonjobs:690487662c": {
+"category": "product",
+"city": "Marseille",
+"company": "Amazon",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"source": "amazonjobs",
+"title": "Station Process Excellence Manager, Process Excellence"
+},
 "ats:amazonjobs:amazon:abddfe97a3": {
 "category": "data",
 "city": "Provence-Alpes-Côte d'Azur",
@@ -56,7 +65,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Product Manager - Paris or Remote"
@@ -67,7 +76,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) -Automated Resolution"
@@ -78,7 +87,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Medical Software"
@@ -89,7 +98,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-10-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Growth Marketer"
@@ -100,7 +109,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m)"
@@ -111,7 +120,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Agentic Platform"
@@ -122,7 +131,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Security Software Engineer (x/f/m) - Tech Foundations"
@@ -155,7 +164,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services (Télétravail depuis Marseille)"
@@ -166,7 +175,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Fullstack Software Engineer"
@@ -177,7 +186,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Founding Product Manager - Claap"
@@ -188,7 +197,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe Support N2 Financial Services"
@@ -210,7 +219,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Data Analyst - Acquisition"
@@ -232,7 +241,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Product Builder - Mo (AI health companion)"
@@ -265,7 +274,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Security Engineer Junior - GRC"
@@ -276,7 +285,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-10-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Growth Marketer"
@@ -309,7 +318,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Data Engineer"
@@ -320,7 +329,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Mo Medical"
@@ -353,7 +362,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-10-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "AI Growth Manager Ads"
@@ -364,7 +373,7 @@
 "company": "lemlist",
 "contract": "CDD",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Tech recruiter"
@@ -408,7 +417,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Founding Product Marketing - Alan Precision"
@@ -441,7 +450,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Chief of Staff to the CTO"
@@ -463,7 +472,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Tech Foundations"
@@ -540,7 +549,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Software Engineer (Privacy) (x/f/m) - Tech Foundations"
@@ -562,7 +571,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Ops & Product Builder"
@@ -573,7 +582,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Product Lead - Growth"
@@ -595,7 +604,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Data Full Stack"
@@ -628,7 +637,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Care Expert Copilot"
@@ -650,7 +659,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Pre-Sales / Sales Engineer"
@@ -671,7 +680,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Analytics and pricing expert - Insurance"
@@ -715,7 +724,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Platform Engineer (x/f/m) - Tech Foundations"
@@ -726,7 +735,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Product Platform"
@@ -792,7 +801,7 @@
 "company": "Alan",
 "contract": "Stage",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "CTO Founder Associate - internship"
@@ -869,7 +878,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Application Security Engineer"
@@ -902,7 +911,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-11-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Customer Success Manager - France 🇫🇷"
@@ -924,7 +933,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-10-31",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Product Domain Specialist - secteur agricole"
@@ -957,7 +966,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Product Manager - billing & monetisation"
@@ -968,7 +977,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Product Manager - Bookkeeping"
@@ -979,7 +988,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer (x/f/m) - Mo Companion"
@@ -1034,7 +1043,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Tech Recruiter (f/m) - French Speaker"
@@ -1056,7 +1065,7 @@
 "company": "Alan",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Fullstack Software Engineer  (x/f/m) - Growth"
@@ -1067,7 +1076,7 @@
 "company": "Pennylane",
 "contract": "Stage",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)"
@@ -1078,7 +1087,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Backend Software Engineer"
@@ -1089,7 +1098,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Staff Product Designer"
@@ -1210,7 +1219,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Fullstack TS Developer (backend-oriented)"
@@ -1232,7 +1241,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Staff Engineer - Fullstack JS/TS"
@@ -1254,7 +1263,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Product Designer"
@@ -1265,7 +1274,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Technical Lead - Fullstack JS/TS"
@@ -1276,7 +1285,7 @@
 "company": "lemlist",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Fullstack TypeScript Developer (Product Engineer)"
@@ -1309,7 +1318,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Product Designer (Confirmed/Senior) - Remote Europe 🇪🇺"
@@ -1331,7 +1340,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Product Design Manager"
@@ -1364,7 +1373,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Product Manager 🇫🇷"
@@ -1375,7 +1384,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior AI Engineer 🇪🇺"
@@ -1408,7 +1417,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Product Analyst"
@@ -1419,7 +1428,7 @@
 "company": "Pennylane",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "ashby",
 "title": "Senior Design Manager"
@@ -1571,7 +1580,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Développement - IA processus emboutissage generative 3D - Aix-en-Provence (F/H)"
 },
@@ -1601,7 +1610,7 @@
 "company": "Dassault Systèmes",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingenieur R&D Interoperabilite (F/H)"
 },
@@ -1611,7 +1620,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur.e Recherche - Landscape de compagnons IA dans la santé mentale (F/H)"
 },
@@ -1621,7 +1630,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur R&D Generative IA Surfacique - Aix-en-Provence (F/H)"
 },
@@ -1661,7 +1670,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur Avant-vente CATIA AI Engineering (F/H)"
 },
@@ -1721,7 +1730,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur.e Recherche – Machine learning (F/H)"
 },
@@ -1731,7 +1740,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur.e Recherche - Prédiction des trajectoires de développement du cerveau (F/H)"
 },
@@ -1741,7 +1750,7 @@
 "company": "Dassault Systèmes",
 "contract": "CDI",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur logiciel R&D – Modélisation de la connaissance (F/H)"
 },
@@ -1971,7 +1980,7 @@
 "company": "Dassault Systèmes",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur.e Recherche – IA pour le médical (F/H)"
 },
@@ -1981,7 +1990,7 @@
 "company": "Dassault Systèmes",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "dassault",
 "title": "Ingénieur R&D en IA générative et simulation physique 3D (F/H)"
 },
@@ -1991,7 +2000,7 @@
 "company": "Deloitte",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "deloittefr",
 "title": "ou alternance consultant informatique et financement de l'innovation F/H"
 },
@@ -2190,7 +2199,7 @@
 "city": "Avignon",
 "company": "INRAE",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "inrae",
 "title": "Ingénieur-e en calcul et analyses des données d’impact du changement climatique"
 },
@@ -2260,7 +2269,7 @@
 "company": "CMA CGM",
 "contract": "CDI",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "jobs2web",
 "title": "Cybersecurity Program Director"
 },
@@ -2380,7 +2389,7 @@
 "company": "CMA CGM",
 "contract": "Stage",
 "first_seen": "2026-11-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "jobs2web",
 "title": "Developer Intern - AI-Augmented Applications (M/F)"
 },
@@ -2480,9 +2489,19 @@
 "company": "CMA CGM",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "jobs2web",
 "title": "data quality & control - ports & terminals procurement"
+},
+"ats:jobs2web:c7510f268e": {
+"category": "data",
+"city": "Marseille",
+"company": "CMA CGM",
+"contract": "Stage",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"source": "jobs2web",
+"title": "Global Tax Reporting & Data Intern (Automation & AI) - January 2027"
 },
 "ats:jobs2web:c79c549f5a": {
 "category": "data",
@@ -2810,7 +2829,7 @@
 "company": "CMA CGM",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "jobs2web",
 "title": "Tech Lead AI"
 },
@@ -2910,9 +2929,19 @@
 "company": "CMA CGM",
 "contract": "Stage",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "jobs2web",
 "title": "Digitalization of Marketing & Sales Processes (Automation, Data Visualization, AI)"
+},
+"ats:jobs2web:e2a8ba4eb7": {
+"category": "data",
+"city": "Marseille",
+"company": "CMA CGM",
+"contract": "CDI",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"source": "jobs2web",
+"title": "DTS Data Manager"
 },
 "ats:jobs2web:e9b9f80db9": {
 "category": "data",
@@ -2970,7 +2999,7 @@
 "company": "Gojob",
 "contract": "Stage",
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "lever",
 "title": "Platform Engineer (basé à Aix-en-Provence) (H/F)"
 },
@@ -2980,7 +3009,7 @@
 "company": "Gojob",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "lever",
 "title": "Software Engineer (basé à Aix-en-Provence) (H/F)"
 },
@@ -3011,7 +3040,7 @@
 "company": "Gojob",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "lever",
 "title": "Head of AI Solutions"
 },
@@ -3040,7 +3069,7 @@
 "company": "Gojob",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "lever",
 "title": "Senior / Staff Software Engineer H/F"
 },
@@ -3060,7 +3089,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Chef de projet IT Sénior"
 },
@@ -3070,7 +3099,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante/consultant SIRH"
 },
@@ -3080,7 +3109,7 @@
 "company": "Capgemini",
 "contract": "Stage",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Business Analyst Aéronautique - Stage"
 },
@@ -3090,7 +3119,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-10-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante / Consultant Senior GenAI / Agentique"
 },
@@ -3100,7 +3129,7 @@
 "company": "Sogeti",
 "contract": "Stage",
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Développeuse / Développeur Kotlin Android IA  - STAGE"
 },
@@ -3110,7 +3139,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultant/ Consultante fonctionnel.le Oracle ERP Cloud"
 },
@@ -3120,7 +3149,7 @@
 "company": "Sogeti",
 "contract": "Stage",
 "first_seen": "2026-10-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Business Analyst spécialisé(e) dans l'aéronautique - STAGE"
 },
@@ -3130,7 +3159,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Data Engineer confirmé"
 },
@@ -3140,7 +3169,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Lead Data Engineer"
 },
@@ -3150,7 +3179,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Développeuse/Développeur Fullstack Java Angular"
 },
@@ -3180,7 +3209,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante/consultant SIRH senior"
 },
@@ -3190,7 +3219,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Ingénieure / Ingénieur Data"
 },
@@ -3200,7 +3229,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-10-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Business analyst expertise travel"
 },
@@ -3220,7 +3249,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante / Consultant Cybersécurité Cloud"
 },
@@ -3230,7 +3259,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Cheffe/Chef de projets senior IA Agentique"
 },
@@ -3240,7 +3269,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Développeuse / Développeur ANGULAR"
 },
@@ -3250,7 +3279,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Tech Lead SAP"
 },
@@ -3270,7 +3299,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Architecte Solutions IA"
 },
@@ -3280,7 +3309,7 @@
 "company": "Capgemini",
 "contract": "Stage",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante / Consultant en transformation digitale - Stage"
 },
@@ -3290,7 +3319,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Développeuse / Développeur confirmé Java fullstack"
 },
@@ -3300,7 +3329,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Business Analyst Aéronautique confirmé"
 },
@@ -3310,7 +3339,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Leader technique Fullstack Java"
 },
@@ -3320,7 +3349,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "SAP Data Migration Lead"
 },
@@ -3360,7 +3389,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Architecte Technique SAP"
 },
@@ -3370,7 +3399,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Tech Lead Databricks"
 },
@@ -3390,7 +3419,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Architecte Data / IA"
 },
@@ -3400,7 +3429,7 @@
 "company": "Capgemini",
 "contract": "Stage",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Analyste SOC - Stage"
 },
@@ -3430,7 +3459,7 @@
 "company": "Capgemini",
 "contract": "Stage",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Développeuse / Développeur Java - Stage"
 },
@@ -3440,7 +3469,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Ingénieure / Ingénieur DevOps"
 },
@@ -3450,7 +3479,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Ingénieure / Ingénieur développement Full Stack confirmé"
 },
@@ -3460,7 +3489,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Tech Lead SAP BTP"
 },
@@ -3470,7 +3499,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Leader Technique IA / Génération IA (Java / Python)"
 },
@@ -3490,7 +3519,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante / Consultant transformation digitale et IA"
 },
@@ -3500,7 +3529,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Leader Technique Back-End - Java / Python"
 },
@@ -3520,7 +3549,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante/consultant transformation digitale senior"
 },
@@ -3530,7 +3559,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Architecte Solution"
 },
@@ -3540,7 +3569,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Data Product Owner / Business Data Analyst"
 },
@@ -3560,7 +3589,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Architecte Cloud"
 },
@@ -3570,7 +3599,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante / Consultant Senior Cybersécurité GRC"
 },
@@ -3580,7 +3609,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Consultante / Consultant Cybersécurité IAM"
 },
@@ -3590,7 +3619,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Business Analyst Salesforce"
 },
@@ -3600,7 +3629,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Lead développeuse / développeur Java full stack"
 },
@@ -3620,7 +3649,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Architecte Solutions Avant-Vente Cybersécurité"
 },
@@ -3640,7 +3669,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Developpeur Full Stack Java Angular Confirmé"
 },
@@ -3650,7 +3679,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Ingénieur Data Confirmé"
 },
@@ -3660,7 +3689,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Ingénieure Test Logiciel / Ingénieur Test Logiciel"
 },
@@ -3670,7 +3699,7 @@
 "company": "Sogeti",
 "contract": "Stage",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Développeuse / Développeur Fullstack - Stage"
 },
@@ -3710,7 +3739,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Data Engineer"
 },
@@ -3720,7 +3749,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Chef de Projet IT"
 },
@@ -3730,7 +3759,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Product Owner"
 },
@@ -3740,7 +3769,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Senior Software Engineer"
 },
@@ -3760,7 +3789,7 @@
 "company": "Sogeti",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "macs",
 "title": "Responsable Technique Java/Angular"
 },
@@ -3770,7 +3799,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Data Analyst / BI Developer F/H"
 },
@@ -3810,7 +3839,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-27",
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Consultant DevOps / Platform Engineer F/H"
 },
@@ -3830,7 +3859,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-06",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Consultant Data/BI senior F/H"
 },
@@ -3860,7 +3889,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Ingénieur Expert – Développement - Intégration - Opérations cloud F/H"
 },
@@ -3900,7 +3929,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Technicien support"
 },
@@ -3920,7 +3949,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Chercheur en Intelligence Artificielle appliquée au Traitement automatique du langage naturel F/H"
 },
@@ -3974,13 +4003,23 @@
 "source": "phenom",
 "title": "Technicien Informatique - Soutien de proximité aux utilisateurs F/H"
 },
+"ats:phenom:c405b37e9d": {
+"category": "cybersecurite",
+"city": "Mougins",
+"company": "Orange",
+"contract": "Stage",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"source": "phenom",
+"title": "Cybersécurité offensive & IA – Création d'un harnais agentique d'audit intrusif assisté IA F/H"
+},
 "ats:phenom:c4282d1ed8": {
 "category": "data",
 "city": "Marseille",
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Consultant Principal Data IA H/F"
 },
@@ -4000,7 +4039,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-27",
-"last_seen": "2026-12-06",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Business Analyst F/H"
 },
@@ -4080,7 +4119,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Ingénieur Sécurité H/F"
 },
@@ -4100,7 +4139,7 @@
 "company": "Orange",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "phenom",
 "title": "Ingénieur QA testeur"
 },
@@ -4150,7 +4189,7 @@
 "company": "Median Technologies",
 "contract": "CDI",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "recruitee",
 "title": "Ingénieur Intégration Logicielle H/F"
 },
@@ -4170,7 +4209,7 @@
 "company": "Instant System",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "recruitee",
 "title": "Développeur senior Java back-end"
 },
@@ -4210,7 +4249,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte système MBSE H/F"
 },
@@ -4220,7 +4259,7 @@
 "company": "Artelia",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur / Ingénieure OPC & Planification Ferroviaire - MOE"
 },
@@ -4230,7 +4269,7 @@
 "company": "Wavestone",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux & Workplace - Marseille"
 },
@@ -4240,7 +4279,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Testeur Logiciel / Ingénieur QA – Fonctionnel et Automatisation (H/F)"
 },
@@ -4250,7 +4289,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte Data / IA – Services Financiers CDI (F/H) – Marseille"
 },
@@ -4260,7 +4299,7 @@
 "company": "Wavestone",
 "contract": "Stage",
 "first_seen": "2026-10-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "de fin d'études - Consultant.e Data/IA - Marseille"
 },
@@ -4270,7 +4309,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Business Analyst MOE senior (H/F)"
 },
@@ -4280,7 +4319,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur JAVA - Expérimenté"
 },
@@ -4310,7 +4349,7 @@
 "company": "Artelia",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Coordinateur / Coordinatrice Études MOE Ferroviaires - Multimétiers"
 },
@@ -4320,7 +4359,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte Fonctionnel Data (Environnement PLM)"
 },
@@ -4330,7 +4369,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Scrum Master (F/H)"
 },
@@ -4350,7 +4389,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Consultant AMOA / Conduite du changement ERP  (H/F)"
 },
@@ -4360,7 +4399,7 @@
 "company": "Wavestone",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Consultant.e en management - Cybersécurité   - Marseille - CDI"
 },
@@ -4370,7 +4409,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Delivery manager embedded systems H/F"
 },
@@ -4380,7 +4419,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur DevOps (H/F)"
 },
@@ -4390,7 +4429,7 @@
 "company": "Wavestone",
 "contract": "CDI",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Consultant.e Confirmé.e Cybersécurité - Expert.e IAM - Marseille"
 },
@@ -4400,7 +4439,7 @@
 "company": "Artelia",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Chef / Cheffe de projet ferroviaire – MOE Signalisation"
 },
@@ -4410,7 +4449,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Auditeur Cybersécurité ISO 27001 Confirmé (H/F)"
 },
@@ -4430,7 +4469,7 @@
 "company": "Alten",
 "contract": "Stage",
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Méthode Industrielle – Electrique / Electronique (H/F)"
 },
@@ -4440,7 +4479,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Qualité Développement H/F"
 },
@@ -4450,7 +4489,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur QA (F/H)"
 },
@@ -4470,7 +4509,7 @@
 "company": "Wavestone",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "de fin d'études - Consultant·e Cybersécurité - Marseille"
 },
@@ -4480,7 +4519,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Electronique numérique - Nucléaire"
 },
@@ -4500,7 +4539,7 @@
 "company": "Alten",
 "contract": "Stage",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Innovation : Ingénieur Data Science"
 },
@@ -4510,7 +4549,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur DEVOPS F/H - Toulon"
 },
@@ -4540,7 +4579,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte Data / IA – Industrie CDI H/F"
 },
@@ -4571,7 +4610,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur développement Web Java Senior"
 },
@@ -4591,7 +4630,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "EXPERT(E) VERTEX AI / ARCHITECTE SOLUTION IA SENIOR (H/F)"
 },
@@ -4601,7 +4640,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "PMO SI (H/F)"
 },
@@ -4621,7 +4660,7 @@
 "company": "TechnicAtome",
 "contract": "Stage",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur - Développement d'outil de simulation contrôle-commande F/H"
 },
@@ -4641,7 +4680,7 @@
 "company": "Alten",
 "contract": "Stage",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Innovation : Ingénieur Intelligence Artificielle / Reinforcement Learning"
 },
@@ -4671,7 +4710,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur full stack H/F"
 },
@@ -4681,7 +4720,7 @@
 "company": "Wavestone",
 "contract": "Stage",
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "de fin d'études - Consultant.e en management - Cybersécurité - Marseille"
 },
@@ -4691,7 +4730,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur développement & performance fournisseurs aéronautique (H/F)"
 },
@@ -4711,7 +4750,7 @@
 "company": "Monext",
 "contract": "CDI",
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur(se) Autorisation - F/H"
 },
@@ -4741,7 +4780,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Lead IA logiciels critique (H/F)"
 },
@@ -4761,7 +4800,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-10-27",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Business Analyst"
 },
@@ -4781,7 +4820,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Backend Engineer"
 },
@@ -4811,7 +4850,7 @@
 "company": "Alten",
 "contract": "CDD",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Logiciel"
 },
@@ -4821,7 +4860,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Data Analyst / Business Analyst Data"
 },
@@ -4831,7 +4870,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Nucléaire - Ingénieur Tests & Validation Logiciel Embarqué C H/F"
 },
@@ -4861,7 +4900,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur développeur Full-stack Java/Angular"
 },
@@ -4881,7 +4920,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Business Analyst SAP (H/F)"
 },
@@ -4901,7 +4940,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Senior QA - Automation Test"
 },
@@ -4951,7 +4990,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "QA - Automation test"
 },
@@ -4971,7 +5010,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Nucléaire - Ingénieur V&V Logiciels embarqué H/F"
 },
@@ -4981,7 +5020,7 @@
 "company": "Alten",
 "contract": "CDD",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "IT Business Analyst"
 },
@@ -4991,7 +5030,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Chef de projet infrastructure (H/F)"
 },
@@ -5001,7 +5040,7 @@
 "company": "Alten",
 "contract": "CDD",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur Java (H/F) – Spring Boot / Quarkus"
 },
@@ -5011,7 +5050,7 @@
 "company": "Alten",
 "contract": "CDD",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "C++ Developer"
 },
@@ -5041,7 +5080,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Data Engineer – Plateforme Data Engineering"
 },
@@ -5051,7 +5090,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "DevOps"
 },
@@ -5091,7 +5130,7 @@
 "company": "Assystem",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur/Chef de Projet Infrastructures Ferroviaires Senior H/F"
 },
@@ -5171,7 +5210,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur conception électronique de puissance H/F"
 },
@@ -5181,7 +5220,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur logiciel embarqué  H/F"
 },
@@ -5211,7 +5250,7 @@
 "company": "Bosch",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "H/F/N: Architecte Système, IP manager"
 },
@@ -5231,7 +5270,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur Back-End H/F"
 },
@@ -5241,7 +5280,7 @@
 "company": "Alten",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Développement C++ / Intégration Logicielle Avionique H/F"
 },
@@ -5251,7 +5290,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Data analyst senior F/H"
 },
@@ -5261,7 +5300,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Testeur logiciel aéronautique H/F"
 },
@@ -5271,7 +5310,7 @@
 "company": "Monext",
 "contract": "Stage",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Chargé de Recrutement IT - F/H"
 },
@@ -5281,7 +5320,7 @@
 "company": "TechnicAtome",
 "contract": "Stage",
 "first_seen": "2026-09-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur - Développement d’un modèle thermohydraulique pour simuler le comportement d’un pressuriseur (F/H)"
 },
@@ -5291,7 +5330,7 @@
 "company": "TechnicAtome",
 "contract": "CDI",
 "first_seen": "2026-11-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Administrateur Système Windows F/H"
 },
@@ -5331,7 +5370,7 @@
 "company": "Artelia",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur / Ingénieure Projet Voie Ferrée - MOE"
 },
@@ -5371,7 +5410,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Chef de Projet IT (F/H)"
 },
@@ -5391,7 +5430,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Expert ingénieur système MBSE & IA - F/H"
 },
@@ -5401,7 +5440,7 @@
 "company": "TechnicAtome",
 "contract": "Stage",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Outil de gestion des données de configuration de systèmes automates (H/F)"
 },
@@ -5411,7 +5450,7 @@
 "company": "Alten",
 "contract": "Stage",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Innovation : Ingénieur DevOps"
 },
@@ -5451,7 +5490,7 @@
 "company": "Eurofins",
 "contract": "Stage",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur.e Robotique & Automatisation en stage"
 },
@@ -5491,7 +5530,7 @@
 "company": "TechnicAtome",
 "contract": "Stage",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur - Développement et intégration de protocoles de communication industriels (F/H)"
 },
@@ -5501,7 +5540,7 @@
 "company": "TechnicAtome",
 "contract": "CDI",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur logiciels contrôle-commande - F/H"
 },
@@ -5511,7 +5550,7 @@
 "company": "Wavestone",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Consultant·e Cybersécurité - Marseille - CDI"
 },
@@ -5571,7 +5610,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Testeur Logiciel - AIX EN PROVENCE (H/F)"
 },
@@ -5674,7 +5713,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Validation Systèmes Embarqués – Défense (F/H)"
 },
@@ -5684,7 +5723,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Project Quality Assurance Manager F/H"
 },
@@ -5694,7 +5733,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur JAVA - AVIGNON (H/F)"
 },
@@ -5704,7 +5743,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur PHP Symfony Nucléaire"
 },
@@ -5714,7 +5753,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Data Analyst Senior Power BI / GCP (H/F)"
 },
@@ -5724,7 +5763,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Testeur Logiciel - AVIGNON  (H/F)"
 },
@@ -5734,7 +5773,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur électronique H/F"
 },
@@ -5744,7 +5783,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte logiciel H/F"
 },
@@ -5754,7 +5793,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Product Owner - AVIGNON (H/F)"
 },
@@ -5764,7 +5803,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Administrateur Bases de Données (DBA N2) H/F"
 },
@@ -5774,7 +5813,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur JAVA - MARSEILLE (H/F)"
 },
@@ -5784,7 +5823,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "smartrecruiters",
 "title": "Ingénieur Electronique de Puissance Nucléaire"
@@ -5805,7 +5844,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur développement logiciel C++ H/F"
 },
@@ -5815,7 +5854,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "PMO IT (H/F)"
 },
@@ -5835,7 +5874,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "smartrecruiters",
 "title": "Chargé d'Etudes Composants Electroniques - Nucléaire"
@@ -5846,7 +5885,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C# - VITROLLES (H/F)"
 },
@@ -5856,7 +5895,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Docteur - Développeur logiciel d'applications scientifiques - Langage Fortran"
 },
@@ -5876,7 +5915,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Business Analyst Salesforce (H/F)"
 },
@@ -5906,7 +5945,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C++ / Rust H/F"
 },
@@ -5916,7 +5955,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur JAVA - VITROLLES (H/F)"
 },
@@ -5936,7 +5975,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur/se java - F/H"
 },
@@ -5946,7 +5985,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur DevOps - H/F"
 },
@@ -5967,7 +6006,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C# - AVIGNON (H/F)"
 },
@@ -5988,7 +6027,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur java - F/H"
 },
@@ -5998,7 +6037,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Consultant Cybersécurité H/F"
 },
@@ -6008,7 +6047,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C# - MARTIGUES (H/F)"
 },
@@ -6018,7 +6057,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Business Analyst IT / Proxy PO - AIX EN PROVENCE (H/F)"
 },
@@ -6028,7 +6067,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C++ senior - H/F"
 },
@@ -6038,7 +6077,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur développement logiciel embarqué - F/H"
 },
@@ -6048,7 +6087,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur embarqué - F/H"
 },
@@ -6079,7 +6118,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur test et validation ferroviaire H/F"
 },
@@ -6089,7 +6128,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "PMO Data F/H"
 },
@@ -6109,7 +6148,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur angular H/F"
 },
@@ -6119,7 +6158,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte technique infrastructure IT - TOULON (H/F)"
 },
@@ -6149,7 +6188,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Liaisons de Données Tactiques (LDT) (H/F)"
 },
@@ -6159,7 +6198,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Business Analyst IT / Proxy PO - TOULON (H/F)"
 },
@@ -6169,7 +6208,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Product Owner - AIX EN PROVENCE (H/F)"
 },
@@ -6189,7 +6228,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C# - AIX EN PROVENCE (H/F)"
 },
@@ -6199,7 +6238,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "smartrecruiters",
 "title": "Ingénieur validation et vérification/Ingénieure validation et vérification"
@@ -6210,7 +6249,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur/se Rust - F/H"
 },
@@ -6220,7 +6259,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur logiciel embarqué  H/F"
 },
@@ -6250,7 +6289,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur/se Python - F/H"
 },
@@ -6260,7 +6299,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Product Owner - TOULON (H/F)"
 },
@@ -6270,7 +6309,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Data Manager Nucléaire"
 },
@@ -6280,7 +6319,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Lead tech C/C++ H/F"
 },
@@ -6290,7 +6329,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Streaming Vidéo Temps Réel & Cybersécurité - F/H"
 },
@@ -6300,7 +6339,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur java aéronautique H/F"
 },
@@ -6320,7 +6359,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Architecte technique infrastructure IT - ORANGE (H/F)"
 },
@@ -6330,7 +6369,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Data Engineer H/F"
 },
@@ -6340,7 +6379,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "DevOps - F/H"
 },
@@ -6350,7 +6389,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur JAVA - AIX EN PROVENCE (H/F)"
 },
@@ -6360,7 +6399,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Développeur C++ H/F"
 },
@@ -6370,7 +6409,7 @@
 "company": "Scalian",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "PMO  Cybersecurity Compliance F/H"
 },
@@ -6442,7 +6481,7 @@
 "company": "TechnicAtome",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "smartrecruiters",
 "title": "Ingénieur Electronique Numérique F/H"
 },
@@ -6512,7 +6551,7 @@
 "company": "Bertin Technologies",
 "contract": "Stage",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "taleez",
 "title": "DEVELOPPEMENT D'UN BANC DE TEST LOGICIEL ET MATERIEL POUR CAMERAS INFRAROUGES"
 },
@@ -6522,7 +6561,7 @@
 "company": "Bertin Technologies",
 "contract": "Stage",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "taleez",
 "title": "MISE EN PLACE ET INTEGRATION D’UNE STRATEGIE SECURE BOOT POUR LES FIRMWARES DE CAMERAS H/F"
 },
@@ -6542,7 +6581,7 @@
 "company": "Bertin Technologies",
 "contract": "Stage",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "taleez",
 "title": "DEVELOPPEMENT BRIQUES TRAITEMENT DU SIGNAL SUR FPGA H/F"
 },
@@ -6562,7 +6601,7 @@
 "company": "Mailinblack",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "taleez",
 "title": "Platform engineer (h/f)"
 },
@@ -6582,7 +6621,7 @@
 "company": "Bertin Technologies",
 "contract": "Stage",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "taleez",
 "title": "MISE EN PLACE D'UNE CHAINE CI/CD POUR FIRMWARES CAMERAS H/F"
 },
@@ -6632,7 +6671,7 @@
 "company": "CEA",
 "contract": "Stage",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "Modélisation par intelligence artificielle des combustibles nucléaires à l'échelle atomique H/F"
 },
@@ -6672,7 +6711,7 @@
 "company": "CEA",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "Développement d'un code de calcul électromagnétique dans les plasmas de fusion H/F"
 },
@@ -6682,7 +6721,7 @@
 "company": "CEA",
 "contract": "Stage",
 "first_seen": "2026-11-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "De l'Angström au micron : un modèle de combustible nucléaire à base de données atomistiques"
 },
@@ -6702,7 +6741,7 @@
 "company": "CEA",
 "contract": "Stage",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "Étude et développement de nouvelles fonctionnalités pour un système de gestion d'affichages en salle H/F"
 },
@@ -6712,7 +6751,7 @@
 "company": "CEA",
 "contract": "Stage",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "Incertitude de métamodèles de Machine Learning pour le calcul de débit de dose H/F"
 },
@@ -6752,7 +6791,7 @@
 "company": "CEA",
 "contract": "Stage",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "Développement d'une expérience pour la mesure du point de fusion du combustible H/F"
 },
@@ -6762,7 +6801,7 @@
 "company": "CEA",
 "contract": "Post-doctorat",
 "first_seen": "2026-11-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "talentsoft_rss",
 "title": "POST DOC - Développement de méthodes d'analyse des radionucléides à vie longue H/F"
 },
@@ -6771,7 +6810,7 @@
 "city": "Marseille",
 "company": "Kincy",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "remote",
 "source": "teamtailor",
 "title": "Technicien Systèmes & Réseaux – Support IT / Helpdesk (H/F) - Profil expatrié"
@@ -6818,7 +6857,7 @@
 "company": "Onatera",
 "contract": "Stage",
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Développement Produit - Réglementation H/F"
 },
@@ -6827,7 +6866,7 @@
 "city": "Marseille",
 "company": "Smile",
 "first_seen": "2026-10-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Chef de Projet Applicatif Senior H/F – Aix / Marseille"
 },
@@ -6836,7 +6875,7 @@
 "city": "Marseille",
 "company": "Smile",
 "first_seen": "2026-10-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Chef de Projet Technique (MOE) Senior H/F – Aix / Marseille"
 },
@@ -6864,7 +6903,7 @@
 "company": "MOBEN & ROOSTER",
 "contract": "Stage",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "de fin d'études – Développeur·se Full Stack Java / Angular – R&D (H/F)"
 },
@@ -6873,7 +6912,7 @@
 "city": "Aix-en-Provence",
 "company": "Groupe LR Technologies",
 "first_seen": "2026-10-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Chef de Projet Applicatif H/F"
 },
@@ -6892,7 +6931,7 @@
 "city": "Marseille",
 "company": "Kincy",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Consultant(e) IT Junior – Pilotage & Gouvernance du S.I. (H/F)"
 },
@@ -6920,7 +6959,7 @@
 "city": "Aix-en-Provence",
 "company": "Groupe LR Technologies",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Support Informatique Client N1 – Produits Connectés (H/F)H/F"
 },
@@ -6975,7 +7014,7 @@
 "city": "Aix-en-Provence",
 "company": "Groupe LR Technologies",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Chef de projet technique infrastructure H/F"
 },
@@ -6984,7 +7023,7 @@
 "city": "Aix-en-Provence",
 "company": "Onatera",
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Responsable développement produit – Compléments alimentaires (H/F)"
 },
@@ -7002,7 +7041,7 @@
 "city": "Aix-en-Provence",
 "company": "Groupe LR Technologies",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Ingénieur Cybersécurité Splunk (H/F)"
 },
@@ -7101,7 +7140,7 @@
 "city": "Marseille",
 "company": "Kincy",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Administrateur Systèmes et Réseaux expérimenté (H/F)"
 },
@@ -7120,7 +7159,7 @@
 "city": "Marseille",
 "company": "Kincy",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Ingénieur Commercial IT Sénior - Infogérance & Intégration IT"
 },
@@ -7158,7 +7197,7 @@
 "city": "Marseille",
 "company": "Kincy",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "teamtailor",
 "title": "Consultant(e) / Chef de Projet infrastructures IT (H/F)"
 },
@@ -7204,7 +7243,7 @@
 "company": "VINCI Energies",
 "contract": "CDI",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "vincienergies",
 "title": "DevOps senior F/H"
 },
@@ -9734,7 +9773,7 @@
 "company": "RH Développement",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 38000 Euros à 45000 Euros",
 "source": "francetravail",
 "title": "DEVELOPPEUR BACK-END"
@@ -9756,7 +9795,7 @@
 "company": "RH Développement",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 40000 Euros à 55000 Euros",
 "source": "francetravail",
 "title": "DÉVELOPPEUR(SE) EXPÉRIMENTÉ(E)"
@@ -9767,7 +9806,7 @@
 "company": "RH Développement",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 40000 Euros à 65000 Euros",
 "source": "francetravail",
 "title": "Développeur PHP Full-stack Symfony Vue.JS"
@@ -9810,7 +9849,7 @@
 "company": "Achat Solutions",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 40000 Euros à 50000 Euros",
 "source": "francetravail",
 "title": "INGÉNIEUR QA AUTOMATISATION"
@@ -9832,7 +9871,7 @@
 "company": "DSI SOLUTIONS",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "francetravail",
 "title": "Chargé de Projet ERP Flux Interventions"
 },
@@ -9842,7 +9881,7 @@
 "company": "Signe+",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 50000 Euros à 80000 Euros",
 "source": "francetravail",
 "title": "Consultant fonctionnel SAP FI/CO"
@@ -9853,7 +9892,7 @@
 "company": "Signe+",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 50000 Euros à 80000 Euros",
 "source": "francetravail",
 "title": "Consultant fonctionnel SAP SD/MM"
@@ -9864,7 +9903,7 @@
 "company": "Signe+",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 40000 Euros à 55000 Euros",
 "source": "francetravail",
 "title": "Ingénieur développement embarqué"
@@ -9875,7 +9914,7 @@
 "company": "SIGNE +",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 45000 Euros à 80000 Euros",
 "source": "francetravail",
 "title": "Consultant Technique ERP IFS RH Confirmé"
@@ -9886,7 +9925,7 @@
 "company": "Signe+",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 85000 Euros à 85000 Euros",
 "source": "francetravail",
 "title": "Architecte solutions IA"
@@ -9897,7 +9936,7 @@
 "company": "Akanea",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "francetravail",
 "title": "DÉVELOPPEUR"
 },
@@ -9907,7 +9946,7 @@
 "company": "Edl",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "francetravail",
 "title": "Consultant fonctionnel BackOffice"
 },
@@ -9917,7 +9956,7 @@
 "company": "DSI INFRASTRUCTURE",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "Annuel de 45000 Euros à 45000 Euros",
 "source": "francetravail",
 "title": "Chef de Projet Informatique Operations"
@@ -9960,7 +9999,7 @@
 "company": "La Sécurité Sociale",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "40000–48000 EUR",
 "source": "wttj",
 "title": "PRODUCT OWNER / REFERENT·E FONCTIONNEL·LE / BUSINESS ANALYST"
@@ -9971,7 +10010,7 @@
 "company": "The Product Crew",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-11-25",
+"last_seen": "2026-12-09",
 "remote": "full remote",
 "salary": "60000–100000 EUR",
 "source": "wttj",
@@ -10007,7 +10046,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevOps (H/F)"
 },
@@ -10060,7 +10099,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "38000–50000 EUR",
 "source": "wttj",
@@ -10072,7 +10111,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Cybersécurité (H/F)"
 },
@@ -10082,7 +10121,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–50000 EUR",
 "source": "wttj",
@@ -10128,7 +10167,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Lead Tech Talend H/F/NB Aix en Provence"
@@ -10139,7 +10178,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef de Projet Technique Data H/F/NB (13 et 06)"
@@ -10150,7 +10189,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Data Analyst expérimenté (H/F/NB)"
@@ -10161,7 +10200,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Expert Data - Architectures Cloud & On premise  (H/F/NB)"
@@ -10172,7 +10211,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Career Manager Data H/F/NB Aix en Provence"
@@ -10183,7 +10222,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Lead Tech Talend H/F/NB"
@@ -10218,7 +10257,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef de projet Data gouvernance H/F/NB Marseille"
@@ -10229,7 +10268,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "37000–48000 EUR",
 "source": "wttj",
@@ -10252,7 +10291,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Consultant Power BI confirmé - Sud-Est H/F/NB (Aix-en-Provence & Sophia-Antipolis)"
@@ -10263,7 +10302,7 @@
 "company": "Walter Learning",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "80000 EUR",
 "source": "wttj",
@@ -10297,7 +10336,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "38000–48000 EUR",
 "source": "wttj",
@@ -10344,7 +10383,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "38000–48000 EUR",
 "source": "wttj",
@@ -10367,7 +10406,7 @@
 "company": "Roads",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "full remote",
 "salary": "40000–50000 EUR",
 "source": "wttj",
@@ -10421,7 +10460,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur IHM Systèmes embarqués H/F"
 },
@@ -10453,7 +10492,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DevSecOps Engineer – Customer Success - H/F"
 },
@@ -10475,7 +10514,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur/e d'étude développeur/se Simulateurs d’entraînement tactique trajectoires kml • joystick • unreal engine"
 },
@@ -10485,11 +10524,23 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–45000 EUR",
 "source": "wttj",
 "title": "Data Analyst @Exalt PROVENCE"
+},
+"wttj:3616441": {
+"category": "data",
+"city": "Aix-en-Provence",
+"company": "eXalt",
+"contract": "CDI",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"remote": "hybride",
+"salary": "45000–55000 EUR",
+"source": "wttj",
+"title": "Data Scientist/Engineer IA @eXalt PROVENCE"
 },
 "wttj:3616484": {
 "category": "data",
@@ -10520,7 +10571,7 @@
 "company": "SETEC",
 "contract": "Stage",
 "first_seen": "2026-10-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Ingénieur(e) Projet Systèmes Embarqués et Mobilités Intelligentes"
@@ -10531,7 +10582,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Data Engineer DBT F/H"
@@ -10574,7 +10625,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Modern data architect cloud / On premise (H/F/NB)"
@@ -10618,7 +10669,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Logiciel H/F"
 },
@@ -10628,7 +10679,7 @@
 "company": "Nalios France",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–60000 EUR",
 "source": "wttj",
@@ -10640,7 +10691,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Tech Lead Java Fullstack - Assurance de personnes  (H/F)"
 },
@@ -10650,7 +10701,7 @@
 "company": "EPSA",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Consultant technique en financement de l'innovation AIX H/F"
 },
@@ -10660,7 +10711,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-09-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Owner (H/F)"
 },
@@ -10670,7 +10721,7 @@
 "company": "Dishop",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "30000–35000 EUR",
 "source": "wttj",
@@ -10703,7 +10754,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) tests F/H"
@@ -10714,7 +10765,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) validation systèmes F/H"
@@ -10725,7 +10776,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) JAVA Sénior F/H"
@@ -10736,7 +10787,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Tech Lead JAVA F/H"
@@ -10757,7 +10808,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Logiciel Drones C++ (H/F)"
 },
@@ -10833,7 +10884,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "48000–63000 EUR",
 "source": "wttj",
 "title": "Lead Developer Back-End"
@@ -10844,7 +10895,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "38000–50000 EUR",
 "source": "wttj",
 "title": "Développeur Front-End"
@@ -10855,7 +10906,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "42000–55000 EUR",
 "source": "wttj",
 "title": "Développeur Back-End"
@@ -10866,7 +10917,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "26000–30000 EUR",
 "source": "wttj",
 "title": "Technicien Support Systèmes ou Réseaux"
@@ -10877,7 +10928,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "50000–55000 EUR",
 "source": "wttj",
 "title": "Référent Technique SRE (Site Reliability Engineer)/ Cloud Linux"
@@ -10888,7 +10939,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "40000–55000 EUR",
 "source": "wttj",
 "title": "Développeur Full stack"
@@ -10911,7 +10962,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Software Solutions Engineer – Java Fullstack / React (F/H)"
 },
@@ -10941,7 +10992,7 @@
 "company": "Docaposte",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Site Reliability Engineer - SRE F/H"
 },
@@ -10961,7 +11012,7 @@
 "company": "Quantilia",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Financial Data Analyst"
@@ -10972,7 +11023,7 @@
 "company": "Quantilia",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "IA & Data Engineering H/F"
@@ -10995,9 +11046,9 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-09",
 "source": "wttj",
-"title": "Ingénieur Data Analyst H/F)"
+"title": "Ingénieur Business Analyst H/F)"
 },
 "wttj:3887337": {
 "category": "eng",
@@ -11005,7 +11056,7 @@
 "company": "Quantilia",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Développeur Backend / Fullstack H/F"
@@ -11016,7 +11067,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-10-19",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "QA Automatisation (H/F) - eXalt Azur"
@@ -11027,7 +11078,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–50000 EUR",
 "source": "wttj",
@@ -11089,7 +11140,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet IT (H/F)"
 },
@@ -11188,7 +11239,7 @@
 "company": "FERCHAU France",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "36000–50000 EUR",
 "source": "wttj",
 "title": "Ingénieur Développement Simulations (m/f/d)"
@@ -11243,7 +11294,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) EPP / EDR - Cybersécurité - Aix en Provence"
@@ -11254,7 +11305,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Design Authority Solution Logiciel (Logiciel embarqué / Bancs de test / Simulateurs) - F/H"
 },
@@ -11264,7 +11315,7 @@
 "company": "The Product Crew",
 "contract": "Freelance",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "full remote",
 "salary": "100000–200000 EUR",
 "source": "wttj",
@@ -11370,9 +11421,9 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-09-08",
-"last_seen": "2026-09-15",
+"last_seen": "2026-12-09",
 "source": "wttj",
-"title": "Développeur C++  (H/F)"
+"title": "Développeur C++ (H/F)"
 },
 "wttj:3952263": {
 "category": "tech-adjacent",
@@ -11390,7 +11441,7 @@
 "company": "mc2i",
 "contract": "CDI",
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Consultant en transformation digitale - Industrie Toulon H/F"
@@ -11421,7 +11472,7 @@
 "company": "Wyll",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–60000 EUR",
 "source": "wttj",
@@ -11433,7 +11484,7 @@
 "company": "Wyll",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–60000 EUR",
 "source": "wttj",
@@ -11543,7 +11594,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "36000–47000 EUR",
 "source": "wttj",
@@ -11555,7 +11606,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Tech Lead - Java Angular - Développement Régional - Aix-en-provence"
@@ -11577,7 +11628,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Développeur C++ Temps Réel H/F"
@@ -11588,7 +11639,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–41000 EUR",
 "source": "wttj",
@@ -11600,7 +11651,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Tech Lead API F/H"
@@ -11622,7 +11673,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–41000 EUR",
 "source": "wttj",
@@ -11646,7 +11697,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "42000–50000 EUR",
 "source": "wttj",
@@ -11658,7 +11709,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "41000–47000 EUR",
 "source": "wttj",
@@ -11670,7 +11721,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "45000–52000 EUR",
 "source": "wttj",
@@ -11682,7 +11733,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–45000 EUR",
 "source": "wttj",
@@ -11694,7 +11745,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "45000–50000 EUR",
 "source": "wttj",
@@ -11706,7 +11757,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "42000–50000 EUR",
 "source": "wttj",
@@ -11718,7 +11769,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–52000 EUR",
 "source": "wttj",
@@ -11730,7 +11781,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–45000 EUR",
 "source": "wttj",
@@ -11764,7 +11815,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) C++ F/H"
@@ -11873,7 +11924,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–45000 EUR",
 "source": "wttj",
@@ -11943,7 +11994,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–52000 EUR",
 "source": "wttj",
@@ -12042,7 +12093,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur.e Développement Produit Logiciel (H/F)"
 },
@@ -12072,7 +12123,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Tech Lead - Developpeur Logiciel - H/F"
 },
@@ -12178,7 +12229,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Ingénieur DevOps H/F"
@@ -12199,7 +12250,7 @@
 "company": "Free Pro",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "60000–70000 EUR",
 "source": "wttj",
 "title": "Ingénieur Cybersécurité"
@@ -12262,7 +12313,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se Logiciel C++ - Défense & Sécurité - Aix en Provence"
 },
@@ -12272,7 +12323,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se Logiciel C++/Qt - Défense & Sécurité - Aix en Provence"
 },
@@ -12282,7 +12333,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se Logiciel C++ Senior - Défense & Sécurité - Aix en Provence"
 },
@@ -12303,7 +12354,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Leader technique - Java - Services Publics - Aix en Provence"
@@ -12314,7 +12365,7 @@
 "company": "mc2i",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Consultant(e) Transformation Digitale - Naval & Défense - Toulon  H/F"
@@ -12335,7 +12386,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet SI/ (H/F) - Sécurité Financière"
 },
@@ -12345,7 +12396,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Développeur Java H/F"
@@ -12356,7 +12407,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–55000 EUR",
 "source": "wttj",
@@ -12424,7 +12475,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable activité Ingenierie IHM Systèmes embarqués H/F"
 },
@@ -12464,7 +12515,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Leader technique expérimenté/e - Spring Boot & Angular - Aeroline - Aix-en-provence"
@@ -12551,7 +12602,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–48000 EUR",
 "source": "wttj",
@@ -12616,7 +12667,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevOps - H/F"
 },
@@ -12691,7 +12742,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DevSecOps Engineer - H/F"
 },
@@ -12829,7 +12880,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable Système Cloud Infrastructures Numériques Embarquées H/F"
 },
@@ -12839,7 +12890,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Developpeur Fullstack JAVA / ANGULAR H/F - Aix-en-Provence"
@@ -12850,7 +12901,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) développement fullstack Angular H/F"
 },
@@ -12860,7 +12911,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DEVOPS CI & Assemblage – Intégrateur Logiciel H/F"
 },
@@ -12925,7 +12976,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Senior consultant Cloud / FinOps H/F"
 },
@@ -12945,7 +12996,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable Intégration Vérification Validation Infrastructure Informatique Embarqué H/F"
 },
@@ -13061,7 +13112,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable du département Ingénierie Développement Logiciel - H/F"
 },
@@ -13124,7 +13175,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Ingénieur Systèmes & Équipements Électroniques H/F"
@@ -13135,7 +13186,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Ingénieur électronique d’essais H/F"
@@ -13146,7 +13197,7 @@
 "company": "Docoon",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "50000–58000 EUR",
 "source": "wttj",
@@ -13180,7 +13231,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "AI engineer (H/F/NB)"
@@ -13202,7 +13253,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Data Trust & AI Governance Manager (H/F/NB)"
@@ -13213,7 +13264,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Software Engineer (H/F/NB)"
@@ -13245,7 +13296,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte système CMS H/F"
 },
@@ -13315,7 +13366,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur logiciel simulation H/F"
 },
@@ -13400,7 +13451,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDD",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Systèmes Embarqués Lutte Air Surface à logiciel prépondérant H/F"
 },
@@ -13473,7 +13524,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Intégration Systèmes Embarqués F/H"
 },
@@ -13515,7 +13566,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "37000–45000 EUR",
 "source": "wttj",
@@ -13689,7 +13740,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-09-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de Projet SI (F/H) - Lead et Opportunités"
 },
@@ -13709,7 +13760,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Tech Lead Mainframe (H/F)"
 },
@@ -13798,7 +13849,7 @@
 "company": "Volta Medical",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "80000–90000 EUR",
 "source": "wttj",
@@ -13873,7 +13924,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Consultant(e) Sécurité des SI - GRC - Cybersécurité - Aix-En-Provence"
 },
@@ -13904,7 +13955,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-11-07",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Data Engineer –  H/F"
 },
@@ -13914,7 +13965,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Système d'Information INDS( H/F)"
 },
@@ -14290,7 +14341,7 @@
 "company": "Solinum",
 "contract": "CDI",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "47000–50000 EUR",
 "source": "wttj",
@@ -14367,7 +14418,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DevSecOps Iaas Paas - H/F"
 },
@@ -14807,7 +14858,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet/Scrum Master (H/F)"
 },
@@ -14817,7 +14868,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement C++ - Systèmes Critiques (H/F)"
 },
@@ -15087,7 +15138,7 @@
 "company": "Voyage Privé",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "SEO Growth & Performance Analyst (m/f/d)"
@@ -15328,7 +15379,7 @@
 "company": "Rofim",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef de Projet — Déploiement Interopérabilité"
@@ -15761,7 +15812,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-09-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) DevOps - Digital Platform Services - Biot"
@@ -15772,7 +15823,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-09-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte solutions logicielles pour plateformes Hardware  H/F"
 },
@@ -15864,7 +15915,7 @@
 "company": "Keyrus",
 "contract": "CDI",
 "first_seen": "2026-09-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Data Engineer Databricks (H/F/NB)"
@@ -15887,7 +15938,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-09-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "30000–42000 EUR",
 "source": "wttj",
@@ -15899,7 +15950,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-09-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "44000–55000 EUR",
 "source": "wttj",
@@ -15954,7 +16005,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-09-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Data Engineer Snowflake F/H"
@@ -15996,7 +16047,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-12",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevSecOps - H/F"
 },
@@ -16017,7 +16068,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-09-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "42000–52000 EUR",
 "source": "wttj",
@@ -16039,7 +16090,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-09-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "30000–40000 EUR",
 "source": "wttj",
@@ -16051,7 +16102,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-09-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "32000–44000 EUR",
 "source": "wttj",
@@ -16340,7 +16391,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable Avant-vente Liaisons de données tactiques - Défense et Sécurité - Aix en Provence"
 },
@@ -16350,7 +16401,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur  logiciel - H/F"
 },
@@ -16413,7 +16464,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Techlead API/Java - ESPACE CLIENT PARTICULIER &amp; EI"
 },
@@ -16812,7 +16863,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Développeur front end Angular"
@@ -16834,7 +16885,7 @@
 "company": "Hubcycle",
 "contract": "CDI",
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "full remote",
 "source": "wttj",
 "title": "Nutraceuticals Senior Product Manager"
@@ -17037,7 +17088,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chargé(e) d'études systèmes embarqués/systèmes de combat H/F"
 },
@@ -17047,7 +17098,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable de la Sécurité des Systèmes d'Information (RSSI) H/F"
 },
@@ -17090,7 +17141,7 @@
 "company": "Voyage Privé",
 "contract": "CDI",
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "full remote",
 "source": "wttj",
 "title": "Senior Analytics Engineer - m/f/d - Full Remote / Hybrid"
@@ -17122,7 +17173,7 @@
 "company": "Docaposte",
 "contract": "CDI",
 "first_seen": "2026-09-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur de Production/Site Reliability Engineering (SRE) F/H"
 },
@@ -17132,7 +17183,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Etudes & Développement Hardware F/H"
 },
@@ -17218,7 +17269,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-01",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur / se C++/QT - IA - Implémentation d'un chatbot dans le produit BOREADES - Défense & Sécurité - Toulon"
 },
@@ -17228,7 +17279,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-01",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/ se C++ Qt - Mise en place de fonctionnalités dans le produit BOREADES - Défense & Sécurité - Toulon"
 },
@@ -17344,7 +17395,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel d’extraction de trames LDT - Défense & Sécurité - Aix en Provence"
 },
@@ -17364,7 +17415,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) d'étude développeur - Liaison de données tactiques - Passerelle d'interconnexion de simulateurs - Défense & Sécurité - Aix en Provence"
 },
@@ -17374,7 +17425,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel de conception de Réseau L16 - Défense & Sécurité - Aix en Provence"
 },
@@ -17384,7 +17435,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée - Défense & Sécurité - Aix en Provence"
 },
@@ -17405,7 +17456,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence"
 },
@@ -17425,7 +17476,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Système Guerre électronique (H/F)"
 },
@@ -17435,7 +17486,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Developpeur DevSecOps Programme Sous-Marin - H/F"
 },
@@ -17540,7 +17591,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-10-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–48000 EUR",
 "source": "wttj",
@@ -17552,7 +17603,7 @@
 "company": "Nexity",
 "contract": "CDI",
 "first_seen": "2026-10-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–50000 EUR",
 "source": "wttj",
@@ -17585,7 +17636,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Assistant(e) Practice Leader – Transformation DevOps & Qualité H/F"
 },
@@ -17595,7 +17646,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur logiciel  Scrum master  Programme Sous-Marin - H/F"
 },
@@ -17760,7 +17811,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Java developper Back-End (F/H)"
 },
@@ -17770,7 +17821,7 @@
 "company": "HIGHCO",
 "contract": "CDI",
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "48000–57000 EUR",
 "source": "wttj",
@@ -17782,7 +17833,7 @@
 "company": "HIGHCO",
 "contract": "CDI",
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Administrateur Base de Données F/H"
@@ -17825,7 +17876,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable Plateforme Logiciel Embarqué et Validation Système (F/H)"
 },
@@ -17835,7 +17886,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Owner KMS (F/H)"
 },
@@ -17845,7 +17896,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement Logiciel Embarqué pour l'IoT (F/H)"
 },
@@ -17895,7 +17946,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst - MCO des Navires - H/F"
 },
@@ -17905,7 +17956,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Data & IA - Dashboards intelligents d'aide à la décision - H/F"
 },
@@ -17915,7 +17966,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevOps - Kubernetes - H/F"
 },
@@ -17925,7 +17976,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur logiciel - R&D Cyber - H/F"
 },
@@ -17935,7 +17986,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) Systèmes Embarqués Armes et Conduite des Armes (H/F)"
 },
@@ -17995,7 +18046,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-08",
-"last_seen": "2026-10-15",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Data Scientist  H/F"
 },
@@ -18005,7 +18056,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développeur Software - H/F"
 },
@@ -18027,7 +18078,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-09",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se agents IA Open Lab - H/F"
 },
@@ -18101,7 +18152,7 @@
 "company": "HIGHCO",
 "contract": "CDI",
 "first_seen": "2026-10-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Administrateur de Bases De Données F/H"
@@ -18164,7 +18215,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet expérimenté développement logiciel (H/F)"
 },
@@ -18272,7 +18323,7 @@
 "company": "Isahit - Compte de tests",
 "contract": "CDI",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "3500–5000 EUR",
 "source": "wttj",
@@ -18284,7 +18335,7 @@
 "company": "NXO France",
 "contract": "CDI",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "55000–60000 EUR",
 "source": "wttj",
@@ -18340,7 +18391,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Business Analyst H/F"
@@ -18363,7 +18414,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "80000–100000 EUR",
 "source": "wttj",
@@ -18385,7 +18436,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement logiciel F/H"
 },
@@ -18395,7 +18446,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) Product Owner H/F"
 },
@@ -18447,7 +18498,7 @@
 "company": "CVE",
 "contract": "Stage",
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Data, Performance & Reporting Exploitation PV – H/F"
 },
@@ -18467,7 +18518,7 @@
 "company": "Orpi",
 "contract": "CDI",
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "30000–35000 EUR",
 "source": "wttj",
@@ -18490,7 +18541,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Data Engineer (H/F)"
 },
@@ -18510,7 +18561,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur en intelligence artificielle F/H"
 },
@@ -18530,7 +18581,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Senior Consultant Transformation digitale H/F"
 },
@@ -18551,7 +18602,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Intégrateur Données CAO contrôle commande N4 H/F"
@@ -18657,7 +18708,7 @@
 "company": "Accenture France",
 "contract": "CDI",
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Consultant senior en systèmes avioniques et embarqués F/H"
@@ -18698,7 +18749,7 @@
 "company": "La Sécurité Sociale",
 "contract": "CDI",
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "50000–62000 EUR",
 "source": "wttj",
@@ -18722,7 +18773,7 @@
 "company": "Docoon",
 "contract": "CDI",
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–55000 EUR",
 "source": "wttj",
@@ -18734,7 +18785,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur Développeur Logiciel JAVA H/F"
 },
@@ -18784,7 +18835,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur développeur JAVA (H/F)"
 },
@@ -18848,7 +18899,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de Projet SI (Gouvernance Data) (F/H)"
 },
@@ -18869,7 +18920,7 @@
 "company": "Etablissement français du sang",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "20000–30000 EUR",
 "source": "wttj",
 "title": "Développeur de territoire don du sang :13 Bouches du Rhône F/H"
@@ -18880,7 +18931,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Lead Tech - Java & Angular - Aix-en-provence"
@@ -18891,7 +18942,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) DevOps - Toulon"
 },
@@ -18901,7 +18952,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Développeur/euse Expérimenté/e - Java & Angular - Toulon"
@@ -18912,7 +18963,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement Espion/Simulateur CAN – (H/F)"
 },
@@ -18922,7 +18973,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Gestion de projet pour le développement d'un projet de pilotage augmenté (IA) - H/F"
 },
@@ -18932,7 +18983,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développement d'outils d'aide à l'intégration des systèmes de combat H/F"
 },
@@ -19075,7 +19126,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-10-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Tech Lead Angular F/H"
@@ -19086,7 +19137,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développement d’un agent IA pour génération de modèles métiers - Défense & Sécurité - Aix-en-Provence"
 },
@@ -19117,7 +19168,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevSecOps pour les systèmes de navigation - H/F"
 },
@@ -19157,7 +19208,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Expert en sécurité des développements mobile et Web (F/H)"
 },
@@ -19209,7 +19260,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingenieur de développement F/H"
 },
@@ -19229,7 +19280,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Compression de données hyperspectrales : conception, simulation et performances – application aux missions CHIME et/ou S3NGO  – (H/F)"
 },
@@ -19269,7 +19320,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Logiciel Drones (H/F)"
 },
@@ -19279,7 +19330,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Administrateur système (H/F)"
 },
@@ -19289,7 +19340,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur.e Développement logiciel Back-end (H/F)"
 },
@@ -19299,7 +19350,7 @@
 "company": "Crédit Agricole",
 "contract": "CDI",
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Architecte Solution IT Sénior H/F"
@@ -19321,7 +19372,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-10-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst (F/H) - BANCARISATION ET TENUE DE COMPTE MYSYS (F/H)"
 },
@@ -19331,7 +19382,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-10-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet SI F/H - DISTRIBUTION PARTS SOCIALES ET TITRES"
 },
@@ -19363,7 +19414,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-10-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Architecte Cloud - Digital Platform Services - Biot"
@@ -19426,7 +19477,7 @@
 "company": "SMG swiss marketplace group (ex Ricardo)",
 "contract": "CDI",
 "first_seen": "2026-10-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Senior Software Engineer — Mobile Focus"
 },
@@ -19456,7 +19507,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Technicien Support N1 H/F"
@@ -19467,7 +19518,7 @@
 "company": "VINCI Energies en France",
 "contract": "CDI",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DevOps senior F/H"
 },
@@ -19477,7 +19528,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Développeur/se Java - Biot"
@@ -19488,7 +19539,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se d'applications de simulation C++/Qt - Défense & Sécurité - Toulon"
 },
@@ -19498,7 +19549,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Consultant(e) fonctionnel(le) Oracle - Aix-en-Provence"
 },
@@ -19508,7 +19559,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se .NET - BL Région - Aix-en-Provence"
 },
@@ -19518,7 +19569,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) Data - Aéroline - Aix-en-Provence"
@@ -19529,7 +19580,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se Fullstack Java/Angular - Aéroline - Toulon"
 },
@@ -19539,7 +19590,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/euse Java - Aix-en-Provence"
 },
@@ -19549,7 +19600,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Informatique, Conception et Développement Web des Interfaces web de contrôle de satellites – (H/F)"
 },
@@ -19569,7 +19620,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte expert cybersécurité - Zero Trust & DCS - H/F"
 },
@@ -19579,7 +19630,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur.e DevSecOps (H/F)"
 },
@@ -19600,7 +19651,7 @@
 "company": "La Sécurité Sociale",
 "contract": "CDD",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "2207 EUR",
 "source": "wttj",
@@ -19623,7 +19674,7 @@
 "company": "BPCE INFOGERANCE & TECHNOLOGIES",
 "contract": "CDI",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Expert en Développement (F/H)"
@@ -19645,7 +19696,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de Projet SI (F/H) - Pôle Clients"
 },
@@ -19666,7 +19717,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence"
 },
@@ -19709,7 +19760,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef/fe de Projet - Cybersécurité - Aix-en-Provence"
@@ -19720,7 +19771,7 @@
 "company": "Etablissement français du sang",
 "contract": "CDD",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "20000–30000 EUR",
 "source": "wttj",
 "title": "Développeur de territoire don du sang Alpes maritimes F/H"
@@ -19731,7 +19782,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Senior Data Engineer (F/H)"
 },
@@ -19741,7 +19792,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Platform Engineer AWS (H/F)"
 },
@@ -19751,7 +19802,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Owner Krypton (F/H)"
 },
@@ -19761,7 +19812,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevOps/Cloud - F/H"
 },
@@ -19771,7 +19822,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Informatique – Conception et déploiement d’un système informatique pour observation de satellites (H/F)"
 },
@@ -19781,7 +19832,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Cloud GCP/S3NS (H/F)"
 },
@@ -19791,7 +19842,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technicien développement de supports de formation d’outils d’inspection et de mesure des instruments d’optique – (H/F)"
 },
@@ -19801,7 +19852,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "INGÉNIEUR CYBERSÉCURITÉ & INTELLIGENCE ARTIFICIELLE  - F/H"
 },
@@ -19874,7 +19925,7 @@
 "company": "CS",
 "contract": "CDD",
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Expert/e en Liaison de Données tactiques (LDT) - Défense & Sécurité - Aix-en-Provence"
 },
@@ -19906,7 +19957,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement, Automatisation outils informatiques – (H/F)"
 },
@@ -19926,7 +19977,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur logiciel embarqué Guerre des mines (H/F)"
 },
@@ -19958,7 +20009,7 @@
 "company": "Ekstend Group",
 "contract": "Stage",
 "first_seen": "2026-10-31",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chargé(e) SEO H/F"
 },
@@ -19968,7 +20019,7 @@
 "company": "Sessùn",
 "contract": "CDD",
 "first_seen": "2026-10-31",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Chef(fe) de projet informatique applicatif Retail en CDD - H/F"
@@ -20044,7 +20095,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-10-31",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technicien analyse fonctionnelle - base de données H/F"
 },
@@ -20107,7 +20158,7 @@
 "company": "LUMA Arles",
 "contract": "CDI",
 "first_seen": "2026-11-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "50000–60000 EUR",
 "source": "wttj",
@@ -20141,7 +20192,7 @@
 "company": "Bleu",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Référent(e) Sécurité et Sûreté Data Center"
@@ -20152,7 +20203,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur Confirmé Solution Base de Données Charge Utile Satellite de Telecom - IRIS² - F/H"
 },
@@ -20162,7 +20213,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Data Scientist– H/F"
 },
@@ -20182,7 +20233,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "UX Designer F/H"
 },
@@ -20192,7 +20243,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Sécurité Système F/H"
 },
@@ -20202,7 +20253,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technicien – Data Analyst et Amélioration Continue – (H/F)"
 },
@@ -20212,7 +20263,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur Logiciel Intelligence Drone Embarquée (H/F)"
 },
@@ -20222,7 +20273,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "35000–40000 EUR",
 "source": "wttj",
@@ -20234,7 +20285,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "43000–50000 EUR",
 "source": "wttj",
@@ -20246,7 +20297,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "45000–50000 EUR",
 "source": "wttj",
@@ -20258,7 +20309,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "45000–52000 EUR",
 "source": "wttj",
@@ -20270,7 +20321,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "40000–45000 EUR",
 "source": "wttj",
@@ -20337,7 +20388,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-11-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur OS Linux et DevSecOps H/F"
 },
@@ -20401,7 +20452,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-11-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur/e SSI-Cybersécurité - Défense & Sécurité - Aix-en-Provence"
 },
@@ -20421,7 +20472,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/se logiciel embarqué - C++ - Aéroline - Toulon"
 },
@@ -20431,7 +20482,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Solution Logiciel – Base de Données Charge Utile Telecom - IRIS² - F/H"
 },
@@ -20441,7 +20492,7 @@
 "company": "Omnidoc",
 "contract": "CDI",
 "first_seen": "2026-11-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "full remote",
 "source": "wttj",
 "title": "Senior Product Manager"
@@ -20463,7 +20514,7 @@
 "company": "Greenerwave",
 "contract": "Stage",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "1150 EUR",
 "source": "wttj",
@@ -20486,7 +20537,7 @@
 "company": "Greenerwave",
 "contract": "Stage",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "1150 EUR",
 "source": "wttj",
@@ -20509,7 +20560,7 @@
 "company": "SETEC",
 "contract": "Stage",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Ingénieur stagiaire Domaine de l'innovation numérique H/F (Rétro-ingénierie des infrastructures - Nuages de points, IA, Data)"
@@ -20541,7 +20592,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable Risques et Conformité Cybersécurité (F/H)"
 },
@@ -20551,7 +20602,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur (F/H) - Produit Souscriptions Digitales"
 },
@@ -20571,7 +20622,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Electronique Systèmes Embarqués H/F"
 },
@@ -20624,7 +20675,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur pour le Développement de mécanismes spatiaux – (H/F)"
 },
@@ -20634,7 +20685,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Intégrateur.trice logiciel DevOps H/F"
 },
@@ -20719,7 +20770,7 @@
 "company": "OREVE",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Technicien support IT H/F"
@@ -20800,7 +20851,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de Projet / Business Analyst Senior (H/F)"
 },
@@ -20830,7 +20881,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Owner IA (H/F)"
 },
@@ -20860,7 +20911,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "55000–65000 EUR",
 "source": "wttj",
 "title": "Architecte logiciel H/F"
@@ -20901,7 +20952,7 @@
 "company": "Job Link Group",
 "contract": "CDI",
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "50000–65000 EUR",
 "source": "wttj",
@@ -20913,7 +20964,7 @@
 "company": "CS",
 "contract": "Stage",
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence"
 },
@@ -20923,7 +20974,7 @@
 "company": "Sopra Steria",
 "contract": "Stage",
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst - Services Publics - Biot"
 },
@@ -20933,7 +20984,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur sécurité et marquage CE (H/F)"
 },
@@ -20953,7 +21004,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur IA Générative - LLM et Agents (H/F)"
 },
@@ -20963,7 +21014,7 @@
 "company": "Schneider Electric",
 "contract": "Stage",
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Data analyst – Pilotage des activités Services – F/H"
 },
@@ -20973,7 +21024,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement Logiciel DEVOPS agile et assisté par IA H/F"
 },
@@ -20993,7 +21044,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) Développeur(se) Scientifique - Nucléaire - Aix-en-Provence"
 },
@@ -21025,7 +21076,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DevSecOps Engineer confirmé (F/H)"
 },
@@ -21035,7 +21086,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développement d’une chaîne d’IA de transformation de vidéos en connaissances pour un système RAG multimodal basé sur des LLM - F/H"
 },
@@ -21045,7 +21096,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Déploiement d’une application web basé sur l’IA et LLM sur un ordinateur monocarte (SBC) - F/H"
 },
@@ -21055,7 +21106,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technicien Développeur Web – (H/F)"
 },
@@ -21097,7 +21148,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Administratrice / Administrateur Systèmes & Réseaux"
 },
@@ -21107,7 +21158,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Développeur/euse Expérimenté/e - Java & Angular - Sophia Antipolis"
@@ -21118,7 +21169,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Business Analyst - Aix-en-Provence"
@@ -21129,7 +21180,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Consultant(e) Fonctionnel(le) Oracle - Solutions & Expertises - Aix-en-Provence"
@@ -21140,7 +21191,7 @@
 "company": "MAGORA (ex Groupe Odalys)",
 "contract": "CDI",
 "first_seen": "2026-11-14",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Owner F/H - CDI"
 },
@@ -21150,7 +21201,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Developpeur Logiciel - DIGITAL ACADEMIE - H/F"
 },
@@ -21160,7 +21211,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-15",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur IA (H/F)"
 },
@@ -21201,7 +21252,7 @@
 "company": "FERCHAU France",
 "contract": "Stage",
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Gestion de Configuration - Systèmes Embarqués (H/F)"
@@ -21212,7 +21263,7 @@
 "company": "eXalt",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "45000–50000 EUR",
 "source": "wttj",
@@ -21224,7 +21275,7 @@
 "company": "Groupe Solly Azar",
 "contract": "Stage",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chargé(e) de marketing digital et SEO H/F"
@@ -21235,7 +21286,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "45000–55000 EUR",
 "source": "wttj",
@@ -21247,7 +21298,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "35000–48000 EUR",
 "source": "wttj",
@@ -21271,7 +21322,7 @@
 "company": "Open",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Développeur Front Angular (H/F)"
@@ -21282,7 +21333,7 @@
 "company": "SFR - Altice France",
 "contract": "Stage",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "[SFR] Stagiaire (h/f) - Data/IA/OCR"
 },
@@ -21292,7 +21343,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur logiciel – F/H"
 },
@@ -21312,7 +21363,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "45000–55000 EUR",
 "source": "wttj",
@@ -21335,7 +21386,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDD",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Practice Leader DevSecOps - H/F"
 },
@@ -21345,7 +21396,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte système H/F"
 },
@@ -21355,7 +21406,7 @@
 "company": "EDF",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "salary": "55000–75000 EUR",
 "source": "wttj",
 "title": "INGENIEUR - INGENIEURE CYBERSURVEILLANCE F/H"
@@ -21439,7 +21490,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "38000–44000 EUR",
 "source": "wttj",
@@ -21473,7 +21524,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) sécurité connectivité Cybersécurité - Aix en provence"
@@ -21505,7 +21556,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Software Architect F/H"
 },
@@ -21515,7 +21566,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "PMO Data analyst F/H"
@@ -21569,7 +21620,7 @@
 "company": "VINCI Energies en France",
 "contract": "Stage",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef(fe) de Projet – & Innovation IA F/H"
 },
@@ -21589,7 +21640,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Software Engineering Manager F/H"
 },
@@ -21599,7 +21650,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Intégration Vérification Validation Logiciel F/H"
 },
@@ -21609,7 +21660,7 @@
 "company": "NEXTON",
 "contract": "CDI",
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef de Projet Acquisition Digitale / Traffic Manager H/F"
@@ -21620,7 +21671,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "UX Researcher Senior (H/F)"
 },
@@ -21630,7 +21681,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Owner CRO (H/F)"
 },
@@ -21640,7 +21691,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst (F/H)"
 },
@@ -21650,7 +21701,7 @@
 "company": "B-HIVE",
 "contract": "CDI",
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Ingénieur Conception Électronique Analogique / Radiofréquence"
@@ -21661,7 +21712,7 @@
 "company": "B-HIVE",
 "contract": "CDI",
 "first_seen": "2026-11-21",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Ingénieur Développement Logiciel Embarqué / FPGA"
@@ -21672,7 +21723,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur DevOps Expérimenté (F/H)"
 },
@@ -21682,7 +21733,7 @@
 "company": "Schneider Electric",
 "contract": "Stage",
 "first_seen": "2026-11-22",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Assistant Ingénieur Scrum Master - F/H"
 },
@@ -21740,7 +21791,7 @@
 "company": "NEXQT",
 "contract": "Stage",
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "GeoData Scientist Junior – Mobilité routière & Carbone dans les territoires"
@@ -21751,7 +21802,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Consultant(e) Conformité Réglementaire/IT - Cybersécurité - Aix-En-Provence"
 },
@@ -21761,7 +21812,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Développement Full Stack et DevSecOps (F/H)"
 },
@@ -21771,7 +21822,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur systèmes embarqués Lutte Air Surface H/F"
 },
@@ -21781,7 +21832,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Solutions logiciel Aéronautique/Défense"
 },
@@ -21791,7 +21842,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte logiciel embarqué bas niveau"
 },
@@ -21801,7 +21852,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "55000–65000 EUR",
 "source": "wttj",
@@ -21813,7 +21864,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "RSSI F/H"
@@ -21824,7 +21875,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur Back Java - Transport - Aix-en-Provence"
 },
@@ -21834,7 +21885,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Expert(e) Cybersécurité Industrielle - Cybersécurité - Aix en provence"
@@ -21855,7 +21906,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Logiciel Embarqué cybersécurité pour IoT (F/H)"
 },
@@ -21865,7 +21916,7 @@
 "company": "NEXTON",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur DevOps / SRE H/F"
@@ -21896,7 +21947,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst (F/H) - PRODUITS ET SERVICES ENTREPRISE MYSYS"
 },
@@ -21906,7 +21957,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur intégration logiciel embarqué - SIREHNA - F/H"
 },
@@ -21916,7 +21967,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Concepteur Logiciel Embarqué SSI (H/F)"
 },
@@ -21926,7 +21977,7 @@
 "company": "JOBGLOBER",
 "contract": "CDI",
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Développeur Java Full Stack (H/F)"
@@ -21937,7 +21988,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur en Cybersécurité – Méthodes Formelles (F/H)"
 },
@@ -21947,7 +21998,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Product Manager"
 },
@@ -21957,7 +22008,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecture et mise en place de mécanismes de réaction dans des hyperviseurs embarqués F/H"
 },
@@ -21967,7 +22018,7 @@
 "company": "Schneider Electric",
 "contract": "CDI",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technicien tests et réparation en électronique - H/F"
 },
@@ -21977,7 +22028,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "DevSecOps solutions cyber H/F"
 },
@@ -21987,7 +22038,7 @@
 "company": "Amentum Clean Energy France SAS",
 "contract": "Stage",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Ingénieur robotique H/F Aix en Provence"
@@ -21998,7 +22049,7 @@
 "company": "Capgemini",
 "contract": "Stage",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) informatique industrielle - Stage"
@@ -22009,7 +22060,7 @@
 "company": "FERCHAU France",
 "contract": "CDI",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "35000–45000 EUR",
 "source": "wttj",
@@ -22021,7 +22072,7 @@
 "company": "la bellenergie",
 "contract": "CDI",
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "42000–48000 EUR",
 "source": "wttj",
@@ -22067,7 +22118,7 @@
 "company": "VINCI Construction",
 "contract": "Stage",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Analyse de données F/H F/H"
 },
@@ -22077,7 +22128,7 @@
 "company": "Phenix",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "31–35000 EUR",
 "source": "wttj",
@@ -22089,7 +22140,7 @@
 "company": "Groupe SII",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef de Projet IT Senior / Delivery Manager (F/H)"
@@ -22100,7 +22151,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Developpeur logiciel Sous -Marin - H/F"
 },
@@ -22120,7 +22171,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "40000–50000 EUR",
 "source": "wttj",
@@ -22132,7 +22183,7 @@
 "company": "N2jsoft",
 "contract": "CDI",
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "34000–36000 EUR",
 "source": "wttj",
@@ -22144,7 +22195,7 @@
 "company": "Meritis",
 "contract": "CDI",
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Data Architecte (H/F)"
 },
@@ -22154,7 +22205,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Tech Lead (H/F)"
 },
@@ -22164,7 +22215,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Architecte Logiciel - Systèmes tactiques de défense (H/F)"
@@ -22175,7 +22226,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "60000–70000 EUR",
 "source": "wttj",
@@ -22187,7 +22238,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeuse/Développeur Java"
 },
@@ -22197,7 +22248,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeuse/Développeur logiciel embarqué"
 },
@@ -22207,7 +22258,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Network & Security Engineer Senior Aix-en-Provence"
@@ -22218,7 +22269,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "source": "wttj",
 "title": "Cloud DevOps Engineer Senior Sophia-Antipolis"
@@ -22229,7 +22280,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "salary": "45000–50000 EUR",
 "source": "wttj",
@@ -22241,7 +22292,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst"
 },
@@ -22272,7 +22323,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technicien informatique, pôle cybersécurité H/F"
 },
@@ -22282,7 +22333,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Expert en Cybersécurité des Systèmes H/F"
 },
@@ -22292,7 +22343,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Administrateur systèmes infra virtualisées H/F"
 },
@@ -22302,7 +22353,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur/Ingénieure QA/Automatisation de test"
 },
@@ -22312,7 +22363,7 @@
 "company": "Commandement de la Cyberdéfense (COMCYBER)",
 "contract": "CDD",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Administrateur cybersécurité [Militaire]"
@@ -22333,7 +22384,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur(e) développement logiciel C++ - Défense & Sécurité - Toulon"
 },
@@ -22353,7 +22404,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Site Reliability Engineer (F/H)"
 },
@@ -22363,7 +22414,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "AI Cybersecurity Engineer (F/H)"
 },
@@ -22373,7 +22424,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Technical Product Owner (F/H)"
 },
@@ -22383,7 +22434,7 @@
 "company": "Cba Informatique",
 "contract": "CDI",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet IT - CRM (salesforce) H/F"
 },
@@ -22403,7 +22454,7 @@
 "company": "Naval Group [FR]",
 "contract": "Stage",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeur/développeuse agents IA - H/F"
 },
@@ -22413,7 +22464,7 @@
 "company": "Volta Medical",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "65000–80000 EUR",
 "source": "wttj",
@@ -22425,7 +22476,7 @@
 "company": "Thales",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Cloud Customer Success Engineer (F/H)"
 },
@@ -22435,7 +22486,7 @@
 "company": "Thales",
 "contract": "Stage",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Cryptographie Post_Quantique Embarquée - H/F"
 },
@@ -22455,7 +22506,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de Projet SI F/H"
 },
@@ -22465,7 +22516,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst - Ingénierie système - H/F"
 },
@@ -22475,7 +22526,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Chef de projet SI - Manufacturing 4.0 - H/F"
 },
@@ -22485,7 +22536,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Responsable de service ingénierie systèmes embarqués H/F"
 },
@@ -22495,7 +22546,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "30000–40000 EUR",
 "source": "wttj",
@@ -22507,7 +22558,7 @@
 "company": "The Adecco Group",
 "contract": "CDI",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Chef de projet IOT - H/F"
@@ -22518,7 +22569,7 @@
 "company": "Komeet",
 "contract": "CDD",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "35000–40000 EUR",
 "source": "wttj",
@@ -22530,7 +22581,7 @@
 "company": "CS",
 "contract": "CDI",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur/e Développement Logiciel - Défense & Sécurité - Aix-en-Provence"
 },
@@ -22540,7 +22591,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Data Ingénieur(e) Snowflake expérimenté(e) – Développement Régional - Aix-en-Provence"
@@ -22551,7 +22602,7 @@
 "company": "Schneider Electric",
 "contract": "Stage",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Test Logiciel F/H"
 },
@@ -22561,7 +22612,7 @@
 "company": "CGI",
 "contract": "CDI",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) JAVA/Angular F/H"
@@ -22572,7 +22623,7 @@
 "company": "BPCE Solutions informatiques",
 "contract": "CDI",
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Architecte Solutions - Urbaniste du SI (F/H)"
 },
@@ -22582,7 +22633,7 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeuse/Développeur C++"
 },
@@ -22592,7 +22643,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur(e) DevOps - Aix-en-Provence"
@@ -22603,7 +22654,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "DevOps Engineer - Aix-en-Provence"
@@ -22614,7 +22665,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Expert(e) OpenShift / GenAI  - Aix en Provence"
@@ -22625,7 +22676,7 @@
 "company": "Sopra Steria",
 "contract": "CDI",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Chef(fe) de projet technique - Infrastructure & Cloud - Aix-en-Provence"
@@ -22636,7 +22687,7 @@
 "company": "Naval Group [FR]",
 "contract": "CDI",
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Platform Engineer - Cloud & DevOps - H/F"
 },
@@ -22646,7 +22697,7 @@
 "company": "Schneider Electric",
 "contract": "Stage",
 "first_seen": "2026-12-06",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Ingénieur Full Stack – F/H"
 },
@@ -22656,7 +22707,7 @@
 "company": "Media-Start",
 "contract": "Alternance",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "sur site",
 "source": "wttj",
 "title": "Growth Marketer"
@@ -22678,7 +22729,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "salary": "42000–52000 EUR",
 "source": "wttj",
@@ -22690,7 +22741,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "remote": "hybride",
 "source": "wttj",
 "title": "Ingénieur Production Applicative / DevOps (F/H)"
@@ -22701,7 +22752,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Consultant CyberSécurité Sénior (F/H)"
 },
@@ -22711,7 +22762,7 @@
 "company": "Atos",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Business Analyst Expérimenté (F/H)"
 },
@@ -22721,9 +22772,52 @@
 "company": "Capgemini",
 "contract": "CDI",
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-09",
 "source": "wttj",
 "title": "Développeuse / Développeur AVEVA nucléaire"
+},
+"wttj:4421954": {
+"category": "cybersecurite",
+"city": "Aix-en-Provence",
+"company": "Sopra Steria",
+"contract": "CDI",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"remote": "hybride",
+"source": "wttj",
+"title": "Architecte transverse - Cybersécurité - Aix-en-Provence"
+},
+"wttj:4421961": {
+"category": "cybersecurite",
+"city": "Aix-en-Provence",
+"company": "Sopra Steria",
+"contract": "CDI",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"remote": "hybride",
+"source": "wttj",
+"title": "Architecte Sécurité du Cloud - Cybersécurité - Aix-en-Provence"
+},
+"wttj:4422014": {
+"category": "eng",
+"city": "Gémenos",
+"company": "Thales",
+"contract": "CDI",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"source": "wttj",
+"title": "Senior Software Engineer/ Ingénieur sénior en développement de logiciels (F/H)"
+},
+"wttj:4423409": {
+"category": "cybersecurite",
+"city": "Aix-en-Provence",
+"company": "Atos",
+"contract": "Stage",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"remote": "sur site",
+"source": "wttj",
+"title": "cybersécurité des protocoles réseaux sans-fil H/F"
 },
 "wttj:810351": {
 "category": "tech-adjacent",
@@ -22731,7 +22825,7 @@
 "company": "Eskimoz",
 "contract": "CDI",
 "first_seen": "2026-09-05",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-09",
 "remote": "ponctuel",
 "salary": "40000 EUR",
 "source": "wttj",
