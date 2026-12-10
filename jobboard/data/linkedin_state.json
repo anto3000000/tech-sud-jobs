@@ -1,12 +1,12 @@
 {
-  "last_generated_date": "2026-12-09",
+  "last_generated_date": "2026-12-10",
   "bucket_last_used": {
     "eng-13": "2026-12-06",
     "eng-06": "2026-12-05",
     "eng-83": "2026-12-09",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-04",
-    "data-13": "2026-11-23",
+    "data-13": "2026-12-10",
     "data-06": "2026-11-25",
     "data-83": "2026-12-02",
     "data-paca": "2026-12-07",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "meritis-ingenieur-data-analyst-h-f-becb64": "2026-11-25",
-    "vinci-energies-en-france-chef-fe-de-projet-innovation-ia-f-h-5b699e": "2026-11-25",
-    "preventeo-ingenieur-logiciel-ia-preventeo-intelligence-f-h-7604c9": "2026-11-25",
-    "meritis-business-analyst-h-f-a5d4dc": "2026-11-25",
-    "schneider-electric-data-analyst-pilotage-des-activites-services-f-h-8fd351": "2026-11-25",
     "amentum-clean-energy-france-sas-ingenieur-robotique-h-f-aix-en-provenc-5908ee": "2026-11-26",
     "capgemini-developpeuse-developpeur-java-stage-f92b6e": "2026-11-26",
     "capgemini-ingenieur-e-informatique-industrielle-stage-169d9c": "2026-11-26",
@@ -93,7 +88,12 @@
     "cs-ingenieur-e-developpement-logiciel-cpp-defense-securite-toulon-f57227": "2026-12-09",
     "naval-group-fr-concepteur-developpeur-logiciel-java-h-f-75814d": "2026-12-09",
     "thales-ingenieur-developpeur-java-h-f-d76b17": "2026-12-09",
-    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-09"
+    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-09",
+    "capgemini-business-analyst-aeronautique-stage-7fe72c": "2026-12-10",
+    "capgemini-data-product-owner-business-data-analyst-132789": "2026-12-10",
+    "cma-cgm-dts-data-manager-52a434": "2026-12-10",
+    "exalt-data-scientist-engineer-ia-exalt-provence-330451": "2026-12-10",
+    "thales-ai-cybersecurity-engineer-f-h-e172b3": "2026-12-10"
   },
   "last_published_date": "2026-12-09"
 }
