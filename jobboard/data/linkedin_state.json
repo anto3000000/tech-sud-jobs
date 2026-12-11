@@ -1,11 +1,11 @@
 {
-  "last_generated_date": "2026-12-10",
+  "last_generated_date": "2026-12-11",
   "bucket_last_used": {
     "eng-13": "2026-12-06",
     "eng-06": "2026-12-05",
     "eng-83": "2026-12-09",
     "eng-84": "2026-11-17",
-    "eng-paca": "2026-12-04",
+    "eng-paca": "2026-12-11",
     "data-13": "2026-12-10",
     "data-06": "2026-11-25",
     "data-83": "2026-12-02",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "amentum-clean-energy-france-sas-ingenieur-robotique-h-f-aix-en-provenc-5908ee": "2026-11-26",
-    "capgemini-developpeuse-developpeur-java-stage-f92b6e": "2026-11-26",
-    "capgemini-ingenieur-e-informatique-industrielle-stage-169d9c": "2026-11-26",
-    "la-bellenergie-backend-developer-h-f-fdebce": "2026-11-26",
-    "schneider-electric-technicien-tests-et-reparation-en-electronique-h-f-827be5": "2026-11-26",
     "atos-developpeur-full-stack-java-h-f-6a9c94": "2026-11-27",
     "thales-ingenieur-integration-systemes-embarques-f-h-842378": "2026-11-27",
     "thales-software-engineering-manager-f-h-bcc6f6": "2026-11-27",
@@ -93,7 +88,12 @@
     "capgemini-data-product-owner-business-data-analyst-132789": "2026-12-10",
     "cma-cgm-dts-data-manager-52a434": "2026-12-10",
     "exalt-data-scientist-engineer-ia-exalt-provence-330451": "2026-12-10",
-    "thales-ai-cybersecurity-engineer-f-h-e172b3": "2026-12-10"
+    "thales-ai-cybersecurity-engineer-f-h-e172b3": "2026-12-10",
+    "atos-ingenieur-en-developpement-radio-logicielle-h-f-2ba6f9": "2026-12-11",
+    "sopra-steria-reconversion-ingenieur-e-developpement-java-services-publ-7b4f3c": "2026-12-11",
+    "thales-chef-de-projets-modules-developpement-f-h-28b254": "2026-12-11",
+    "capgemini-developpeuse-developpeur-java-stage-32e550": "2026-12-11",
+    "smile-ingenieur-developpement-logiciel-embarque-c-yocto-h-f-cannes-30f581": "2026-12-11"
   },
   "last_published_date": "2026-12-10"
 }
