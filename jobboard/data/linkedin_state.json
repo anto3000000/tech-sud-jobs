@@ -1,8 +1,8 @@
 {
-  "last_generated_date": "2026-12-11",
+  "last_generated_date": "2026-12-12",
   "bucket_last_used": {
     "eng-13": "2026-12-06",
-    "eng-06": "2026-12-05",
+    "eng-06": "2026-12-12",
     "eng-83": "2026-12-09",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-11",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "atos-developpeur-full-stack-java-h-f-6a9c94": "2026-11-27",
-    "thales-ingenieur-integration-systemes-embarques-f-h-842378": "2026-11-27",
-    "thales-software-engineering-manager-f-h-bcc6f6": "2026-11-27",
-    "schneider-electric-assistant-ingenieur-scrum-master-f-h-8e605d": "2026-11-27",
-    "groupe-sii-developpeur-cpp-java-f-h-380430": "2026-11-27",
     "bpce-solutions-informatiques-tech-lead-h-f-a54574": "2026-11-28",
     "monext-developpeur-se-autorisation-f-h-7a36db": "2026-11-28",
     "alten-ingenieur-developpement-cpp-integration-logicielle-avionique-h-f-4e3d01": "2026-11-28",
@@ -93,7 +88,12 @@
     "sopra-steria-reconversion-ingenieur-e-developpement-java-services-publ-7b4f3c": "2026-12-11",
     "thales-chef-de-projets-modules-developpement-f-h-28b254": "2026-12-11",
     "capgemini-developpeuse-developpeur-java-stage-32e550": "2026-12-11",
-    "smile-ingenieur-developpement-logiciel-embarque-c-yocto-h-f-cannes-30f581": "2026-12-11"
+    "smile-ingenieur-developpement-logiciel-embarque-c-yocto-h-f-cannes-30f581": "2026-12-11",
+    "schneider-electric-ingenieur-full-stack-f-h-5475e8": "2026-12-12",
+    "thales-ingenieur-developpement-logiciel-f-h-696e5f": "2026-12-12",
+    "thales-ingenieur-etudes-developpement-hardware-f-h-a583ed": "2026-12-12",
+    "schneider-electric-technicien-tests-et-reparation-en-electronique-h-f-827be5": "2026-12-12",
+    "sopra-steria-developpeur-euse-experimente-e-java-angular-sophia-antipo-fa8644": "2026-12-12"
   },
   "last_published_date": "2026-12-11"
 }
