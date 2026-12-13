@@ -1,5 +1,408 @@
 [
   {
+    "id": "wttj:4429416",
+    "title": "Administratrice / Administrateur Systèmes & Réseaux",
+    "company": "Capgemini",
+    "company_slug": "capgemini",
+    "city": "Toulon",
+    "cities": [
+      "Toulon"
+    ],
+    "department": "Var",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "devops",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 0.5,
+    "published_at": "2026-12-13T13:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/administratrice-administrateur-systemes-reseaux_toulon_CAPGE_NpzLjDP?o=CAPGE_NpzLjDP",
+    "source": "wttj",
+    "stack": [
+      "Windows",
+      "Glpi",
+      "Linux",
+      "Nagios"
+    ],
+    "soft_skills": [
+      "Gestion de la documentation",
+      "Gestion de réseaux",
+      "Gestion des systèmes d'information",
+      "Outils d'automatisation",
+      "Administration des systèmes"
+    ],
+    "description": "• Administrer, maintenir et faire évoluer les environnements Windows et Linux, ainsi que les postes de travail et serveurs associés.\n • Gérer les infrastructures réseau en assurant le bon fonctionnement des switches, routeurs, firewalls et des services associés.\n • Déployer les postes et environnements virtualisés, assurer la gestion du parc informatique et participer aux opérations de sauvegarde et de restauration.\n • Prendre en charge les incidents de niveau 2 et 3, analyser les alertes d’infrastructure et contribuer à l’amélioration continue de la qualité de service.\n • Automatiser les tâches d’administration via le scripting, maintenir la documentation technique et participer aux activités de coordination technique.",
+    "description_excerpt": "• Administrer, maintenir et faire évoluer les environnements Windows et Linux, ainsi que les postes de travail et serveurs associés.\n • Gérer les infrastructures réseau en assurant le bon fonctionnement des switches, routeurs, firewalls et des services associés.\n • Déployer les postes et environnements virtualisés, assurer la gestion du…",
+    "profile_excerpt": "Description du profil :\n\n Votre Profil \n • Bac+5 avec une première expérience (Hors stage/alternance) en administration systèmes, réseaux ou DevOps.\n • Connaissances solides des environnements Windows et Linux.Compétences en virtualisation, sauvegarde et outils de supervision.\n…",
+    "experience": "< 1 an",
+    "education_level": "bac_5",
+    "remote_detail": null,
+    "apply_url": "https://capgemini-service-sas.contactrh.com/jobs/10425/44630150",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/PZzi5QvhXoKjvO-JUEuZf0KR2edPciFYAF3dFVYia34/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81NTEwLzE0OTQzMy83MTk0Y2EzNy1mODIxLTQyOWQtOGI4NS02NjQwN2U3NWUxOTguanBn",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:4429094",
+    "title": "AI & Agentic Solution Architect (H/F)",
+    "company": "Meritis",
+    "company_slug": "meritis",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "data",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 4,
+    "published_at": "2026-12-13T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ai-agentic-solution-architect-h-f_aix-en-provence?o=MERIT_lg7rLaZ",
+    "source": "wttj",
+    "stack": [
+      "Vertex AI",
+      "Snowflake",
+      "Neo4j",
+      "Mistral AI"
+    ],
+    "soft_skills": [
+      "Accessibilité"
+    ],
+    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\nDans le cadre du développement de solutions d'Intelligence Artificielle à l'échelle de l'entreprise, nous recherchons un(e) AI & Agentic Solution Architect pour définir et piloter les architectures de référence autour de l'IA générative, des agents intelligents et des plateformes de connaissances.\nVous interviendrez auprès des équipes métiers, Data, Sécurité et Engineering afin de concevoir des solutions IA robustes, sécurisées et industrialisables.\nVos principales missions seront :\n• Concevoir des architectures IA et Agentic de bout en bout ;\n• Accompagner l'identification et le cadrage des cas d'usage IA ;\n• Définir les stratégies de gestion des connaissances, de recherche et de contextualisation des données ;\n• Concevoir les architectures RAG, GraphRAG, agents IA et systèmes multi-agents ;\n• Définir les standards d'intégration via APIs, événements et outils MCP ;\n• Participer aux choix technologiques et à l'évaluation des fournisseurs IA ;\n• Définir les exigences de sécurité, gouvernance, observabilité et évaluation des solutions ;\n• Produire les livrables d'architecture et accompagner les équipes de développement jusqu'à la mise en production ;\n• Contribuer à la définition des bonnes pratiques et des architectures de référence IA.",
+    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
+    "profile_excerpt": "• Diplôme Bac+5 en informatique ou équivalent ;\n• Expérience significative en tant qu'Architecte Solution, Architecte IA, Enterprise Architect ou Lead Architect ;\n• Solide expérience des architectures Cloud et API ;\n• Bonne maîtrise des concepts d'IA Générative, LLM, RAG, Agents…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000166610099-ai-agentic-solution-architect-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Remboursement au delà des 50%",
+      "RTT / Jour de repos",
+      "Allocation sportive",
+      "Afterworks, Déjeuners d'équipe, etc."
+    ],
+    "benefits_count": 24,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:4429088",
+    "title": "Data Engineer - Microsoft Fabric (H/F)",
+    "company": "Meritis",
+    "company_slug": "meritis",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "data",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 0,
+    "published_at": "2026-12-13T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/data-engineer-microsoft-fabric-h-f_aix-en-provence?o=MERIT_qlDe3aN",
+    "source": "wttj",
+    "stack": [
+      "GitLab CI",
+      "Kubernetes",
+      "Fabric",
+      "Bash",
+      "Terraform",
+      "Github Actions",
+      "Azure Devops",
+      "Azure",
+      "PowerShell",
+      "Docker",
+      "Python"
+    ],
+    "soft_skills": [
+      "Accessibilité",
+      "Gestion de carrière",
+      "Gestion de l’infrastructure cloud"
+    ],
+    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\nJob Description\nDans le cadre d'un programme stratégique de transformation Data, nous recherchons un(e) Data Engineer DevOps Azure / Microsoft Fabric pour contribuer à la mise en place et à l'industrialisation d'une plateforme Data internationale hébergée sur Azure.\nVous interviendrez sur la construction, l'automatisation et la sécurisation des infrastructures Cloud et Data, en collaboration avec les équipes Infrastructure, Cybersécurité et Data Engineering.\nVos principales missions seront :\n• Développer et maintenir l'infrastructure as code avec Terraform ;\n• Construire et faire évoluer les pipelines CI/CD ;\n• Automatiser le déploiement des environnements Cloud et Data ;\n• Participer à l'administration des plateformes Microsoft Azure et Microsoft Fabric ;\n• Mettre en œuvre les bonnes pratiques de sécurité (IAM, RBAC, Key Vault, Private Endpoints) ;\n• Industrialiser le monitoring, l'observabilité et les alertes ;\n• Participer à l'amélioration des performances et à l'optimisation des coûts Cloud ;\n• Documenter les procédures d'exploitation et accompagner les équipes techniques.",
+    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
+    "profile_excerpt": "• Diplômé(e) d'un Bac+5 en informatique ou équivalent ;\n• Expériences réussies en tant que Data Engineer, Cloud Engineer ou DevOps Engineer ;\n• Maîtrise de Terraform et des principes d'Infrastructure as Code ;\n• Bonne connaissance de Microsoft Azure ;\n• Expérience des outils de…",
+    "experience": "Débutant",
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000166604771-data-engineer-microsoft-fabric-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Remboursement au delà des 50%",
+      "RTT / Jour de repos",
+      "Allocation sportive",
+      "Afterworks, Déjeuners d'équipe, etc."
+    ],
+    "benefits_count": 24,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:4429076",
+    "title": "Data Product Lead Finance (H/F)",
+    "company": "Meritis",
+    "company_slug": "meritis",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "data",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 0,
+    "published_at": "2026-12-13T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/data-product-lead-finance-h-f_aix-en-provence?o=MERIT_KKPjKeJ",
+    "source": "wttj",
+    "stack": [
+      "Oracle",
+      "Sage",
+      "SAP",
+      "SQL"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Accessibilité",
+      "Gestion de carrière"
+    ],
+    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\nJob Description\nÀ la croisée des métiers Finance, Data et IT, vous jouerez un rôle central dans la définition des besoins, l'analyse des données et la coordination des équipes techniques afin de construire des référentiels et modèles de données fiables à l'échelle internationale.\nVos principales missions seront :\n• Recueillir et formaliser les besoins des équipes Finance ;\n• Analyser les données issues de différents ERP financiers ;\n• Participer à la définition des règles de transformation et de modélisation des données ;\n• Réaliser des analyses SQL pour identifier et qualifier les données sources ;\n• Contribuer à la construction et à l'évolution des Datamarts financiers ;\n• Faire le lien entre les équipes métiers et les équipes Data ;\n• Coordonner les différents acteurs du projet et assurer le suivi des actions ;\n• Participer à l'amélioration continue de la qualité et de la gouvernance des données.",
+    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
+    "profile_excerpt": "• Diplômé(e) d'un Bac+5 en Informatique, Data, Finance ou équivalent ;\n• Expérience significative en tant que Data Product Owner, Business Analyst Data, Consultant Data & Finance ou Chef de Projet Data ;\n• Bonne compréhension des processus financiers et comptables ;\n• Maîtrise…",
+    "experience": "Débutant",
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000166604375-data-product-lead-finance-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Remboursement au delà des 50%",
+      "RTT / Jour de repos",
+      "Allocation sportive",
+      "Afterworks, Déjeuners d'équipe, etc."
+    ],
+    "benefits_count": 24,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:4219272",
+    "title": "Devops (H/F)",
+    "company": "Meritis",
+    "company_slug": "meritis",
+    "city": "Valbonne",
+    "cities": [
+      "Valbonne"
+    ],
+    "department": "Maritime Alps",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "devops",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 4,
+    "published_at": "2026-12-13T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ingenieur-systeme-linux-h-f_valbonne?o=MERIT_LG91XWy",
+    "source": "wttj",
+    "stack": [
+      "Grafana",
+      "Linux",
+      "GitLab CI",
+      "Kubernetes",
+      "Ansible",
+      "Jenkins",
+      "Terraform",
+      "Docker",
+      "Prometheus"
+    ],
+    "soft_skills": [
+      "Accessibilité",
+      "Gestion de carrière",
+      "Administration des systèmes",
+      "Gestion de l’infrastructure cloud"
+    ],
+    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\n• Administrer, maintenir et faire évoluer des infrastructures Cloud et des plateformes Kubernetes\n• Assurer le déploiement, la configuration et l'exploitation des clusters Kubernetes\n\n• Automatiser le provisionnement et la gestion des infrastructures à l'aide d'outils d'Infrastructure as Code\n\n• Concevoir, maintenir et optimiser les pipelines CI/CD\n\n• Participer à la gestion des incidents de production, au diagnostic des dysfonctionnements et à l'analyse des causes racines\n\n• Mettre en place et améliorer les dispositifs de supervision, de monitoring et d'observabilité\n\n• Garantir la disponibilité, la performance, la sécurité et la résilience des plateformes\n\n• Collaborer avec les équipes systèmes, réseau, Cloud et développement afin d'améliorer les pratiques d'exploitation et de déploiement\n\n• Contribuer à l'industrialisation des processus et à l'amélioration continue des infrastructures",
+    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
+    "profile_excerpt": "• Kubernetes : administration de clusters, orchestration de conteneurs et diagnostic d'incidents.\n\n• Systèmes Linux : administration, configuration et troubleshooting\n\n• Automatisation : Terraform, Ansible ou outils équivalents\n\n• CI/CD : GitLab CI, Jenkins ou solutions…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000166652790-devops-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Remboursement au delà des 50%",
+      "RTT / Jour de repos",
+      "Allocation sportive",
+      "Afterworks, Déjeuners d'équipe, etc."
+    ],
+    "benefits_count": 24,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:4214451",
+    "title": "Architecte Cybersécurité (H/F)",
+    "company": "Meritis",
+    "company_slug": "meritis",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "cybersecurite",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 0,
+    "published_at": "2026-12-13T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/architecte-cybersecurite-h-f_aix-en-provence?o=MERIT_JZDo6aQ",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [
+      "Connaissances en cybersécurité",
+      "Accessibilité",
+      "Gestion de carrière"
+    ],
+    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\nJob Description\nEn tant qu’ Architecte Cybersécurité (H/F), vos missions seront :\n\n• Définir et promouvoir les standards d'architecture sécurité ;\n• Accompagner les projets dans l'identification et la prise en compte des risques de sécurité ;\n• Réaliser des analyses de risques et proposer les mesures de protection adaptées ;\n• Contribuer à la sécurisation des infrastructures, applications et flux de données ;\n• Participer aux audits de sécurité et au suivi des plans d'actions ;\n• Accompagner les équipes techniques sur les sujets de sécurité et de conformité ;\n• Contribuer à l'amélioration continue de la gouvernance cybersécurité ;\n• Participer à la gestion des incidents de sécurité et aux exercices de préparation de crise ;\n• Assurer une veille sur les menaces, les vulnérabilités et les bonnes pratiques du marché.",
+    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
+    "profile_excerpt": "• Vous avez un diplôme d’ingénieur (Bac+5).\n• Vous disposez d'une solide maîtrise des principes d'architecture et de gouvernance de la sécurité ;\n• Vous connaissez les principaux référentiels du marché (ISO 27001, NIST, ANSSI...) ;\n• Vous avez une expérience significative en…",
+    "experience": "Débutant",
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000166606019-architecte-cybersecurite-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Remboursement au delà des 50%",
+      "RTT / Jour de repos",
+      "Allocation sportive",
+      "Afterworks, Déjeuners d'équipe, etc."
+    ],
+    "benefits_count": 24,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:4330965",
+    "title": "Data Engineer (H/F)",
+    "company": "Thales",
+    "company_slug": "thales",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "data",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-12T23:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/data-engineer-h-f_aix-en-provence_THALE_688KgRJ?o=THALE_688KgRJ",
+    "source": "wttj",
+    "stack": [
+      "MariaDB",
+      "DBT",
+      "Snowflake",
+      "AWS",
+      "SQL"
+    ],
+    "soft_skills": [
+      "Connaissances en cybersécurité",
+      "Sécurité du cloud",
+      "Méthode Agile",
+      "Aptitude à résoudre les problèmes",
+      "Data engineering"
+    ],
+    "description": "Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. ​\nNos engagements, vos avantages\n• Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée\n\n• Un package de rémunération attractif\n\n• Un développement des compétences en continu : parcours de formation, académies et communautés internes\n\n• Un environnement inclusif, bienveillant et respectant l’équilibre des collaborateurs\n\n• Un engagement sociétal et environnemental reconnu\n\nVotre quotidien\nEn nous rejoignant à Aix-en-Provence, vous intégrez un site dynamique regroupant nos activités de services numériques permettant d’opérer les systèmes d’informations critiques de nos clients et de les accompagner dans leur transformation numérique sécurisée.Votre Quotidien\n\nEn tant qu’ingénieur Data, vous serez responsable des activités autour de la Data.\n\nVotre Profil\nProfil expérimenté avec une formation supérieure en informatique de niveau Bac+5, vous justifiez d'une expérience significative d'au moins 4 ans en tant qu'ingénierie Data (post diplôme).\n• Data Engineering : Maîtrise approfondie des outils ETL/ELT, de DBT pour la transformation des données, et de l'orchestration de pipelines.\n• Bases de données & CDC : Excellente maîtrise de SQL, des bases de données relationnelles (MariaDB), et expérience avérée avec Debezium pour le streaming de données.\n• Cloud & Infra : Solide expérience de l'écosystème AWS (S3, Kinesis, IAM) et de la plateforme Snowflake.\n• Sécurité : Compréhension des enjeux de sécurité dans les environnements critiques Expérience avec les mécanismes de chiffrement et la gestion des secrets.\n• Maîtrise de l'Assistance IA : Expérience pratique dans l'utilisation d'outils de codage assisté par IA pour améliorer la productivité. Capacité à réviser, valider et sécuriser le code produit par l'IA, en conservant une approche critique sur les bonnes pratiques de développement, la performance et la conformité aux exigences. Une première expérience en « Agentic coding ».\n• Soft Skills : Excellentes capacités relationnelles, force de proposition, rigueur et ténacité dans la résolution de problèmes complexes.\n• Agile/Scrum: Bonne connaissance du fonctionnement Agile\n• Bonne communication Orale et Ecrite en Anglais\nLe mot du manager\n\nAu sein de la direction APC (Automation Platforms & Cloud), nous vivons une période passionnante de transformation technologique. Notre équipe cloud/data/ia est composée d'experts talentueux et passionnés qui partagent une vision commune : construire les infrastructures de demain tout en garantissant le plus haut niveau de sécurité. Nous recherchons avant tout une personnalité qui saura apporter sa pierre à l'édifice, partager ses connaissances et grandir avec l'équipe. L'environnement technique est exigeant, mais nous accordons une grande importance à l'accompagnement et au développement de chacun.\nVous êtes passionné(e) par les défis techniques et souhaitez travailler dans un monde en mouvement sans jamais vous ennuyer ? Ce poste est pour vous ! \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+    "description_excerpt": "Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://careers.thalesgroup.com/fr/fr/apply?jobSeqNo=TGPTGWGLOBALR0342607EXTERNALFRFR&source=WORKDAY&apply&utm_source=jungle",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/iwQNU4Me0B5iYG2CAG1YrXQ9M_c_dVv0YrcV771eYhA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8zNDQxLzE1Nzg0Mi9jNTg2ZGYxZC00ZDMzLTRlMDktOTgwZS0zOTFlMmY0YmY2MmYucG5n",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Subventions CSE (Sport, Culture,...)",
+      "Congés pour enfant malade"
+    ],
+    "benefits_count": 32,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
+    "id": "wttj:3781403",
+    "title": "Consultant technique en financement de l'innovation AIX H/F",
+    "company": "EPSA",
+    "company_slug": "epsa-france",
+    "city": "Aix En Provence",
+    "cities": [
+      "Aix En Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 0,
+    "published_at": "2026-12-12T23:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/epsa-france/jobs/consultant-technique-en-financement-de-l-innovation-aix-h-f_aix-en-provence_ED_A0jp5ZL?o=ED_A0jp5ZL",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [
+      "Gestion de carrière"
+    ],
+    "description": "Après une période de formation personnalisée et un accompagnement vous permettant de monter en compétences sur le métier, vous deviendrez le référent pour les clients de votre portefeuille. En autonomie, tu mèneras à bien l’ensemble des phases de tes missions d’accompagnement. Au sein de ton équipe, tu bénéficieras tout au long de ton évolution d’un management de proximité et de partages d’expériences réguliers avec tes collègues.\nAttiré par la diversité, tu traiteras des missions dans tous secteurs d’activités, sur tous types d’aides pour des structures allant de la startup aux grands comptes. Tu seras plus particulièrement en charge de :\n• Gérer les relations avec les équipes R&D de tes clients,\n• Auditer leurs projets de R&D et étudier leur éligibilité au dispositif de financement proposé,\n• Rédiger les dossiers,\n• Assurer le suivi en relation avec ton responsable,\n• Te former de manière continue sur les dispositifs publics.\nInformations supplémentairesChez EPSA Innovation tu bénéficies de :\n• une formation à nos métiers (approche conseil, techniques de vente, produits, relation client, suivi de la performance, CRM)\n\n• une diversité de missions\n\n• des outils digitaux pour faciliter ton travail,\n\n• une évolution de carrière : de junior, l’objectif est de passer senior puis manager et de créer ta propre équipe\n\n• operations de team building : laser game, escape game, karting, week-end de ski\n\n• un statut cadre avec fixe + variable déplafonné + prime de participation\n\n• TR + mutuelle prise en charge à 100 %\n\n• 2 jours de télétravail/semaine\n\n• Des locaux agréables et clairs,",
+    "description_excerpt": "Après une période de formation personnalisée et un accompagnement vous permettant de monter en compétences sur le métier, vous deviendrez le référent pour les clients de votre portefeuille. En autonomie, tu mèneras à bien l’ensemble des phases de tes missions d’accompagnement. Au sein de ton équipe, tu bénéficieras tout au long de ton…",
+    "profile_excerpt": "Min. Bac+5 scientifique, débutant avec expérience de 6 mois minimum (stages compris) dans l’analyse ou la description de problématiques techniques (département R&D, bureau d’études ou cabinet de propriété intellectuelle).\nTu es curieux et aimes découvrir de nouveaux domaines…",
+    "experience": "Débutant",
+    "education_level": "bac_5",
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/EPSA/744000099551526-consultant-technique-en-financement-de-l-innovation-aix-h-f?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/nHjAyhEsBUWTz9cqogGkOqt64k-XU0YGrWxPLvAk0oE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MjUzLzE2OTU2NC8wZWVhZDc3MC05ZjI2LTQ3NjktYTE0Mi03MTY5ZDE4Y2JlZTUuanBn",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Afterworks, Déjeuners d'équipe, etc.",
+      "Partenariat avec des associations",
+      "Plan de développement professionnel"
+    ],
+    "benefits_count": 13,
+    "start_date": null,
+    "enriched_at": "2026-12-13T14:06:06+00:00"
+  },
+  {
     "id": "wttj:4323818",
     "title": "CDI - Architecte Logiciel - H/F",
     "company": "Naval Group [FR]",
@@ -48,7 +451,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4427601",
@@ -101,7 +504,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4427600",
@@ -154,7 +557,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4427599",
@@ -207,7 +610,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4427349",
@@ -248,7 +651,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4346280",
@@ -294,7 +697,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4329097",
@@ -341,7 +744,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4329049",
@@ -390,7 +793,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4329044",
@@ -435,7 +838,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -490,7 +893,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -543,7 +946,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4427005",
@@ -581,7 +984,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-10T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4426938",
@@ -622,7 +1025,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4393058",
@@ -663,7 +1066,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4426906",
@@ -712,7 +1115,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4426889",
@@ -754,7 +1157,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4400478",
@@ -823,7 +1226,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -876,7 +1279,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-21T21:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4425799",
@@ -923,7 +1326,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4387121",
@@ -974,7 +1377,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316419",
@@ -1035,7 +1438,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316418",
@@ -1096,7 +1499,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316417",
@@ -1157,7 +1560,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4425741",
@@ -1202,7 +1605,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4425696",
@@ -1254,7 +1657,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4425693",
@@ -1302,7 +1705,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4425685",
@@ -1350,7 +1753,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4181100",
@@ -1418,7 +1821,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4423764",
@@ -1480,7 +1883,7 @@
     ],
     "benefits_count": 5,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316931",
@@ -1529,7 +1932,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4314731",
@@ -1578,7 +1981,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4424115",
@@ -1626,7 +2029,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4094287",
@@ -1687,7 +2090,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4094286",
@@ -1748,7 +2151,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4094285",
@@ -1809,7 +2212,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4424051",
@@ -1854,7 +2257,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4424035",
@@ -1899,7 +2302,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4408331",
@@ -1953,7 +2356,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4291646",
@@ -2023,7 +2426,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4291645",
@@ -2093,7 +2496,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3990400",
@@ -2163,7 +2566,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3990399",
@@ -2233,7 +2636,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3893556",
@@ -2285,7 +2688,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3893555",
@@ -2337,7 +2740,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3893332",
@@ -2384,7 +2787,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3893331",
@@ -2431,7 +2834,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3488253",
@@ -2481,7 +2884,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3488252",
@@ -2531,7 +2934,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3407194",
@@ -2582,7 +2985,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3407193",
@@ -2633,7 +3036,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3100019",
@@ -2685,7 +3088,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-03-02T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3100018",
@@ -2737,7 +3140,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-03-02T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2889191",
@@ -2785,7 +3188,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2889190",
@@ -2833,7 +3236,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2738863",
@@ -2878,7 +3281,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2738862",
@@ -2923,7 +3326,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3616441",
@@ -2966,7 +3369,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3616440",
@@ -3009,7 +3412,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4423409",
@@ -3063,7 +3466,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:810351",
@@ -3111,7 +3514,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4273252",
@@ -3159,7 +3562,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4319117",
@@ -3204,7 +3607,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4213652",
@@ -3259,7 +3662,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3949961",
@@ -3309,7 +3712,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3886454",
@@ -3354,7 +3757,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4422014",
@@ -3406,7 +3809,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421961",
@@ -3459,7 +3862,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421954",
@@ -3520,7 +3923,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421700",
@@ -3565,7 +3968,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421508",
@@ -3608,7 +4011,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421375",
@@ -3657,7 +4060,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421373",
@@ -3704,7 +4107,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421366",
@@ -3753,7 +4156,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421278",
@@ -3810,7 +4213,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4421148",
@@ -3855,7 +4258,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4314271",
@@ -3899,7 +4302,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4124699",
@@ -3950,7 +4353,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4273257",
@@ -4015,7 +4418,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2739126",
@@ -4080,7 +4483,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2739125",
@@ -4145,7 +4548,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4419416",
@@ -4193,7 +4596,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4419415",
@@ -4241,7 +4644,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4311474",
@@ -4308,7 +4711,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4308904",
@@ -4375,7 +4778,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4418427",
@@ -4421,7 +4824,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4417896",
@@ -4478,7 +4881,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4311129",
@@ -4525,7 +4928,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:43+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4417234",
@@ -4572,7 +4975,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4417210",
@@ -4625,7 +5028,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4417204",
@@ -4680,7 +5083,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4417195",
@@ -4751,7 +5154,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316825",
@@ -4795,7 +5198,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316764",
@@ -4844,7 +5247,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316759",
@@ -4884,7 +5287,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4416970",
@@ -4929,7 +5332,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4416018",
@@ -4973,7 +5376,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4414780",
@@ -5033,7 +5436,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4414706",
@@ -5083,7 +5486,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4414508",
@@ -5128,7 +5531,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4206667",
@@ -5192,7 +5595,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4314600",
@@ -5238,7 +5641,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2974096",
@@ -5286,7 +5689,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4414062",
@@ -5332,7 +5735,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4414061",
@@ -5378,7 +5781,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4414060",
@@ -5424,7 +5827,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4413898",
@@ -5471,7 +5874,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3887337",
@@ -5536,7 +5939,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3880571",
@@ -5598,7 +6001,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3880566",
@@ -5651,7 +6054,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4358577",
@@ -5687,7 +6090,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4358576",
@@ -5723,7 +6126,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4413470",
@@ -5786,7 +6189,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4413469",
@@ -5849,7 +6252,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4413468",
@@ -5912,7 +6315,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4412943",
@@ -5965,7 +6368,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4412939",
@@ -6010,7 +6413,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4412578",
@@ -6072,7 +6475,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4203426",
@@ -6131,7 +6534,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4185276",
@@ -6194,7 +6597,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4412343",
@@ -6240,7 +6643,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4412318",
@@ -6286,7 +6689,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4412255",
@@ -6342,7 +6745,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4174239",
@@ -6405,7 +6808,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4174238",
@@ -6468,7 +6871,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4174237",
@@ -6531,7 +6934,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4411526",
@@ -6574,7 +6977,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -6627,7 +7030,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4410334",
@@ -6671,7 +7074,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4410307",
@@ -6717,7 +7120,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4410283",
@@ -6762,7 +7165,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4410281",
@@ -6820,7 +7223,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4410210",
@@ -6864,7 +7267,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2974037",
@@ -6912,7 +7315,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4409901",
@@ -6961,7 +7364,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-10-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4409900",
@@ -7010,7 +7413,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-10-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4409809",
@@ -7061,7 +7464,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351034",
@@ -7112,7 +7515,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-01T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4409701",
@@ -7171,7 +7574,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4409700",
@@ -7230,7 +7633,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4327875",
@@ -7280,7 +7683,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4408944",
@@ -7331,7 +7734,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3083845",
@@ -7377,7 +7780,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2974087",
@@ -7421,7 +7824,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2974083",
@@ -7467,7 +7870,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2974062",
@@ -7516,7 +7919,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2974047",
@@ -7563,7 +7966,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4103027",
@@ -7610,7 +8013,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4408043",
@@ -7656,7 +8059,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4407901",
@@ -7696,7 +8099,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3954104",
@@ -7770,7 +8173,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4407389",
@@ -7819,7 +8222,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4407387",
@@ -7858,7 +8261,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4407385",
@@ -7904,7 +8307,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4407379",
@@ -7950,7 +8353,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4157674",
@@ -8009,7 +8412,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4299598",
@@ -8061,7 +8464,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3813645",
@@ -8112,7 +8515,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4308724",
@@ -8163,7 +8566,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4308307",
@@ -8208,7 +8611,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4308294",
@@ -8253,7 +8656,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4308284",
@@ -8297,7 +8700,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4308174",
@@ -8344,7 +8747,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4406979",
@@ -8389,7 +8792,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4406967",
@@ -8436,7 +8839,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:44+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4305297",
@@ -8490,7 +8893,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4305265",
@@ -8544,7 +8947,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3992053",
@@ -8595,7 +8998,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4405697",
@@ -8652,54 +9055,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
-  },
-  {
-    "id": "wttj:4405528",
-    "title": "Data Architecte (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 0,
-    "published_at": "2026-11-28T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/data-architecte-h-f_aix-en-provence?o=MERIT_19262y8",
-    "source": "wttj",
-    "stack": [
-      "SAP"
-    ],
-    "soft_skills": [
-      "Accessibilité",
-      "Gestion de carrière"
-    ],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\nJob Description\nDans le cadre d'un ambitieux programme de transformation Data à l'échelle européenne, nous recherchons un(e) Data Architecte pour accompagner la structuration et l'urbanisation des données d'un groupe industriel en forte croissance.\nVous interviendrez dans un contexte international marqué par des sources de données hétérogènes (ERP, fichiers métiers, outils locaux) avec pour objectif de définir et mettre en œuvre une architecture permettant de fiabiliser, centraliser et valoriser la donnée.\nVos principales missions seront :\n• Réaliser l'état des lieux de l'existant et identifier les flux de données clés ;\n• Définir la stratégie d'architecture Data et la feuille de route associée ;\n• Concevoir les modèles de données et les principes de gouvernance ;\n• Accompagner l'intégration des données issues d'environnements ERP, notamment SAP ;\n• Mettre en place les standards de qualité, de traçabilité et de sécurité des données ;\n• Collaborer avec les équipes métiers et IT réparties dans plusieurs pays ;\n• Participer à la mise en œuvre de plateformes de valorisation Data et d'outils décisionnels ;\n• Accompagner l'évolution vers une approche Data-Driven à l'échelle du groupe.",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• Diplôme Bac+5 en informatique, Data ou équivalent ;\n• Expérience confirmée en tant que Data Architect, Data Lead ou Consultant Architecture Data ;\n• Maîtrise des problématiques d'urbanisation et de gouvernance des données ;\n• Expérience sur des environnements SAP et sur des…",
-    "experience": "Débutant",
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000163981609-data-architecte-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4374549",
@@ -8743,7 +9099,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3901143",
@@ -8790,7 +9146,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4363262",
@@ -8838,7 +9194,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4213365",
@@ -8883,7 +9239,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4102107",
@@ -8930,7 +9286,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4405217",
@@ -8978,7 +9334,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4405216",
@@ -9026,7 +9382,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4404726",
@@ -9088,7 +9444,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4404229",
@@ -9138,7 +9494,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403947",
@@ -9190,7 +9546,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403838",
@@ -9243,7 +9599,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403837",
@@ -9296,7 +9652,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403836",
@@ -9349,7 +9705,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403619",
@@ -9387,7 +9743,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4302179",
@@ -9429,7 +9785,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4301875",
@@ -9485,7 +9841,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403014",
@@ -9554,7 +9910,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4403013",
@@ -9623,7 +9979,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4402937",
@@ -9677,7 +10033,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4402913",
@@ -9719,7 +10075,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4082818",
@@ -9777,7 +10133,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4402788",
@@ -9826,7 +10182,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4402433",
@@ -9882,7 +10238,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4401307",
@@ -9927,7 +10283,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4376996",
@@ -9976,7 +10332,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4196396",
@@ -10022,7 +10378,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4401242",
@@ -10068,7 +10424,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4401241",
@@ -10113,7 +10469,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4401197",
@@ -10159,7 +10515,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4208748",
@@ -10218,7 +10574,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4400031",
@@ -10268,7 +10624,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4400025",
@@ -10324,7 +10680,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4233327",
@@ -10379,7 +10735,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4233326",
@@ -10434,7 +10790,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399678",
@@ -10497,7 +10853,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399502",
@@ -10555,7 +10911,7 @@
     ],
     "benefits_count": 5,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4285607",
@@ -10613,7 +10969,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399439",
@@ -10658,7 +11014,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399350",
@@ -10703,7 +11059,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399347",
@@ -10748,7 +11104,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399312",
@@ -10795,7 +11151,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399235",
@@ -10842,7 +11198,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4097079",
@@ -10885,7 +11241,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4097005",
@@ -10933,7 +11289,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4096941",
@@ -10981,7 +11337,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4181085",
@@ -11043,7 +11399,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399065",
@@ -11094,7 +11450,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4399064",
@@ -11148,7 +11504,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3801799",
@@ -11194,7 +11550,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3801798",
@@ -11240,7 +11596,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4398340",
@@ -11298,7 +11654,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4398274",
@@ -11341,7 +11697,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4398149",
@@ -11384,7 +11740,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4314620",
@@ -11438,7 +11794,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4396939",
@@ -11491,7 +11847,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4396817",
@@ -11535,7 +11891,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4181091",
@@ -11586,7 +11942,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4181086",
@@ -11637,7 +11993,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4396597",
@@ -11698,7 +12054,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4396596",
@@ -11759,7 +12115,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -11805,7 +12161,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -11851,7 +12207,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4283494",
@@ -11901,7 +12257,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4058419",
@@ -11951,7 +12307,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3847930",
@@ -12002,7 +12358,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4395345",
@@ -12046,7 +12402,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4284604",
@@ -12093,7 +12449,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4284577",
@@ -12142,7 +12498,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4284439",
@@ -12191,7 +12547,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4395197",
@@ -12244,7 +12600,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4394675",
@@ -12286,7 +12642,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4394637",
@@ -12326,7 +12682,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4316935",
@@ -12374,7 +12730,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4255736",
@@ -12427,7 +12783,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4394186",
@@ -12491,7 +12847,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4394040",
@@ -12535,51 +12891,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
-  },
-  {
-    "id": "wttj:4394024",
-    "title": "UX Researcher Senior (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "design",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 4,
-    "published_at": "2026-11-21T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ux-researcher-senior-h-f_aix-en-provence?o=MERIT_p87ok5j",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [
-      "Accessibilité"
-    ],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\nNous recherchons un(e) UX Researcher Senior spécialisé(e) dans l'étude du comportement utilisateur afin d'accompagner la conception d'expériences digitales innovantes et à fort impact.\nVous interviendrez en amont des projets pour comprendre les usages, les mécanismes de décision et les comportements des utilisateurs afin d'alimenter les stratégies Produit et UX.\nVos principales missions seront :\n• Concevoir et conduire des études utilisateurs qualitatives et quantitatives ;\n• Réaliser des interviews, enquêtes, observations terrain et tests utilisateurs ;\n• Analyser les comportements, freins et motivations des utilisateurs ;\n• Identifier les opportunités d'amélioration des parcours digitaux ;\n• Produire des recommandations stratégiques pour les équipes Produit, CRO et Design ;\n• Participer à la diffusion d'une culture centrée utilisateur au sein des équipes.",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• Doctorat (PhD) ou formation avancée en Neurosciences, Sciences Cognitives, Psychologie Cognitive, Psychologie Comportementale, Facteurs Humains ou domaine équivalent ;\n• Expérience significative en UX Research ou Behavioral Research ;\n• Maîtrise des méthodologies de recherche…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000164011159-ux-researcher-senior-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4394007",
@@ -12630,7 +12942,7 @@
     ],
     "benefits_count": 5,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4393914",
@@ -12687,7 +12999,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4393898",
@@ -12732,7 +13044,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4393877",
@@ -12790,7 +13102,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4393776",
@@ -12831,7 +13143,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3588722",
@@ -12876,7 +13188,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:45+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4393097",
@@ -12917,7 +13229,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4392056",
@@ -12967,7 +13279,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4249065",
@@ -13030,7 +13342,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4391910",
@@ -13074,7 +13386,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4391831",
@@ -13123,7 +13435,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4388870",
@@ -13163,7 +13475,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4388662",
@@ -13220,7 +13532,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4342596",
@@ -13272,7 +13584,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4108290",
@@ -13324,7 +13636,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4387334",
@@ -13377,7 +13689,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4194716",
@@ -13427,7 +13739,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4009455",
@@ -13482,7 +13794,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384204",
@@ -13534,7 +13846,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384203",
@@ -13586,7 +13898,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384202",
@@ -13638,7 +13950,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4385859",
@@ -13680,7 +13992,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4385662",
@@ -13735,7 +14047,7 @@
     ],
     "benefits_count": 26,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4385661",
@@ -13790,7 +14102,7 @@
     ],
     "benefits_count": 26,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4385476",
@@ -13847,7 +14159,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4169990",
@@ -13893,7 +14205,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4385141",
@@ -13940,7 +14252,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384726",
@@ -13984,7 +14296,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384617",
@@ -14032,7 +14344,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384597",
@@ -14085,7 +14397,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3924533",
@@ -14133,7 +14445,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384398",
@@ -14183,7 +14495,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384249",
@@ -14238,7 +14550,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384246",
@@ -14292,7 +14604,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384188",
@@ -14348,7 +14660,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384187",
@@ -14404,7 +14716,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4384039",
@@ -14451,7 +14763,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3997964",
@@ -14509,7 +14821,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-14T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4273575",
@@ -14569,7 +14881,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4028936",
@@ -14621,7 +14933,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4004663",
@@ -14675,7 +14987,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3812851",
@@ -14733,7 +15045,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3812823",
@@ -14794,7 +15106,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3812812",
@@ -14846,7 +15158,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3812811",
@@ -14901,7 +15213,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3655472",
@@ -14951,7 +15263,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3997961",
@@ -15003,7 +15315,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-11-30T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4274147",
@@ -15060,7 +15372,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4161912",
@@ -15105,7 +15417,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4273164",
@@ -15162,58 +15474,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
-  },
-  {
-    "id": "wttj:4382802",
-    "title": "Développeur IA (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 4,
-    "published_at": "2026-11-15T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/developpeur-ia-h-f_aix-en-provence?o=MERIT_jKNqVVm",
-    "source": "wttj",
-    "stack": [
-      "Kubernetes",
-      "LangChain",
-      "Azure",
-      "AWS",
-      "SQL",
-      "Python"
-    ],
-    "soft_skills": [
-      "Accessibilité"
-    ],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\nDans le cadre de notre développement, nous recherchons un(e) Développeur IA pour accompagner nos clients dans la conception et le déploiement de solutions innovantes autour de la Data et de l'Intelligence Artificielle.\nVos principales missions seront :\n• Concevoir et développer des pipelines de données;\n• Participer au développement et à l'industrialisation de modèles d'IA et de Machine Learning ;\n• Collaborer avec les équipes Data, Produit et Métiers afin de concevoir des solutions adaptées aux besoins utilisateurs ;\n• Déployer et maintenir les solutions dans des environnements Cloud ;\n• Optimiser les performances, la qualité et la fiabilité des données;\n• Participer aux bonnes pratiques de développement, aux revues de code et à la documentation technique.",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• Vous êtes titulaire d'un diplôme Bac+5 en informatique, Data ou Intelligence Artificielle ;\n• Vous disposez d'une première expérience sur des projets Data, IA ou IA Générative ;\n• Vous maîtrisez Python et avez de bonnes connaissances en SQL ;\n• Vous avez une expérience sur au…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000164011399-developpeur-ia-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4374590",
@@ -15258,7 +15519,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3781518",
@@ -15303,49 +15564,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
-  },
-  {
-    "id": "wttj:2854567",
-    "title": "Ingénieur Cybersécurité (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "cybersecurite",
-    "profession": "Pâtisserie",
-    "salary": null,
-    "experience_min_years": 0,
-    "published_at": "2026-11-15T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ingenieur-cybersecurite-h-f_aix-en-provence_MERIT_wq8Px5x?o=MERIT_wq8Px5x",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\nJob Description\nEn tant qu’ingénieur cybersécurité (H/F), vous aurez comme principales missions :\n• Sécuriser l’architecture anti-malware\n• Analyser les risques et vulnérabilités en termes de cybersécurité\n• Vérifier la conformité\n• Rédiger des stratégies de test/audit\n• Gestion des authentifications\n• Participation à l’évolution du bastion d’administration\n• Proposition de solutions visant à améliorer la sécurisation de l’architecture",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• Vous avez un diplôme d’ingénieur (Bac+5)\n• Vous possédez un niveau d’anglais confirmé, vous permettant d’évoluer au sein d’une équipe multiculturelle\n• Vous êtes doté(e) d’une grande capacité d’adaptation\n• Vous savez faire preuve d’autonomie\n• Vous rêvez de progresser…",
-    "experience": "Débutant",
-    "education_level": "bac_5",
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000164006005-ingenieur-cybersecurite-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2198970",
@@ -15401,7 +15620,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4282756",
@@ -15442,7 +15661,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4382344",
@@ -15491,7 +15710,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4382189",
@@ -15542,7 +15761,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4381539",
@@ -15590,7 +15809,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4381498",
@@ -15634,7 +15853,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4381496",
@@ -15686,7 +15905,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -15730,7 +15949,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4173804",
@@ -15777,7 +15996,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4173803",
@@ -15824,7 +16043,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4173789",
@@ -15871,7 +16090,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4173788",
@@ -15918,54 +16137,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
-  },
-  {
-    "id": "wttj:4380540",
-    "title": "Administratrice / Administrateur Systèmes & Réseaux",
-    "company": "Capgemini",
-    "company_slug": "capgemini",
-    "city": "Toulon",
-    "cities": [
-      "Toulon"
-    ],
-    "department": "Var",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "devops",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 0.5,
-    "published_at": "2026-11-13T13:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/administratrice-administrateur-systemes-reseaux_toulon_CAPGE_yZpOm0Z?o=CAPGE_yZpOm0Z",
-    "source": "wttj",
-    "stack": [
-      "Windows",
-      "Glpi",
-      "Linux",
-      "Nagios"
-    ],
-    "soft_skills": [
-      "Gestion de la documentation",
-      "Gestion de réseaux",
-      "Gestion des systèmes d'information",
-      "Outils d'automatisation",
-      "Administration des systèmes"
-    ],
-    "description": "• Administrer, maintenir et faire évoluer les environnements Windows et Linux, ainsi que les postes de travail et serveurs associés.\n • Gérer les infrastructures réseau en assurant le bon fonctionnement des switches, routeurs, firewalls et des services associés.\n • Déployer les postes et environnements virtualisés, assurer la gestion du parc informatique et participer aux opérations de sauvegarde et de restauration.\n • Prendre en charge les incidents de niveau 2 et 3, analyser les alertes d’infrastructure et contribuer à l’amélioration continue de la qualité de service.\n • Automatiser les tâches d’administration via le scripting, maintenir la documentation technique et participer aux activités de coordination technique.",
-    "description_excerpt": "• Administrer, maintenir et faire évoluer les environnements Windows et Linux, ainsi que les postes de travail et serveurs associés.\n • Gérer les infrastructures réseau en assurant le bon fonctionnement des switches, routeurs, firewalls et des services associés.\n • Déployer les postes et environnements virtualisés, assurer la gestion du…",
-    "profile_excerpt": "Description du profil :\n\n Votre Profil \n • Bac+5 avec une première expérience (Hors stage/alternance) en administration systèmes, réseaux ou DevOps.\n • Connaissances solides des environnements Windows et Linux.Compétences en virtualisation, sauvegarde et outils de supervision.\n…",
-    "experience": "< 1 an",
-    "education_level": "bac_5",
-    "remote_detail": null,
-    "apply_url": "https://capgemini-service-sas.contactrh.com/jobs/10425/44573544",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/PZzi5QvhXoKjvO-JUEuZf0KR2edPciFYAF3dFVYia34/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81NTEwLzE0OTQzMy83MTk0Y2EzNy1mODIxLTQyOWQtOGI4NS02NjQwN2U3NWUxOTguanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4321555",
@@ -16015,7 +16187,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4311472",
@@ -16068,7 +16240,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4379389",
@@ -16116,7 +16288,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4379366",
@@ -16168,7 +16340,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4379359",
@@ -16222,7 +16394,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4379230",
@@ -16270,7 +16442,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3753845",
@@ -16327,7 +16499,7 @@
     ],
     "benefits_count": 11,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4311291",
@@ -16379,7 +16551,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4377636",
@@ -16431,7 +16603,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4043800",
@@ -16482,7 +16654,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4376888",
@@ -16527,7 +16699,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4376848",
@@ -16589,7 +16761,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4376808",
@@ -16632,7 +16804,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4376564",
@@ -16677,7 +16849,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4245835",
@@ -16725,7 +16897,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4049862",
@@ -16773,7 +16945,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4271321",
@@ -16818,7 +16990,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4373822",
@@ -16859,7 +17031,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-08T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4276379",
@@ -16923,7 +17095,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4276378",
@@ -16987,7 +17159,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4276377",
@@ -17051,7 +17223,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4275953",
@@ -17114,7 +17286,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4275952",
@@ -17177,7 +17349,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4275951",
@@ -17240,7 +17412,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4275805",
@@ -17300,7 +17472,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4275804",
@@ -17360,7 +17532,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4275803",
@@ -17420,7 +17592,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3599981",
@@ -17470,7 +17642,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3599980",
@@ -17520,7 +17692,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4159182",
@@ -17571,7 +17743,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4271165",
@@ -17628,7 +17800,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4371847",
@@ -17680,7 +17852,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4371200",
@@ -17724,7 +17896,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3962599",
@@ -17778,7 +17950,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3962594",
@@ -17836,7 +18008,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4369746",
@@ -17882,7 +18054,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4369323",
@@ -17953,7 +18125,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4369063",
@@ -18003,7 +18175,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4368763",
@@ -18047,7 +18219,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-04T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4368567",
@@ -18092,7 +18264,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4368455",
@@ -18139,7 +18311,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4367126",
@@ -18187,7 +18359,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4366990",
@@ -18240,7 +18412,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4366954",
@@ -18286,7 +18458,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4273248",
@@ -18348,7 +18520,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2076627",
@@ -18410,7 +18582,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:2076626",
@@ -18472,7 +18644,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4364356",
@@ -18535,7 +18707,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4364354",
@@ -18595,7 +18767,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4364353",
@@ -18648,7 +18820,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4364352",
@@ -18699,7 +18871,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4364351",
@@ -18758,7 +18930,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4132462",
@@ -18805,7 +18977,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023490",
@@ -18875,7 +19047,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4363783",
@@ -18922,7 +19094,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4363303",
@@ -18967,7 +19139,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4363287",
@@ -19012,7 +19184,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4363285",
@@ -19059,7 +19231,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4363207",
@@ -19113,7 +19285,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4362669",
@@ -19162,7 +19334,7 @@
     ],
     "benefits_count": 11,
     "start_date": "2026-08-31T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4142833",
@@ -19219,7 +19391,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023647",
@@ -19267,7 +19439,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023567",
@@ -19322,7 +19494,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023466",
@@ -19382,7 +19554,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4359535",
@@ -19427,7 +19599,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4161792",
@@ -19476,7 +19648,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4159010",
@@ -19524,7 +19696,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3924358",
@@ -19571,7 +19743,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4358574",
@@ -19630,7 +19802,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4357774",
@@ -19684,7 +19856,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4357184",
@@ -19732,7 +19904,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4357102",
@@ -19771,7 +19943,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023748",
@@ -19838,7 +20010,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023636",
@@ -19894,7 +20066,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023601",
@@ -19952,7 +20124,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4023588",
@@ -20012,7 +20184,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355437",
@@ -20061,7 +20233,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355427",
@@ -20107,7 +20279,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355354",
@@ -20153,7 +20325,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355305",
@@ -20202,7 +20374,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355301",
@@ -20251,7 +20423,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355300",
@@ -20300,7 +20472,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355291",
@@ -20347,7 +20519,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355285",
@@ -20400,7 +20572,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355276",
@@ -20447,7 +20619,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355193",
@@ -20492,7 +20664,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4355146",
@@ -20538,7 +20710,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4353376",
@@ -20593,7 +20765,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4352721",
@@ -20647,7 +20819,7 @@
     ],
     "benefits_count": 20,
     "start_date": "2026-11-30T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4259996",
@@ -20698,7 +20870,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351944",
@@ -20758,7 +20930,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351931",
@@ -20807,7 +20979,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351354",
@@ -20857,7 +21029,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351280",
@@ -20912,7 +21084,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351275",
@@ -20963,7 +21135,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351274",
@@ -21015,7 +21187,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351273",
@@ -21064,7 +21236,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351267",
@@ -21122,7 +21294,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351266",
@@ -21177,7 +21349,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4351237",
@@ -21227,7 +21399,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4249504",
@@ -21271,7 +21443,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4135623",
@@ -21327,7 +21499,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3744108",
@@ -21387,7 +21559,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4349124",
@@ -21439,7 +21611,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:46+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4348492",
@@ -21492,7 +21664,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4348322",
@@ -21539,7 +21711,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4348310",
@@ -21585,7 +21757,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4348221",
@@ -21640,7 +21812,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4347053",
@@ -21686,7 +21858,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4347052",
@@ -21732,7 +21904,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4346543",
@@ -21781,7 +21953,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4346542",
@@ -21833,7 +22005,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4346538",
@@ -21884,7 +22056,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4346305",
@@ -21933,7 +22105,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4346298",
@@ -21979,7 +22151,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4345700",
@@ -22038,7 +22210,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4236836",
@@ -22096,7 +22268,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4343295",
@@ -22142,7 +22314,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4004733",
@@ -22204,7 +22376,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4004732",
@@ -22266,7 +22438,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4004731",
@@ -22328,7 +22500,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3758232",
@@ -22384,7 +22556,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4339255",
@@ -22430,7 +22602,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4339248",
@@ -22485,7 +22657,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4339038",
@@ -22537,7 +22709,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4339033",
@@ -22591,7 +22763,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4339032",
@@ -22644,7 +22816,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4339025",
@@ -22688,7 +22860,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4338861",
@@ -22737,7 +22909,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4338735",
@@ -22802,7 +22974,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3723081",
@@ -22850,7 +23022,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3580377",
@@ -22907,7 +23079,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4336813",
@@ -22955,7 +23127,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4335947",
@@ -23005,7 +23177,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4334471",
@@ -23071,7 +23243,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2026-11-15T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4334470",
@@ -23137,7 +23309,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2026-11-15T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4334469",
@@ -23203,7 +23375,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2026-11-15T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4334337",
@@ -23263,7 +23435,7 @@
     ],
     "benefits_count": 20,
     "start_date": "2026-10-15T22:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4334025",
@@ -23308,7 +23480,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4331581",
@@ -23363,7 +23535,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4331037",
@@ -23405,7 +23577,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4331011",
@@ -23450,59 +23622,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
-  },
-  {
-    "id": "wttj:4330965",
-    "title": "Data Engineer (H/F)",
-    "company": "Thales",
-    "company_slug": "thales",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-15T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/data-engineer-h-f_aix-en-provence_THALE_688KgRJ?o=THALE_688KgRJ",
-    "source": "wttj",
-    "stack": [
-      "MariaDB",
-      "DBT",
-      "Snowflake",
-      "AWS",
-      "SQL"
-    ],
-    "soft_skills": [
-      "Connaissances en cybersécurité",
-      "Sécurité du cloud",
-      "Méthode Agile",
-      "Aptitude à résoudre les problèmes",
-      "Data engineering"
-    ],
-    "description": "Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays. ​\nNos engagements, vos avantages\n• Une réussite portée par notre excellence technologique, votre expérience et notre ambition partagée\n\n• Un package de rémunération attractif\n\n• Un développement des compétences en continu : parcours de formation, académies et communautés internes\n\n• Un environnement inclusif, bienveillant et respectant l’équilibre des collaborateurs\n\n• Un engagement sociétal et environnemental reconnu\n\nVotre quotidien\nEn nous rejoignant à Aix-en-Provence, vous intégrez un site dynamique regroupant nos activités de services numériques permettant d’opérer les systèmes d’informations critiques de nos clients et de les accompagner dans leur transformation numérique sécurisée.Votre Quotidien\n\nEn tant qu’ingénieur Data, vous serez responsable des activités autour de la Data.\n\nVotre Profil\nProfil expérimenté avec une formation supérieure en informatique de niveau Bac+5, vous justifiez d'une expérience significative d'au moins 4 ans en tant qu'ingénierie Data (post diplôme).\n• Data Engineering : Maîtrise approfondie des outils ETL/ELT, de DBT pour la transformation des données, et de l'orchestration de pipelines.\n• Bases de données & CDC : Excellente maîtrise de SQL, des bases de données relationnelles (MariaDB), et expérience avérée avec Debezium pour le streaming de données.\n• Cloud & Infra : Solide expérience de l'écosystème AWS (S3, Kinesis, IAM) et de la plateforme Snowflake.\n• Sécurité : Compréhension des enjeux de sécurité dans les environnements critiques Expérience avec les mécanismes de chiffrement et la gestion des secrets.\n• Maîtrise de l'Assistance IA : Expérience pratique dans l'utilisation d'outils de codage assisté par IA pour améliorer la productivité. Capacité à réviser, valider et sécuriser le code produit par l'IA, en conservant une approche critique sur les bonnes pratiques de développement, la performance et la conformité aux exigences. Une première expérience en « Agentic coding ».\n• Soft Skills : Excellentes capacités relationnelles, force de proposition, rigueur et ténacité dans la résolution de problèmes complexes.\n• Agile/Scrum: Bonne connaissance du fonctionnement Agile\n• Bonne communication Orale et Ecrite en Anglais\nLe mot du manager\n\nAu sein de la direction APC (Automation Platforms & Cloud), nous vivons une période passionnante de transformation technologique. Notre équipe cloud/data/ia est composée d'experts talentueux et passionnés qui partagent une vision commune : construire les infrastructures de demain tout en garantissant le plus haut niveau de sécurité. Nous recherchons avant tout une personnalité qui saura apporter sa pierre à l'édifice, partager ses connaissances et grandir avec l'équipe. L'environnement technique est exigeant, mais nous accordons une grande importance à l'accompagnement et au développement de chacun.\nVous êtes passionné(e) par les défis techniques et souhaitez travailler dans un monde en mouvement sans jamais vous ennuyer ? Ce poste est pour vous ! \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-    "description_excerpt": "Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://careers.thalesgroup.com/fr/fr/apply?jobSeqNo=TGPTGWGLOBALR0342607EXTERNALFRFR&source=WORKDAY&apply&utm_source=jungle",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/iwQNU4Me0B5iYG2CAG1YrXQ9M_c_dVv0YrcV771eYhA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8zNDQxLzE1Nzg0Mi9jNTg2ZGYxZC00ZDMzLTRlMDktOTgwZS0zOTFlMmY0YmY2MmYucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Subventions CSE (Sport, Culture,...)",
-      "Congés pour enfant malade"
-    ],
-    "benefits_count": 32,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4330579",
@@ -23565,7 +23685,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4330578",
@@ -23628,7 +23748,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4330577",
@@ -23691,47 +23811,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
-  },
-  {
-    "id": "wttj:4330070",
-    "title": "Gestionnaire locatif - Développement (H/F)",
-    "company": "Orpi",
-    "company_slug": "orpi-solutions-immobilieres",
-    "city": "Antibes",
-    "cities": [
-      "Antibes"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "sur site",
-    "category": "eng",
-    "profession": null,
-    "salary": "30000–35000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-10-14T16:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/orpi-solutions-immobilieres/jobs/gestionnaire-locatif-developpement-h-f_antibes?o=ORPI_36raabb",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [],
-    "description": "Vous aimez la gestion locative et avez le goût du développement commercial ? Associez les deux dans votre prochain poste !\n\nVos missions\n\n- Assurer le suivi administratif et technique des biens en gestion.\n- Accompagner et conseiller les propriétaires bailleurs.\n- Suivre les travaux et les sinistres, en coordination avec les prestataires.\n- Identifier de nouvelles opportunités et développer les entrées de mandats de gestion.\n- Présenter notre offre aux propriétaires et construire une relation de confiance durable.",
-    "description_excerpt": "Vous aimez la gestion locative et avez le goût du développement commercial ? Associez les deux dans votre prochain poste !\n\nVos missions\n\n- Assurer le suivi administratif et technique des biens en gestion.\n- Accompagner et conseiller les propriétaires bailleurs.\n- Suivre les travaux et les sinistres, en coordination avec les…",
-    "profile_excerpt": "Vous avez une expérience en gestion locative, le sens du service et une réelle aisance commerciale. La maîtrise d’ICS est fortement appréciée.\n\nOrganisé(e) et autonome, vous savez aussi bien suivre vos dossiers que convaincre un propriétaire de vous confier son bien.",
-    "experience": "5–7 ans",
-    "education_level": "bac_2",
-    "remote_detail": "sur site",
-    "apply_url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=eee57daf-0c0b-41f4-b33c-5c936307d30b",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/T7l3I6T20EyHBAtHp3HL6CSaLuubcCVX46jLfzBjsRQ/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby84MTcxLzE2OTIzOC9lNjZhMDY3NS04YzA0LTRiMDctODRkYy1mOWM0YzI2MTdlNjgucG5n",
-    "benefits_preview": [
-      "Plan de développement professionnel",
-      "VAE : validation des acquis en entreprise",
-      "Financement des certifications"
-    ],
-    "benefits_count": 3,
-    "start_date": "2026-11-08T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4329631",
@@ -23786,7 +23866,7 @@
     ],
     "benefits_count": 25,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4328879",
@@ -23839,50 +23919,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
-  },
-  {
-    "id": "wttj:3781403",
-    "title": "Consultant technique en financement de l'innovation AIX H/F",
-    "company": "EPSA",
-    "company_slug": "epsa-france",
-    "city": "Aix En Provence",
-    "cities": [
-      "Aix En Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 0,
-    "published_at": "2026-10-14T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/epsa-france/jobs/consultant-technique-en-financement-de-l-innovation-aix-h-f_aix-en-provence_ED_A0jp5ZL?o=ED_A0jp5ZL",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [
-      "Gestion de carrière"
-    ],
-    "description": "Après une période de formation personnalisée et un accompagnement vous permettant de monter en compétences sur le métier, vous deviendrez le référent pour les clients de votre portefeuille. En autonomie, tu mèneras à bien l’ensemble des phases de tes missions d’accompagnement. Au sein de ton équipe, tu bénéficieras tout au long de ton évolution d’un management de proximité et de partages d’expériences réguliers avec tes collègues.\nAttiré par la diversité, tu traiteras des missions dans tous secteurs d’activités, sur tous types d’aides pour des structures allant de la startup aux grands comptes. Tu seras plus particulièrement en charge de :\n• Gérer les relations avec les équipes R&D de tes clients,\n• Auditer leurs projets de R&D et étudier leur éligibilité au dispositif de financement proposé,\n• Rédiger les dossiers,\n• Assurer le suivi en relation avec ton responsable,\n• Te former de manière continue sur les dispositifs publics.\nInformations supplémentairesChez EPSA Innovation tu bénéficies de :\n• une formation à nos métiers (approche conseil, techniques de vente, produits, relation client, suivi de la performance, CRM)\n\n• une diversité de missions\n\n• des outils digitaux pour faciliter ton travail,\n\n• une évolution de carrière : de junior, l’objectif est de passer senior puis manager et de créer ta propre équipe\n\n• operations de team building : laser game, escape game, karting, week-end de ski\n\n• un statut cadre avec fixe + variable déplafonné + prime de participation\n\n• TR + mutuelle prise en charge à 100 %\n\n• 2 jours de télétravail/semaine\n\n• Des locaux agréables et clairs,",
-    "description_excerpt": "Après une période de formation personnalisée et un accompagnement vous permettant de monter en compétences sur le métier, vous deviendrez le référent pour les clients de votre portefeuille. En autonomie, tu mèneras à bien l’ensemble des phases de tes missions d’accompagnement. Au sein de ton équipe, tu bénéficieras tout au long de ton…",
-    "profile_excerpt": "Min. Bac+5 scientifique, débutant avec expérience de 6 mois minimum (stages compris) dans l’analyse ou la description de problématiques techniques (département R&D, bureau d’études ou cabinet de propriété intellectuelle).\nTu es curieux et aimes découvrir de nouveaux domaines…",
-    "experience": "Débutant",
-    "education_level": "bac_5",
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/EPSA/744000099551526-consultant-technique-en-financement-de-l-innovation-aix-h-f?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/nHjAyhEsBUWTz9cqogGkOqt64k-XU0YGrWxPLvAk0oE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MjUzLzE2OTU2NC8wZWVhZDc3MC05ZjI2LTQ3NjktYTE0Mi03MTY5ZDE4Y2JlZTUuanBn",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Partenariat avec des associations",
-      "Plan de développement professionnel"
-    ],
-    "benefits_count": 13,
-    "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3235984",
@@ -23931,111 +23968,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
-  },
-  {
-    "id": "wttj:4325861",
-    "title": "Backend Engineer JED-3608 test",
-    "company": "Isahit - Compte de tests",
-    "company_slug": "isahit-compte-de-tests",
-    "city": "Nice",
-    "cities": [
-      "Nice"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "sur site",
-    "category": "eng",
-    "profession": null,
-    "salary": "3500–5000 EUR",
-    "experience_min_years": 3,
-    "published_at": "2026-10-12T16:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/isahit-compte-de-tests/jobs/backend-engineer-jed-3608-test_nice?o=ICDT_40V6Qla",
-    "source": "wttj"
-  },
-  {
-    "id": "wttj:4325860",
-    "title": "Backend Engineer JED-3608 test",
-    "company": "Isahit - Compte de tests",
-    "company_slug": "isahit-compte-de-tests",
-    "city": "Nice",
-    "cities": [
-      "Nice"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "sur site",
-    "category": "eng",
-    "profession": null,
-    "salary": "3500–5000 EUR",
-    "experience_min_years": 3,
-    "published_at": "2026-10-12T16:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/isahit-compte-de-tests/jobs/backend-engineer-jed-3608-test_nice?o=ICDT_40V6Qla",
-    "source": "wttj"
-  },
-  {
-    "id": "wttj:4325859",
-    "title": "Backend Engineer JED-3608 test",
-    "company": "Isahit - Compte de tests",
-    "company_slug": "isahit-compte-de-tests",
-    "city": "Nice",
-    "cities": [
-      "Nice"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "sur site",
-    "category": "eng",
-    "profession": null,
-    "salary": "3500–5000 EUR",
-    "experience_min_years": 3,
-    "published_at": "2026-10-12T16:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/isahit-compte-de-tests/jobs/backend-engineer-jed-3608-test_nice?o=ICDT_40V6Qla",
-    "source": "wttj"
-  },
-  {
-    "id": "wttj:3652854",
-    "title": "Stage Ingénieur(e) Projet Systèmes Embarqués et Mobilités Intelligentes",
-    "company": "SETEC",
-    "company_slug": "setec",
-    "city": "Vitrolles",
-    "cities": [
-      "Vitrolles"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "Stage",
-    "remote": "sur site",
-    "category": "eng",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 0,
-    "published_at": "2026-10-12T10:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/stage-ingenieur-e-projet-systemes-embarques-et-mobilites-intelligentes_paris-12e-arrondissement?o=SETEC_om17kYO",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [
-      "Analyse des systèmes",
-      "Travail d'équipe",
-      "Aptitudes à motiver les autres",
-      "Compréhension des architectures réseau"
-    ],
-    "description": "📍 Localisation :  Vitrolles ou Paris\n📅 Durée : 6 mois – Début Mars 2027\n🎓 Niveau : Bac +5 – Dernière année d’école d’ingénieur\n\nLe stage :\nRejoignez une équipe projet dynamique pour accompagner nos clients (principalement des collectivités territoriales) dans la définition de leur besoin fonctionnel et technique sur des projets billettique (outils de gestion des titres de transport) ou Mobility as a Service (MaaS : service numérique regroupant l’ensemble des solutions de mobilité d’un territoire).\nA ce titre, vous pourrez être amené(e) à contribuer à différents projets de transformation des services de mobilité et de relation usagers, tels que :\n• L’accompagnement de la Région Grand Est dans le déploiement de systèmes de communication à destination des voyageurs ;\n\n• La modernisation de l’expérience usager des transports pour la Région Auvergne-Rhône-Alpes ;\n\n• Ou encore, la mise en œuvre de feuilles de route MaaS et billettique pour des autorités organisatrices de la mobilité.\n\nLes missions :\n• Comprendre les enjeux techniques et fonctionnels des projets,\n\n• Traduire les besoins clients en solutions concrètes,\n\n• Proposer des architectures SI et des réseaux adaptés,\n\n• Participer à l’analyse des offres et au choix des prestataires,\n\n• Coordonner les industriels qui fournissent les systèmes, suivre la mise en œuvre et tester les solutions,\n\n• Garantir l’interopérabilité des systèmes,\n\nEvaluer la performance des systèmes en exploitation.\n\nCe stage est fait pour vous si…\n• Vous souhaitez rejoindre un groupe dynamique de près de 4000 collaborateurs, tout en évoluant au sein d’une société à taille humaine, favorisant un environnement de travail bienveillant et collaboratif\n\n• Vous accordez de l’importance à un accompagnement de proximité, conçu pour faciliter votre intégration, soutenir votre montée en compétences et favoriser votre développement professionnel\n\n• Vous recherchez une expérience formatrice au sein d’un groupe offrant de réelles perspectives d’évolution et des opportunités professionnelles au-delà du stage\n\n• Vous êtes motivé(e) à l’idée de participer pleinement à la vie de l’entreprise et de profiter des nombreuses initiatives proposées aux collaborateurs (activités sportives, évènements internes, moments de convivialité, …)",
-    "description_excerpt": "📍 Localisation :  Vitrolles ou Paris\n📅 Durée : 6 mois – Début Mars 2027\n🎓 Niveau : Bac +5 – Dernière année d’école d’ingénieur\n\nLe stage :\nRejoignez une équipe projet dynamique pour accompagner nos clients (principalement des collectivités territoriales) dans la définition de leur besoin fonctionnel et technique sur des projets…",
-    "profile_excerpt": "Votre profil\n• Étudiant(e) en dernière année d’école d’ingénieur avec, idéalement, une spécialité en transports\n\n• Intérêt marqué pour les Nouvelles Technologies de l’Information et de la Communication (NTIC)\n\n• Curieux(se), rigoureux(se), avec un bon esprit d’équipe\n\n• Envie de…",
-    "experience": "Débutant",
-    "education_level": "bac_5",
-    "remote_detail": "sur site",
-    "apply_url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/ljsxswrzz85q/stage-ingenieur-e-projet-systemes-embarques-et-mobilites-intelligentes",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/lrsIuoDr5gEiQJd05u6PyByzJdKofByuivA1wLgv3Oc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xOTg3LzE2NDA4OC8yMjNjM2EwNy0zMWRmLTQ0MjYtOGZjZS02Y2UwNTg2OTk0NzAuanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": "2026-11-24T23:00:00Z",
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4109279",
@@ -24084,7 +24017,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4106856",
@@ -24147,7 +24080,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4324648",
@@ -24196,7 +24129,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4323814",
@@ -24241,7 +24174,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3283001",
@@ -24293,7 +24226,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3829043",
@@ -24364,7 +24297,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3828837",
@@ -24420,7 +24353,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3828807",
@@ -24473,7 +24406,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3829042",
@@ -24532,7 +24465,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3829002",
@@ -24584,7 +24517,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3828744",
@@ -24640,7 +24573,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:4083582",
@@ -24694,7 +24627,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:3921007",
@@ -24749,7 +24682,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   },
   {
     "id": "wttj:1128344",
@@ -24813,6 +24746,6 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-12T20:46:47+00:00"
+    "enriched_at": "2026-12-13T14:06:06+00:00"
   }
 ]

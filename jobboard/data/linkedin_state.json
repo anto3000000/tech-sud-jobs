@@ -1,7 +1,7 @@
 {
-  "last_generated_date": "2026-12-12",
+  "last_generated_date": "2026-12-13",
   "bucket_last_used": {
-    "eng-13": "2026-12-06",
+    "eng-13": "2026-12-13",
     "eng-06": "2026-12-12",
     "eng-83": "2026-12-09",
     "eng-84": "2026-11-17",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "bpce-solutions-informatiques-tech-lead-h-f-a54574": "2026-11-28",
-    "monext-developpeur-se-autorisation-f-h-7a36db": "2026-11-28",
-    "alten-ingenieur-developpement-cpp-integration-logicielle-avionique-h-f-4e3d01": "2026-11-28",
-    "cea-etude-et-developpement-de-nouvelles-fonctionnalites-pour-un-system-d88c42": "2026-11-28",
-    "cs-developpeur-back-java-transport-aix-en-provence-8e5880": "2026-11-28",
     "ferchau-france-ux-ui-designer-h-f-0ef2f8": "2026-11-29",
     "thales-product-manager-f2c22d": "2026-11-29",
     "airbus-helicopters-logiciel-r-d-digitalcampus-senior-sap-product-manag-08fed3": "2026-11-29",
@@ -93,7 +88,12 @@
     "thales-ingenieur-developpement-logiciel-f-h-696e5f": "2026-12-12",
     "thales-ingenieur-etudes-developpement-hardware-f-h-a583ed": "2026-12-12",
     "schneider-electric-technicien-tests-et-reparation-en-electronique-h-f-827be5": "2026-12-12",
-    "sopra-steria-developpeur-euse-experimente-e-java-angular-sophia-antipo-fa8644": "2026-12-12"
+    "sopra-steria-developpeur-euse-experimente-e-java-angular-sophia-antipo-fa8644": "2026-12-12",
+    "thales-senior-software-engineer-ingenieur-senior-en-developpement-de-l-cffbd6": "2026-12-13",
+    "capgemini-developpeuse-developpeur-aveva-nucleaire-a89e6d": "2026-12-13",
+    "scalian-developpeur-full-stack-h-f-dce985": "2026-12-13",
+    "thales-ingenieur-developpement-logiciel-embarque-pour-l-iot-f-h-144edb": "2026-12-13",
+    "technicatome-ingenieur-developpement-et-integration-de-protocoles-de-c-926ddc": "2026-12-13"
   },
   "last_published_date": "2026-12-12"
 }
