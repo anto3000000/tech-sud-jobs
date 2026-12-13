@@ -15573,10 +15573,10 @@
 "category": "cybersecurite",
 "city": "Mougins",
 "company": "Orange",
-"expired_at": "2026-12-13",
+"expired_at": null,
 "facet_slug": "cybersecurite",
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-12",
+"last_seen": "2026-12-13",
 "title": "Cybersécurité offensive & IA – Création d'un harnais agentique d'audit intrusif assisté IA F/H"
 },
 "orange-data-analyst-bi-developer-d9e46e": {
@@ -15773,10 +15773,10 @@
 "category": "eng",
 "city": "Mougins",
 "company": "Orange",
-"expired_at": "2026-12-13",
+"expired_at": null,
 "facet_slug": "eng",
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-12",
+"last_seen": "2026-12-13",
 "title": "Ingénieur Expert – Développement - Intégration - Opérations cloud F/H"
 },
 "orange-ingenieur-qa-testeur-3d5456": {
