@@ -253,6 +253,15 @@
     color:var(--accent-ink);background:color-mix(in srgb,var(--accent) 16%,transparent);
     border:1px solid color-mix(in srgb,var(--accent) 42%,transparent);border-radius:9px;padding:6px 12px}
   .alert-cta:hover{background:color-mix(in srgb,var(--accent) 26%,transparent)}
+  li.alert-inline{display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:14px 18px;margin-bottom:12px;border-radius:14px;font-size:13.5px;line-height:1.45;
+    background:color-mix(in srgb,var(--accent) 9%,var(--card));
+    border:1px dashed color-mix(in srgb,var(--accent) 45%,transparent)}
+  li.alert-inline b{display:block;color:var(--ink);margin-bottom:2px}
+  li.alert-inline span{color:var(--muted)}
+  li.alert-inline .alert-cta{flex:none;padding:8px 14px}
+  .no-alerts li.alert-inline{display:none}
+  @media (max-width:560px){li.alert-inline{flex-direction:column;align-items:stretch}}
   dialog.alert-dlg{border:1px solid var(--line);border-radius:16px;padding:0;max-width:440px;
     width:calc(100vw - 32px);background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
   dialog.alert-dlg::backdrop{background:rgba(22,48,63,.42);backdrop-filter:blur(2px)}
@@ -637,7 +646,11 @@ function apply(opts){
       li.querySelector(".desc").addEventListener("click",()=>li.classList.toggle("open"));
     }
     frag.appendChild(li);
+    // inline alert prompt a few cards down: the countbar button alone was
+    // easy to miss (2 subscriptions in 3 months)
+    if(frag.childElementCount === ALERT_INLINE_AT) frag.appendChild(alertInlineCard());
   }
+  if(pageRows.length && pageRows.length < ALERT_INLINE_AT) frag.appendChild(alertInlineCard());
   const list = $("#list"); list.innerHTML = ""; list.appendChild(frag);
   renderPager(pages);
   writeStateToURL();
@@ -836,20 +849,37 @@ function initFilters(){
 // voir jobboard/worker/ pour le déploiement ; reporter l'URL déployée ici.
 const ALERT_ENDPOINT = "https://sudtechjobs-alerts.sudtechjobs.workers.dev/subscribe";
 
+const ALERT_INLINE_AT = 4;
+function alertInlineCard(){
+  const li = document.createElement("li"); li.className = "alert-inline";
+  li.innerHTML = `
+    <div><b>🔔 Ne rate pas les prochaines</b>
+    <span>Reçois par email les nouvelles offres de cette recherche : ${esc(describeSearch())}.</span></div>
+    <button type="button" class="alert-cta" data-alert-open="inline">Créer l'alerte</button>`;
+  return li;
+}
+
 function initAlerts(){
   const dlg = $("#alertDlg"), form = $("#alertForm"), msg = $("#alertMsg"),
         submit = $("#alertSubmit"), btn = $("#alertBtn");
   if(!btn) return;
-  if(!dlg || typeof dlg.showModal !== "function"){ btn.remove(); return; }
+  if(!dlg || typeof dlg.showModal !== "function"){
+    btn.remove(); document.body.classList.add("no-alerts"); return;
+  }
   const resetMsg = ()=>{ msg.hidden = true; msg.textContent = ""; msg.className = "alert-msg"; };
   const currentSearch = ()=> new URLSearchParams(location.search).toString();
 
-  btn.addEventListener("click", ()=>{
+  const openAlert = source=>{
     resetMsg(); form.reset(); submit.disabled = false;
     $("#alertSum").textContent = describeSearch();
     dlg.showModal();
-    track("alert_open", {search: currentSearch().slice(0,120)});
+    track("alert_open", {search: currentSearch().slice(0,120), source});
+  };
+  btn.addEventListener("click", ()=> openAlert("countbar"));
+  $("#list").addEventListener("click", e=>{
+    const b = e.target.closest("[data-alert-open]"); if(b) openAlert(b.dataset.alertOpen);
   });
+  return openAlert;
   $("#alertCancel").addEventListener("click", ()=> dlg.close());
   dlg.addEventListener("click", e=>{ if(e.target === dlg) dlg.close(); });
 
@@ -878,7 +908,9 @@ function initAlerts(){
     }
   });
 }
-initAlerts();
+const openAlert = initAlerts();
+// read before apply() -> writeStateToURL() drops the hash
+const wantsAlert = location.hash === "#alerte";
 
 fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(feed=>{
   JOBS = feed.jobs||[];
@@ -897,6 +929,9 @@ fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(feed=>{
   $("#sort").value = state.sort;
   initFilters();
   apply({keepPage:true});
+  // offer pages link here with `#alerte` + the offer's cat/city as filters;
+  // open only now, so the dialog's recap reflects the URL's filters
+  if(wantsAlert && openAlert) openAlert("offer_page");
 }).catch(err=>{
   $("#load").textContent = "Impossible de charger jobs.json — lancez `python3 jobboard/build.py` puis servez ce dossier.";
   console.error(err);

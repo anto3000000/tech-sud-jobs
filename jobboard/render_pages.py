@@ -36,6 +36,8 @@ import unicodedata
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
+from urllib.parse import (parse_qsl, quote, urlencode, urlsplit,
+                          urlunsplit)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "site")
@@ -96,7 +98,45 @@ def apply_dest_label(url):
             return label
     return ""
 
-MIN_FACET = 3        # min jobs for a ville / métier×ville / techno×ville page
+
+# WTTJ's apply links carry WTTJ's own source tags (utm_source=jungle,
+# source=WelcomeToTheJungle, sType=…, lever-source=wttj, SmartRecruiters
+# sid/trid…), so applications we send are credited to WTTJ in the employer's
+# ATS. Retag them so sudtechjobs shows up instead.
+SOURCE_NAME = "sudtechjobs"
+AGGREGATOR_RX = re.compile(r"jungle|wttj|welcometothejungle", re.I)
+# opaque per-source ids we can't remap: drop them rather than credit WTTJ.
+# idOrigine = Profils (Naval Group, CEA, Vinci) origin id; sid/trid/oga =
+# SmartRecruiters sourcing tracker.
+DROP_PARAMS = {"idOrigine", "sid", "trid", "oga"}
+NO_RETAG_HOSTS = ("welcometothejungle.com", "francetravail.fr", "pole-emploi.fr")
+
+
+def retag_apply_url(url):
+    if not url:
+        return url
+    p = urlsplit(url)
+    host = p.netloc.lower()
+    if any(h in host for h in NO_RETAG_HOSTS):
+        return url
+    q = []
+    for k, v in parse_qsl(p.query, keep_blank_values=True):
+        if k in DROP_PARAMS:
+            continue
+        if AGGREGATOR_RX.search(v):
+            v = SOURCE_NAME
+        q.append((k, v))
+    keys = {k for k, _ in q}
+    if "lever.co" in host and "lever-source" not in keys:
+        q.append(("lever-source", SOURCE_NAME))
+    if "utm_source" not in keys:
+        q += [("utm_source", SOURCE_NAME), ("utm_medium", "jobboard")]
+    # bare flags (`&apply`) must stay bare: `apply=` breaks some career sites
+    query = "&".join(quote(k, safe="-_.") + ("=" + quote(v, safe="-_.:/") if v else "")
+                     for k, v in q)
+    return urlunsplit((p.scheme, p.netloc, p.path, query, p.fragment))
+
+MIN_FACET = 3       # min jobs for a ville / métier×ville / techno×ville page
 MIN_STACK = 8        # min jobs for a techno-only page
 VALID_DAYS = 90      # JobPosting.validThrough = datePosted + this
 
@@ -445,6 +485,12 @@ h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:23px;l
 .stack{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
 .stack b{font:500 11.5px/1 "IBM Plex Mono",ui-monospace,monospace;background:var(--card-2);
  color:var(--brand-ink);border:1px solid var(--line);border-radius:6px;padding:4px 7px}
+.alert-box{display:flex;align-items:center;justify-content:space-between;gap:14px;
+ background:color-mix(in srgb,var(--accent) 9%,var(--card));
+ border:1px dashed color-mix(in srgb,var(--accent) 45%,transparent)}
+.alert-box p{margin:0;font-size:14px;line-height:1.5}
+.alert-box .apply{margin:0;flex:none}
+@media (max-width:560px){.alert-box{flex-direction:column;align-items:stretch;text-align:center}}
 .apply{display:inline-block;margin:16px 0 4px;font-family:"IBM Plex Mono",monospace;font-weight:600;
  font-size:13px;background:var(--accent);color:var(--on-accent);border-radius:10px;padding:11px 18px;
  box-shadow:0 8px 22px -8px color-mix(in srgb,var(--accent) 75%,transparent)}
@@ -778,12 +824,20 @@ def render_offer(j, similar, same_company=None):
     # deep link, when the WTTJ enrichment resolved one) or, failing that, the
     # `url` (the WTTJ posting, which has its own "Postuler" flow). The label is
     # derived from the destination host, not the noisy `ats` field.
-    apply_href = j.get("apply_url") or j.get("url") or ""
+    apply_href = retag_apply_url(j.get("apply_url") or j.get("url") or "")
     dest_label = apply_dest_label(apply_href)
+    # Umami tracks clicks on `data-umami-event` elements by itself, so the
+    # outbound apply links need no JS; `where` tells the card from the bar.
+    track_attrs = (
+        'data-umami-event="apply_click" data-umami-event-company="%s" '
+        'data-umami-event-title="%s" data-umami-event-category="%s" '
+        'data-umami-event-dest="%s"' % (
+            esc((j.get("company") or "")[:80]), esc((j.get("title") or "")[:120]),
+            esc(j.get("category") or ""), esc(dest_label or "")))
     apply_btn = (
-        '<a class="apply" href="%s" target="_blank" rel="nofollow noopener">'
-        "Postuler%s</a>" % (
-            esc(apply_href),
+        '<a class="apply" href="%s" target="_blank" rel="nofollow noopener" %s '
+        'data-umami-event-where="card">Postuler%s</a>' % (
+            esc(apply_href), track_attrs,
             " sur " + esc(dest_label) if dest_label else "")
     ) if apply_href else ""
     # mobile floating bar: the in-card apply button scrolls out of view fast
@@ -792,8 +846,9 @@ def render_offer(j, similar, same_company=None):
     if apply_href:
         apply_bar_html = (
             '<div class="apply-bar"><span class="t">%s — %s</span>'
-            '<a class="apply" href="%s" target="_blank" rel="nofollow noopener">Postuler</a></div>'
-            % (esc(j.get("title")), esc(j.get("company")), esc(apply_href)))
+            '<a class="apply" href="%s" target="_blank" rel="nofollow noopener" %s '
+            'data-umami-event-where="bar">Postuler</a></div>'
+            % (esc(j.get("title")), esc(j.get("company")), esc(apply_href), track_attrs))
 
     posted_h = ""
     try:
@@ -841,6 +896,20 @@ def render_offer(j, similar, same_company=None):
 
     cat = j.get("category")
     cat_label = CATS.get(cat, (cat, cat))[0]
+    # email alert prompt: opens the home page's alert dialog (`#alerte`)
+    # pre-filtered on this offer's métier + ville
+    alert_q = [("cat", cat)] if cat else []
+    if is_remote:
+        alert_q.append(("remote", "1"))
+    elif city:
+        alert_q.append(("city", city))
+    alert_scope = (cat_label or "tech") + (
+        " en télétravail" if is_remote else (" à " + city if city else ""))
+    alert_html = (
+        '<div class="card alert-box"><p><b>🔔 Pas tout à fait ça ?</b> '
+        "Reçois par email les nouvelles offres %s dès qu'elles sortent.</p>"
+        '<a class="apply" href="/?%s#alerte" data-umami-event="alert_link">'
+        "Créer l'alerte</a></div>" % (esc(alert_scope), esc(urlencode(alert_q))))
     facet_link = ""
     fslug = j.get("_facet_slug")
     if fslug:
@@ -992,6 +1061,7 @@ def render_offer(j, similar, same_company=None):
 {profile}
 {benefits}
 {about}
+{alert}
 {facet_link}
 {similar}
 {apply_bar}
@@ -1002,7 +1072,7 @@ def render_offer(j, similar, same_company=None):
         krow=krow, stack=stack_html, co_teaser=co_teaser_html, apply_btn=apply_btn,
         desc=desc_html, profile=profile_html, benefits=benefits_html,
         about=about_html, facet_link=facet_link, similar=sim_html,
-        apply_bar=apply_bar_html,
+        apply_bar=apply_bar_html, alert=alert_html,
     )
     head_extra = jsonld(ld) + "\n" + jsonld(crumbs)
     return shell(
