@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-13",
+  "last_generated_date": "2026-12-14",
   "bucket_last_used": {
     "eng-13": "2026-12-13",
     "eng-06": "2026-12-12",
@@ -7,7 +7,7 @@
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-11",
     "data-13": "2026-12-10",
-    "data-06": "2026-11-25",
+    "data-06": "2026-12-14",
     "data-83": "2026-12-02",
     "data-paca": "2026-12-07",
     "data-84": "2026-12-08",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "ferchau-france-ux-ui-designer-h-f-0ef2f8": "2026-11-29",
-    "thales-product-manager-f2c22d": "2026-11-29",
-    "airbus-helicopters-logiciel-r-d-digitalcampus-senior-sap-product-manag-08fed3": "2026-11-29",
-    "lemlist-senior-product-manager-paris-or-remote-1e5340": "2026-11-29",
-    "airbus-helicopters-logiciel-r-d-aircraft-technical-services-product-ma-c4e36b": "2026-11-29",
     "capgemini-developpeuse-developpeur-java-6be6aa": "2026-11-30",
     "naval-group-fr-developpeur-logiciel-sous-marin-h-f-6fc96a": "2026-11-30",
     "naval-group-fr-concepteur-logiciel-embarque-ssi-h-f-9dbf13": "2026-11-30",
@@ -98,7 +93,12 @@
     "amazon-station-process-excellence-manager-process-excellence-75b27b": "2026-12-13",
     "thales-product-manager-dae105": "2026-12-13",
     "thales-product-owner-krypton-f-h-060bc2": "2026-12-13",
-    "meritis-product-owner-cro-h-f-81bb6e": "2026-12-13"
+    "meritis-product-owner-cro-h-f-81bb6e": "2026-12-13",
+    "meritis-developpeur-backend-ia-generative-h-f-0626cd": "2026-12-14",
+    "schneider-electric-data-analyst-pilotage-des-activites-services-f-h-4fea8c": "2026-12-14",
+    "meritis-ingenieur-business-analyst-h-f-becb64": "2026-12-14",
+    "atos-business-analyst-experimente-f-h-98a9e5": "2026-12-14",
+    "orange-chercheur-en-intelligence-artificielle-appliquee-au-traitement-d8eb8b": "2026-12-14"
   },
   "last_published_date": "2026-12-13"
 }
