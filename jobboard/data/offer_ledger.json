@@ -2389,7 +2389,7 @@
 "company": "CMA CGM",
 "contract": "Stage",
 "first_seen": "2026-10-15",
-"last_seen": "2026-10-21",
+"last_seen": "2026-12-16",
 "source": "jobs2web",
 "title": "IT Project Manager / Forward Deployed Engineer Intern - AI & Automation"
 },
@@ -23323,6 +23323,17 @@
 "remote": "ponctuel",
 "source": "wttj",
 "title": "DATA ANALYST (H/F) - NICE"
+},
+"wttj:4433702": {
+"category": "eng",
+"city": "Valbonne",
+"company": "Capgemini",
+"contract": "CDI",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"remote": "hybride",
+"source": "wttj",
+"title": "Développeuse / Développeur confirmé Java fullstack"
 },
 "wttj:467999": {
 "category": "devops",
