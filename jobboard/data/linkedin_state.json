@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-14",
+  "last_generated_date": "2026-12-16",
   "bucket_last_used": {
     "eng-13": "2026-12-13",
     "eng-06": "2026-12-12",
@@ -12,7 +12,7 @@
     "data-paca": "2026-12-07",
     "data-84": "2026-12-08",
     "product-13": "2026-12-13",
-    "tech-adjacent-13": "2026-11-22",
+    "tech-adjacent-13": "2026-12-16",
     "tech-adjacent-06": "2026-11-24",
     "product-paca": "2026-11-29",
     "tech-adjacent-paca": "2026-12-02",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "capgemini-developpeuse-developpeur-java-6be6aa": "2026-11-30",
-    "naval-group-fr-developpeur-logiciel-sous-marin-h-f-6fc96a": "2026-11-30",
-    "naval-group-fr-concepteur-logiciel-embarque-ssi-h-f-9dbf13": "2026-11-30",
-    "sopra-steria-developpeur-se-logiciel-embarque-cpp-aeroline-toulon-841d76": "2026-11-30",
-    "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-b74bca": "2026-11-30",
     "naval-group-fr-technicien-analyse-fonctionnelle-base-de-donnees-h-f-0bcd21": "2026-12-02",
     "naval-group-fr-gestion-de-projet-pour-le-developpement-d-un-projet-de-0eb448": "2026-12-02",
     "cs-developpeur-se-cpp-qt-ia-implementation-d-un-chatbot-dans-le-produi-466d6a": "2026-12-02",
@@ -98,7 +93,12 @@
     "schneider-electric-data-analyst-pilotage-des-activites-services-f-h-4fea8c": "2026-12-14",
     "meritis-ingenieur-business-analyst-h-f-becb64": "2026-12-14",
     "atos-business-analyst-experimente-f-h-98a9e5": "2026-12-14",
-    "orange-chercheur-en-intelligence-artificielle-appliquee-au-traitement-d8eb8b": "2026-12-14"
+    "orange-chercheur-en-intelligence-artificielle-appliquee-au-traitement-d8eb8b": "2026-12-14",
+    "phenix-customer-success-manager-marseille-43ca14": "2026-12-16",
+    "sopra-steria-consultant-e-fonctionnel-le-oracle-aix-en-provence-a832c3": "2026-12-16",
+    "the-product-crew-tech-recruiter-engineering-ai-product-71bc14": "2026-12-16",
+    "media-start-growth-marketer-c3a4e4": "2026-12-16",
+    "sopra-steria-chef-fe-de-projet-technique-infrastructure-cloud-aix-en-p-6e8672": "2026-12-16"
   },
   "last_published_date": "2026-12-14"
 }
