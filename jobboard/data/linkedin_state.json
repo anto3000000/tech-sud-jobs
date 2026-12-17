@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-16",
+  "last_generated_date": "2026-12-17",
   "bucket_last_used": {
     "eng-13": "2026-12-13",
     "eng-06": "2026-12-12",
@@ -13,23 +13,13 @@
     "data-84": "2026-12-08",
     "product-13": "2026-12-13",
     "tech-adjacent-13": "2026-12-16",
-    "tech-adjacent-06": "2026-11-24",
+    "tech-adjacent-06": "2026-12-17",
     "product-paca": "2026-11-29",
     "tech-adjacent-paca": "2026-12-02",
     "tech-adjacent-83": "2026-12-03",
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "naval-group-fr-technicien-analyse-fonctionnelle-base-de-donnees-h-f-0bcd21": "2026-12-02",
-    "naval-group-fr-gestion-de-projet-pour-le-developpement-d-un-projet-de-0eb448": "2026-12-02",
-    "cs-developpeur-se-cpp-qt-ia-implementation-d-un-chatbot-dans-le-produi-466d6a": "2026-12-02",
-    "scalian-business-analyst-it-proxy-po-toulon-h-f-466c04": "2026-12-02",
-    "naval-group-fr-developpeur-se-agents-ia-open-lab-h-f-bbef3f": "2026-12-02",
-    "cba-informatique-chef-de-projet-it-crm-salesforce-h-f-dc8fc1": "2026-12-02",
-    "meritis-concepteur-moa-assurance-h-f-5396da": "2026-12-02",
-    "open-pmo-it-h-f-70c107": "2026-12-02",
-    "orange-technicien-informatique-windows-et-mac-soutien-de-proximite-aux-97a335": "2026-12-02",
-    "thales-senior-consultant-transformation-digitale-h-f-078336": "2026-12-02",
     "naval-group-fr-chef-de-projet-si-manufacturing-4-0-h-f-9fe13e": "2026-12-03",
     "scalian-chef-de-projet-it-f-h-341c46": "2026-12-03",
     "scalian-consultant-amoa-conduite-du-changement-erp-h-f-0868f0": "2026-12-03",
@@ -103,7 +93,12 @@
     "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-cb2ece": "2026-12-16",
     "naval-group-fr-developpeur-logiciel-h-f-32eccc": "2026-12-16",
     "capgemini-developpeuse-developpeur-java-6be6aa": "2026-12-16",
-    "la-bellenergie-backend-developer-h-f-fdebce": "2026-12-16"
+    "la-bellenergie-backend-developer-h-f-fdebce": "2026-12-16",
+    "groupe-sii-chef-de-projet-it-senior-delivery-manager-f-h-f2a2e1": "2026-12-17",
+    "phenix-customer-success-manager-nice-e24456": "2026-12-17",
+    "nalios-france-consultant-e-fonctionnel-odoo-69a267": "2026-12-17",
+    "deloitte-ou-alternance-consultant-informatique-et-financement-de-l-inn-ed2ec1": "2026-12-17",
+    "scalian-pmo-it-h-f-8635e7": "2026-12-17"
   },
   "last_published_date": "2026-12-16"
 }

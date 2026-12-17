@@ -1,5 +1,98 @@
 [
   {
+    "id": "wttj:3973553",
+    "title": "Customer Success Manager",
+    "company": "RUPTURE-PRO.COM",
+    "company_slug": "rupture-pro-com",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-17T12:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/rupture-pro-com/jobs/customer-success-manager-strategie-execution-100-teletravail_paris?o=RUPTU_j6yAla",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [
+      "Négociation",
+      "Gestion de carrière",
+      "Aptitude à résoudre les problèmes"
+    ],
+    "description": "Vous ne faites pas du support. Vous préparez le terrain.\nVotre rôle consiste à analyser en profondeur les dossiers clients : recherches OSINT, compréhension des organisations, identification des rapports de force et anticipation des objections.\nVous préparez les rendez-vous, organisez des mises en situation, conduisez des jeux de rôle et analysez les performances (gametape).\nVous affinez les scripts, ajustez les stratégies et sécurisez chaque étape de la négociation.\nVotre objectif : que le client soit prêt, performant et capable d’exécuter sans erreur dans des situations à fort enjeu.",
+    "description_excerpt": "Vous ne faites pas du support. Vous préparez le terrain.\nVotre rôle consiste à analyser en profondeur les dossiers clients : recherches OSINT, compréhension des organisations, identification des rapports de force et anticipation des objections.\nVous préparez les rendez-vous, organisez des mises en situation, conduisez des jeux de rôle et…",
+    "profile_excerpt": "Vous avez été salarié pendant 8 ans minimum, vous avez vécu une rupture professionnelle négociée (subie ou provoquée), et vous souhaitez accompagner des cadres à manoeuvrer au mieux leurs sorties.\nVous êtes coach, juriste ou ancien RH, vous avez une appétence pour l’influence,…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Ea2ikZ2e7W0ZLcEhMnPdhQ2jY6VtCQ1Xaq01CSnh2Hw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby84MjA4LzE3NzA5OC8wYWFmNTBjOS1iYThkLTQ2YzYtOTk0MC1kNThiYWJjNDE0OWYucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-17T11:43:17+00:00"
+  },
+  {
+    "id": "wttj:4217173",
+    "title": "Senior Software Engineer / Développeur Sénior",
+    "company": "Filiz",
+    "company_slug": "filiz",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "50000–65000 EUR",
+    "experience_min_years": 5,
+    "published_at": "2026-12-17T11:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/filiz/jobs/senior-software-engineer_paris?o=FILIZ_8Oa9D27",
+    "source": "wttj",
+    "stack": [
+      "Aircall",
+      "React",
+      "TypeScript",
+      "Spendesk",
+      "Tailwind",
+      "Redis",
+      "MongoDB"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Amélioration continue",
+      "Intégration de technologies"
+    ],
+    "description": "Filiz est une startup SaaS de 30 personnes qui digitalise aujourd’hui les contrats d’apprentissage en France et construit son deuxième produit : un ERP nouvelle génération pour transformer la façon dont les établissements d’enseignement supérieur opèrent au quotidien.\nDepuis 2025, Filiz est accompagnée par Hexa, le startup studio français derrière des succès de licornes comme Spendesk, Aircall et Front.\nNous attaquons un marché immense, encore largement à réinventer. Le premier produit est en production, les clients sont là. Maintenant, nous entrons dans une nouvelle phase : construire un produit ambitieux, sortir de France et bâtir la référence européenne des outils pour l’enseignement supérieur.\nNous cherchons un(e) Senior Software Engineer capable de prendre l’ownership d’un produit, d’une architecture et d’une équipe, tout en restant profondément hands-on.\nCe que tu vas faire chez nous :\n• Built & Run de A à Z : Tu conçois et fais évoluer des features end-to-end : échanges produit, system design, développement, releases et suivi en production.\n\n• Hands-on & design : Tu codes, refactores et améliores l’existant. Tu participes à l’architecture avec le Lead Tech et poses les bases d’un système capable de scaler.\n\n• PR Review & excellence technique : Tu élèves le niveau de l’équipe en challengeant le code, la modélisation, les cas limites et la maintenabilité.\n\n• Intégrations robustes : Tu construis des APIs et des systèmes résilients adaptés à des contraintes métier fortes.\n\n• Fiabilité & observabilité : Tu conçois des systèmes capables de détecter et prévenir les problèmes avant qu’ils n’atteignent les utilisateurs.\n\n• Leadership technique : Tu accompagnes les développeurs de l’équipe, partages tes pratiques et fais grandir les personnes autour de toi.\n\nNotre stack : TypeScript, React, Next.js, Node.js, MongoDB, Redis, Turborepo, Tailwind, NestJS",
+    "description_excerpt": "Filiz est une startup SaaS de 30 personnes qui digitalise aujourd’hui les contrats d’apprentissage en France et construit son deuxième produit : un ERP nouvelle génération pour transformer la façon dont les établissements d’enseignement supérieur opèrent au quotidien.\nDepuis 2025, Filiz est accompagnée par Hexa, le startup studio…",
+    "profile_excerpt": "• 6+ ans d’expérience avec une expérience prouvée sur des produits en production utilisés par de vrais utilisateurs.\n\n• Tu as déjà construit et opéré un backend dans la durée. Tu connais les compromis d’une architecture qui doit tenir dans le temps.\n\n• Tu es capable de couvrir…",
+    "experience": "5–7 ans",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/ny1FqPb9kobZkPy3BM9o3U_wlIdCmdbqccCr093b9xc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8zMzE5LzE3NDIyMi8yYzM4NzdmMS03YmQyLTRhM2MtYTFlYS1mYWI2OWE2MzE2MjguanBn",
+    "benefits_preview": [
+      "Ouvert au télétravail total",
+      "Subvention télétravail",
+      "Team building",
+      "Mutuelle santé prise en charge à 100%"
+    ],
+    "benefits_count": 4,
+    "start_date": null,
+    "enriched_at": "2026-12-17T11:43:17+00:00"
+  },
+  {
     "id": "wttj:3878400",
     "title": "Ingénieur(e) IA - Freelance",
     "company": "Galadrim",
@@ -19,7 +112,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2026-12-16T17:00:00.000+01:00",
+    "published_at": "2026-12-17T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -54,7 +147,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3878399",
@@ -76,7 +169,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2026-12-16T17:00:00.000+01:00",
+    "published_at": "2026-12-17T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -111,7 +204,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3849070",
@@ -136,7 +229,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2026-12-16T10:00:00.000+01:00",
+    "published_at": "2026-12-17T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -176,7 +269,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3849069",
@@ -201,7 +294,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2026-12-16T10:00:00.000+01:00",
+    "published_at": "2026-12-17T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -241,7 +334,92 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
+  },
+  {
+    "id": "wttj:3981027",
+    "title": "Ingénieur Cloud & DevOps GCP",
+    "company": "Pyl.tech",
+    "company_slug": "pyl-tech",
+    "city": "Paris",
+    "cities": [
+      "Paris",
+      "Toulouse"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "devops",
+    "profession": null,
+    "salary": "45000–60000 EUR",
+    "experience_min_years": 3,
+    "published_at": "2026-12-17T09:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/pyl-tech/jobs/consultant-cloud-devops-sre_paris?o=PYLTE_MArg0VQ",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de plateformes cloud qui tiennent, sur Google Cloud.\nEn tant qu’Ingénieur.e Cloud & DevOps GCP, vous mettez en place, automatisez et optimisez les infrastructures de nos clients, et vous transmettez les bonnes pratiques aux équipes.\nVous ne serez pas seul.e : vous travaillez en étroite collaboration avec nos équipes de développement et d’architecture, rattaché.e à Jérémy, notre Engineering Director, et vous vous appuyez sur notre partenariat Google Cloud.\nVos missions :\n• Concevoir & sécuriser : vous concevez et gérez des infrastructures scalables et sécurisées sur GCP. Face au client, vous assumez vos critères de choix : sécurité, coût, résilience, dette technique.\n\n• Automatiser & industrialiser : vous automatisez déploiements et configurations avec Terraform, et vous mettez en place des chaînes de CI/CD qui améliorent la qualité des livraisons.\n\n• Faire tourner l’IA en production : vous déployez et opérez les briques qui portent les cas d’usage GenAI et ML : Vertex AI, Gemini, bases vectorielles, workloads GPU/TPU.\n\n• Surveiller & optimiser : vous assurez la supervision, la maintenance et l’optimisation des environnements, et vous résolvez les incidents avec des solutions durables. Avec l’IA, cela veut aussi dire observer les chaînes d’inférence et maîtriser le coût par requête, pas seulement le coût à l’heure.\n\n• Diffuser les pratiques DevOps : vous intégrez ces pratiques dans le cycle de vie des applications avec les équipes de développement, et vous documentez processus et configurations.\n\n• Rester en veille & évangéliser : l’écosystème bouge très rapidement. Vous partagez ce qui mérite vraiment d’être adopté, en interne comme chez le client 🦸‍♂️\n\nCôté interne :\n• Partenariat : vous soutenez notre partenariat Google Cloud.\n\n• Diffusion de la culture Cloud & IA : webinars, événements co-animés avec Google, publication d’articles.\n\nEnvironnement technique (non exhaustif) :\n• Cloud : GCP principalement (Compute Engine, Cloud Storage, Cloud SQL, Cloud Run, Cloud Functions, VPC, IAM, GKE)\n\n• IaC & CI/CD : Terraform, Cloud Build, GitLab CI, GitHub Actions\n\n• Conteneurs & orchestration : Docker, Kubernetes (GKE)\n\n• IA & ML : Vertex AI, Gemini, Vertex AI Agent Builder, GPU/TPU, bases vectorielles (Vertex AI Vector Search, AlloyDB/pgvector, Qdrant)\n\n• Observabilité : Cloud Monitoring, Cloud Logging, Grafana, Prometheus\n\n• Langages : Python, Bash\n\nNous sommes partenaires Google Cloud, et nous cherchons des personnes qui ont de l’appétence pour cet écosystème mais restent ouvertes sur le reste du paysage cloud !",
+    "description_excerpt": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de plateformes cloud qui tiennent, sur Google Cloud.\nEn tant qu’Ingénieur.e Cloud & DevOps GCP, vous mettez en place, automatisez et optimisez les infrastructures de nos clients, et vous transmettez les bonnes pratiques aux équipes.\nVous ne…",
+    "profile_excerpt": "Ce qui compte pour nous :\nNous ne cherchons pas un profil parfait ! En revanche, certaines bases sont importantes.\nLà-dessus, nous ne transigeons pas :\n• Vous avez 3 ans et plus d’expérience Cloud & DevOps.\n\n• Vous avez une vraie pratique de l’infrastructure as code (Terraform)…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/ZROTSG5VUJ7DlhyubUu2DmR9qvw9bx39CGrkTxpXdhw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83OTI5LzE3NjYzOS8zNDdiNzRlOC0zOGJkLTRkMTQtOGI0ZS1hMjczODk0NThhZWYucG5n",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 2-3 jours de télétravail",
+      "Prime de cooptation",
+      "Afterworks, Déjeuners d'équipe, etc.",
+      "Financement des certifications"
+    ],
+    "benefits_count": 9,
+    "start_date": null,
+    "enriched_at": "2026-12-17T11:43:17+00:00"
+  },
+  {
+    "id": "wttj:3980939",
+    "title": "Architecte Cloud & Devops GCP",
+    "company": "Pyl.tech",
+    "company_slug": "pyl-tech",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "devops",
+    "profession": null,
+    "salary": "60000–85000 EUR",
+    "experience_min_years": 5,
+    "published_at": "2026-12-17T09:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/pyl-tech/jobs/architecte-cloud-senior_paris?o=PYLTE_lr8O788",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de leurs plateformes cloud sur Google Cloud.\nEn tant qu’Architecte Cloud & DevOps GCP, vous concevez les infrastructures de nos clients et vous les menez jusqu’à la production : vous cadrez, vous architecturez, vous construisez, vous transmettez.\nEn pratique, comptez environ 90 % de temps projet client (ateliers, cadrage, architecture, build) et 10 % de contribution interne (avant-vente, partenariat, montée en compétence des équipes).\nVous ne serez pas seul.e : vous rejoignez une équipe d’experts, rattaché.e à Jérémy, notre Engineering Director, et vous vous appuyez sur notre partenariat Google Cloud.\nVos missions :\n• Écouter & cadrer : vous allez sur le terrain avec les équipes de développement, les équipes d’opérations et les décideurs. Vous comprenez leurs besoins réels et vous les traduisez en exigences d’architecture.\n\n• Concevoir & architecturer : vous concevez des architectures robustes sur GCP, des landing zones (organisation, réseau, IAM) jusqu’aux services applicatifs (GKE, Cloud Run, Cloud SQL…). Vous menez aussi les migrations vers Google Cloud, et vous assumez vos arbitrages face au client : sécurité, coût, résilience, dette technique.\n\n• Industrialiser & livrer : vous automatisez les environnements avec l’infrastructure as code (Terraform), vous mettez en place des chaînes de CI/CD qui tiennent la charge et vous accompagnez la mise en production.\n\n• Porter l’IA en production : vous construisez l’infrastructure dont les cas d’usage GenAI et ML ont besoin : Vertex AI, Gemini, bases vectorielles, workloads GPU/TPU, réseau et quotas.\n\n• Sécuriser & optimiser : vous garantissez la sécurité, la conformité et la gouvernance des environnements. Cela couvre IAM, le cloisonnement des environnements d’inférence et la traçabilité des appels aux modèles. Vous pilotez aussi les performances et les coûts.\n\n• Rester en veille & évangéliser : l’écosystème bouge très rapidement. Vous partagez ce qui mérite vraiment d’être adopté, en interne comme chez le client 🦸‍♂️\n\nCôté interne :\n• Avant-vente : vous contribuez au volet technique des réponses aux appels d’offres, avec une vraie fibre commerciale.\n\n• Partenariat : vous soutenez notre partenariat Google Cloud (certifications, spécialisations, projets communs).\n\n• Diffusion de la culture Cloud & IA : webinars, événements co-animés avec Google, publication d’articles.\n\nEnvironnement technique (non exhaustif) :\n• Cloud : GCP principalement (Compute Engine, VPC, Cloud SQL, Cloud Storage, Cloud CDN, IAM, Cloud Run, Cloud Functions, GKE, BigQuery)\n\n• IaC & CI/CD : Terraform, Cloud Build, GitLab CI, GitHub Actions\n\n• Conteneurs & orchestration : Docker, Kubernetes (GKE)\n\n• IA & ML : Vertex AI, Gemini, Vertex AI Agent Builder, GPU/TPU, bases vectorielles (Vertex AI Vector Search, AlloyDB/pgvector, Qdrant)\n\n• Observabilité : Cloud Monitoring, Cloud Logging, Grafana, Prometheus\n\n• Langages : Python, Bash\n\nNous sommes partenaires Google Cloud, et nous cherchons des personnes qui ont de l’appétence pour cet écosystème mais restent ouvertes sur le reste du paysage cloud !",
+    "description_excerpt": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de leurs plateformes cloud sur Google Cloud.\nEn tant qu’Architecte Cloud & DevOps GCP, vous concevez les infrastructures de nos clients et vous les menez jusqu’à la production : vous cadrez, vous architecturez, vous construisez, vous…",
+    "profile_excerpt": "Ce qui compte pour nous :\nNous ne cherchons pas un profil parfait !\nEn revanche, certaines bases sont importantes.\nLà-dessus, nous ne transigeons pas :\n• Vous avez 5 ans et plus d’expérience sur l’infrastructure cloud, dont une vraie pratique de l’architecture, avec de solides…",
+    "experience": "5–7 ans",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/ZROTSG5VUJ7DlhyubUu2DmR9qvw9bx39CGrkTxpXdhw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83OTI5LzE3NjYzOS8zNDdiNzRlOC0zOGJkLTRkMTQtOGI0ZS1hMjczODk0NThhZWYucG5n",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 2-3 jours de télétravail",
+      "Prime de cooptation",
+      "Afterworks, Déjeuners d'équipe, etc.",
+      "Financement des certifications"
+    ],
+    "benefits_count": 9,
+    "start_date": null,
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4432138",
@@ -288,7 +466,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4432137",
@@ -335,7 +513,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4432059",
@@ -393,7 +571,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4432058",
@@ -451,7 +629,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4432057",
@@ -509,7 +687,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4226553",
@@ -558,7 +736,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4226552",
@@ -607,7 +785,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431891",
@@ -650,7 +828,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431890",
@@ -693,7 +871,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431889",
@@ -736,7 +914,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3675172",
@@ -782,7 +960,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3675171",
@@ -828,7 +1006,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431370",
@@ -878,7 +1056,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431369",
@@ -928,7 +1106,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431368",
@@ -978,7 +1156,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431367",
@@ -1028,7 +1206,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431366",
@@ -1078,7 +1256,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4431365",
@@ -1128,7 +1306,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430843",
@@ -1191,7 +1369,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430842",
@@ -1254,7 +1432,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430841",
@@ -1317,7 +1495,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430840",
@@ -1380,7 +1558,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430839",
@@ -1443,7 +1621,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430833",
@@ -1498,7 +1676,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430832",
@@ -1553,7 +1731,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430831",
@@ -1608,7 +1786,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430830",
@@ -1663,7 +1841,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4430829",
@@ -1718,7 +1896,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4429990",
@@ -1784,7 +1962,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3554984",
@@ -1836,7 +2014,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3442523",
@@ -1888,7 +2066,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4428478",
@@ -1946,7 +2124,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4428477",
@@ -2004,7 +2182,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4428476",
@@ -2062,7 +2240,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4377516",
@@ -2110,7 +2288,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4377515",
@@ -2158,7 +2336,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4377514",
@@ -2206,7 +2384,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4323455",
@@ -2257,7 +2435,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4318449",
@@ -2307,7 +2485,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4318448",
@@ -2357,7 +2535,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4318447",
@@ -2407,7 +2585,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4427150",
@@ -2456,7 +2634,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4427149",
@@ -2505,7 +2683,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4427148",
@@ -2554,7 +2732,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4427147",
@@ -2603,7 +2781,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4427146",
@@ -2652,7 +2830,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -2707,7 +2885,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -2760,7 +2938,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426610",
@@ -2807,7 +2985,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426609",
@@ -2854,7 +3032,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -2907,7 +3085,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-21T21:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4317266",
@@ -2958,7 +3136,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4317265",
@@ -3009,7 +3187,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4317264",
@@ -3060,7 +3238,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4317263",
@@ -3111,7 +3289,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4317262",
@@ -3162,7 +3340,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4317261",
@@ -3213,7 +3391,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426448",
@@ -3249,7 +3427,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426447",
@@ -3285,7 +3463,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426446",
@@ -3321,7 +3499,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426439",
@@ -3357,7 +3535,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426438",
@@ -3393,7 +3571,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4426437",
@@ -3429,7 +3607,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425951",
@@ -3480,7 +3658,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425950",
@@ -3531,7 +3709,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425949",
@@ -3582,7 +3760,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425948",
@@ -3633,7 +3811,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425947",
@@ -3684,7 +3862,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425760",
@@ -3731,7 +3909,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4425759",
@@ -3778,7 +3956,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:17+00:00"
   },
   {
     "id": "wttj:4322353",
@@ -3821,7 +3999,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322352",
@@ -3864,7 +4042,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322351",
@@ -3907,7 +4085,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4293992",
@@ -3957,7 +4135,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4293991",
@@ -4007,7 +4185,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4319517",
@@ -4047,7 +4225,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/030e36fe-16b4-483a-bd3d-a16d2dc678cf?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -4056,7 +4234,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4319516",
@@ -4096,7 +4274,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/030e36fe-16b4-483a-bd3d-a16d2dc678cf?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -4105,7 +4283,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4319515",
@@ -4145,7 +4323,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/030e36fe-16b4-483a-bd3d-a16d2dc678cf?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -4154,7 +4332,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4370728",
@@ -4201,7 +4379,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4370727",
@@ -4248,7 +4426,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4370726",
@@ -4295,7 +4473,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4370725",
@@ -4342,7 +4520,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4370724",
@@ -4389,7 +4567,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322287",
@@ -4437,7 +4615,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322286",
@@ -4485,7 +4663,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322285",
@@ -4533,7 +4711,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322284",
@@ -4581,7 +4759,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4322283",
@@ -4629,91 +4807,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
-  },
-  {
-    "id": "wttj:3981027",
-    "title": "Ingénieur Cloud & DevOps GCP",
-    "company": "Pyl.tech",
-    "company_slug": "pyl-tech",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "devops",
-    "profession": null,
-    "salary": "45000–60000 EUR",
-    "experience_min_years": 3,
-    "published_at": "2026-12-09T09:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/pyl-tech/jobs/consultant-cloud-devops-sre_paris?o=PYLTE_MArg0VQ",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [],
-    "description": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de plateformes cloud qui tiennent, sur Google Cloud.\nEn tant qu’Ingénieur.e Cloud & DevOps GCP, vous mettez en place, automatisez et optimisez les infrastructures de nos clients, et vous transmettez les bonnes pratiques aux équipes.\nVous ne serez pas seul.e : vous travaillez en étroite collaboration avec nos équipes de développement et d’architecture, rattaché.e à Jérémy, notre Engineering Director, et vous vous appuyez sur notre partenariat Google Cloud.\nVos missions :\n• Concevoir & sécuriser : vous concevez et gérez des infrastructures scalables et sécurisées sur GCP. Face au client, vous assumez vos critères de choix : sécurité, coût, résilience, dette technique.\n\n• Automatiser & industrialiser : vous automatisez déploiements et configurations avec Terraform, et vous mettez en place des chaînes de CI/CD qui améliorent la qualité des livraisons.\n\n• Faire tourner l’IA en production : vous déployez et opérez les briques qui portent les cas d’usage GenAI et ML : Vertex AI, Gemini, bases vectorielles, workloads GPU/TPU.\n\n• Surveiller & optimiser : vous assurez la supervision, la maintenance et l’optimisation des environnements, et vous résolvez les incidents avec des solutions durables. Avec l’IA, cela veut aussi dire observer les chaînes d’inférence et maîtriser le coût par requête, pas seulement le coût à l’heure.\n\n• Diffuser les pratiques DevOps : vous intégrez ces pratiques dans le cycle de vie des applications avec les équipes de développement, et vous documentez processus et configurations.\n\n• Rester en veille & évangéliser : l’écosystème bouge très rapidement. Vous partagez ce qui mérite vraiment d’être adopté, en interne comme chez le client 🦸‍♂️\n\nCôté interne :\n• Partenariat : vous soutenez notre partenariat Google Cloud.\n\n• Diffusion de la culture Cloud & IA : webinars, événements co-animés avec Google, publication d’articles.\n\nEnvironnement technique (non exhaustif) :\n• Cloud : GCP principalement (Compute Engine, Cloud Storage, Cloud SQL, Cloud Run, Cloud Functions, VPC, IAM, GKE)\n\n• IaC & CI/CD : Terraform, Cloud Build, GitLab CI, GitHub Actions\n\n• Conteneurs & orchestration : Docker, Kubernetes (GKE)\n\n• IA & ML : Vertex AI, Gemini, Vertex AI Agent Builder, GPU/TPU, bases vectorielles (Vertex AI Vector Search, AlloyDB/pgvector, Qdrant)\n\n• Observabilité : Cloud Monitoring, Cloud Logging, Grafana, Prometheus\n\n• Langages : Python, Bash\n\nNous sommes partenaires Google Cloud, et nous cherchons des personnes qui ont de l’appétence pour cet écosystème mais restent ouvertes sur le reste du paysage cloud !",
-    "description_excerpt": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de plateformes cloud qui tiennent, sur Google Cloud.\nEn tant qu’Ingénieur.e Cloud & DevOps GCP, vous mettez en place, automatisez et optimisez les infrastructures de nos clients, et vous transmettez les bonnes pratiques aux équipes.\nVous ne…",
-    "profile_excerpt": "Ce qui compte pour nous :\nNous ne cherchons pas un profil parfait ! En revanche, certaines bases sont importantes.\nLà-dessus, nous ne transigeons pas :\n• Vous avez 3 ans et plus d’expérience Cloud & DevOps.\n\n• Vous avez une vraie pratique de l’infrastructure as code (Terraform)…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/ZROTSG5VUJ7DlhyubUu2DmR9qvw9bx39CGrkTxpXdhw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83OTI5LzE3NjYzOS8zNDdiNzRlOC0zOGJkLTRkMTQtOGI0ZS1hMjczODk0NThhZWYucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 2-3 jours de télétravail",
-      "Prime de cooptation",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Financement des certifications"
-    ],
-    "benefits_count": 9,
-    "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
-  },
-  {
-    "id": "wttj:3980939",
-    "title": "Architecte Cloud & Devops GCP",
-    "company": "Pyl.tech",
-    "company_slug": "pyl-tech",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "devops",
-    "profession": null,
-    "salary": "60000–85000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-12-09T09:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/pyl-tech/jobs/architecte-cloud-senior_paris?o=PYLTE_lr8O788",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [],
-    "description": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de leurs plateformes cloud sur Google Cloud.\nEn tant qu’Architecte Cloud & DevOps GCP, vous concevez les infrastructures de nos clients et vous les menez jusqu’à la production : vous cadrez, vous architecturez, vous construisez, vous transmettez.\nEn pratique, comptez environ 90 % de temps projet client (ateliers, cadrage, architecture, build) et 10 % de contribution interne (avant-vente, partenariat, montée en compétence des équipes).\nVous ne serez pas seul.e : vous rejoignez une équipe d’experts, rattaché.e à Jérémy, notre Engineering Director, et vous vous appuyez sur notre partenariat Google Cloud.\nVos missions :\n• Écouter & cadrer : vous allez sur le terrain avec les équipes de développement, les équipes d’opérations et les décideurs. Vous comprenez leurs besoins réels et vous les traduisez en exigences d’architecture.\n\n• Concevoir & architecturer : vous concevez des architectures robustes sur GCP, des landing zones (organisation, réseau, IAM) jusqu’aux services applicatifs (GKE, Cloud Run, Cloud SQL…). Vous menez aussi les migrations vers Google Cloud, et vous assumez vos arbitrages face au client : sécurité, coût, résilience, dette technique.\n\n• Industrialiser & livrer : vous automatisez les environnements avec l’infrastructure as code (Terraform), vous mettez en place des chaînes de CI/CD qui tiennent la charge et vous accompagnez la mise en production.\n\n• Porter l’IA en production : vous construisez l’infrastructure dont les cas d’usage GenAI et ML ont besoin : Vertex AI, Gemini, bases vectorielles, workloads GPU/TPU, réseau et quotas.\n\n• Sécuriser & optimiser : vous garantissez la sécurité, la conformité et la gouvernance des environnements. Cela couvre IAM, le cloisonnement des environnements d’inférence et la traçabilité des appels aux modèles. Vous pilotez aussi les performances et les coûts.\n\n• Rester en veille & évangéliser : l’écosystème bouge très rapidement. Vous partagez ce qui mérite vraiment d’être adopté, en interne comme chez le client 🦸‍♂️\n\nCôté interne :\n• Avant-vente : vous contribuez au volet technique des réponses aux appels d’offres, avec une vraie fibre commerciale.\n\n• Partenariat : vous soutenez notre partenariat Google Cloud (certifications, spécialisations, projets communs).\n\n• Diffusion de la culture Cloud & IA : webinars, événements co-animés avec Google, publication d’articles.\n\nEnvironnement technique (non exhaustif) :\n• Cloud : GCP principalement (Compute Engine, VPC, Cloud SQL, Cloud Storage, Cloud CDN, IAM, Cloud Run, Cloud Functions, GKE, BigQuery)\n\n• IaC & CI/CD : Terraform, Cloud Build, GitLab CI, GitHub Actions\n\n• Conteneurs & orchestration : Docker, Kubernetes (GKE)\n\n• IA & ML : Vertex AI, Gemini, Vertex AI Agent Builder, GPU/TPU, bases vectorielles (Vertex AI Vector Search, AlloyDB/pgvector, Qdrant)\n\n• Observabilité : Cloud Monitoring, Cloud Logging, Grafana, Prometheus\n\n• Langages : Python, Bash\n\nNous sommes partenaires Google Cloud, et nous cherchons des personnes qui ont de l’appétence pour cet écosystème mais restent ouvertes sur le reste du paysage cloud !",
-    "description_excerpt": "Chez Pyl.Tech, nous accompagnons nos clients, de la startup au grand compte, dans la construction de leurs plateformes cloud sur Google Cloud.\nEn tant qu’Architecte Cloud & DevOps GCP, vous concevez les infrastructures de nos clients et vous les menez jusqu’à la production : vous cadrez, vous architecturez, vous construisez, vous…",
-    "profile_excerpt": "Ce qui compte pour nous :\nNous ne cherchons pas un profil parfait !\nEn revanche, certaines bases sont importantes.\nLà-dessus, nous ne transigeons pas :\n• Vous avez 5 ans et plus d’expérience sur l’infrastructure cloud, dont une vraie pratique de l’architecture, avec de solides…",
-    "experience": "5–7 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/ZROTSG5VUJ7DlhyubUu2DmR9qvw9bx39CGrkTxpXdhw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83OTI5LzE3NjYzOS8zNDdiNzRlOC0zOGJkLTRkMTQtOGI0ZS1hMjczODk0NThhZWYucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 2-3 jours de télétravail",
-      "Prime de cooptation",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Financement des certifications"
-    ],
-    "benefits_count": 9,
-    "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4422939",
@@ -4750,7 +4844,7 @@
       "Sens de l’observation",
       "Aptitude à résoudre les problèmes"
     ],
-    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\n\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join the team building the foundation behind every Pigment AI agent: agent harness and UI, large-context memory and retrieval, MCP connectors to third-party tools, and model training and evaluation.\n\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n• Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n• Work on AI features built on top of the Pigment computation engine that provides determinism, auditbility and data visualizations\n• Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\n\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong python skills\n• Built and shipped complex LLM-based products and agents to production, and kept them reliable\n• Hands-on with agent orchestration frameworks (LangGraph, Temporal or equivalent)\n• Experience running systems in enterprise production: scaling to thousands of customers, security, privacy\n• Built and maintained monitoring and observability (e.g. Prometheus, Grafana)\n• Able to deploy and run agents independently (containers, LangSmith), without a SRE each time\n• Product-oriented: you turn a user need into a simple technical solution\n• Strong problem-solving, independence and communication\nNice to have\n• Evaluation and benchmarking, including building evaluation pipelines\n• Kubernetes\n• Knowledge of recent agent developments\n\nWhat you will get\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New York, San Francisco, Toronto, Paris, and London\n• High-end equipment (based on stock/availability) to do your work in th",
+    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 800+ across Paris, London, Frankfurt, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\n\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join the team building the foundation behind every Pigment AI agent: agent harness and UI, large-context memory and retrieval, MCP connectors to third-party tools, and model training and evaluation.\n\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n• Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n• Work on AI features built on top of the Pigment computation engine that provides determinism, auditbility and data visualizations\n• Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\n\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong python skills\n• Built and shipped complex LLM-based products and agents to production, and kept them reliable\n• Hands-on with agent orchestration frameworks (LangGraph, Temporal or equivalent)\n• Experience running systems in enterprise production: scaling to thousands of customers, security, privacy\n• Built and maintained monitoring and observability (e.g. Prometheus, Grafana)\n• Able to deploy and run agents independently (containers, LangSmith), without a SRE each time\n• Product-oriented: you turn a user need into a simple technical solution\n• Strong problem-solving, independence and communication\nNice to have\n• Evaluation and benchmarking, including building evaluation pipelines\n• Kubernetes\n• Knowledge of recent agent developments\n\nWhat you will get\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New York, San Francisco, Toronto, Paris, and London\n• High-end equipment (based on stock/availability) to do your",
     "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic…",
     "profile_excerpt": null,
     "experience": null,
@@ -4762,7 +4856,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4422938",
@@ -4799,7 +4893,7 @@
       "Sens de l’observation",
       "Aptitude à résoudre les problèmes"
     ],
-    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\n\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join the team building the foundation behind every Pigment AI agent: agent harness and UI, large-context memory and retrieval, MCP connectors to third-party tools, and model training and evaluation.\n\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n• Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n• Work on AI features built on top of the Pigment computation engine that provides determinism, auditbility and data visualizations\n• Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\n\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong python skills\n• Built and shipped complex LLM-based products and agents to production, and kept them reliable\n• Hands-on with agent orchestration frameworks (LangGraph, Temporal or equivalent)\n• Experience running systems in enterprise production: scaling to thousands of customers, security, privacy\n• Built and maintained monitoring and observability (e.g. Prometheus, Grafana)\n• Able to deploy and run agents independently (containers, LangSmith), without a SRE each time\n• Product-oriented: you turn a user need into a simple technical solution\n• Strong problem-solving, independence and communication\nNice to have\n• Evaluation and benchmarking, including building evaluation pipelines\n• Kubernetes\n• Knowledge of recent agent developments\n\nWhat you will get\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New York, San Francisco, Toronto, Paris, and London\n• High-end equipment (based on stock/availability) to do your work in th",
+    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 800+ across Paris, London, Frankfurt, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\n\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join the team building the foundation behind every Pigment AI agent: agent harness and UI, large-context memory and retrieval, MCP connectors to third-party tools, and model training and evaluation.\n\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n• Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n• Work on AI features built on top of the Pigment computation engine that provides determinism, auditbility and data visualizations\n• Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\n\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong python skills\n• Built and shipped complex LLM-based products and agents to production, and kept them reliable\n• Hands-on with agent orchestration frameworks (LangGraph, Temporal or equivalent)\n• Experience running systems in enterprise production: scaling to thousands of customers, security, privacy\n• Built and maintained monitoring and observability (e.g. Prometheus, Grafana)\n• Able to deploy and run agents independently (containers, LangSmith), without a SRE each time\n• Product-oriented: you turn a user need into a simple technical solution\n• Strong problem-solving, independence and communication\nNice to have\n• Evaluation and benchmarking, including building evaluation pipelines\n• Kubernetes\n• Knowledge of recent agent developments\n\nWhat you will get\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New York, San Francisco, Toronto, Paris, and London\n• High-end equipment (based on stock/availability) to do your",
     "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic…",
     "profile_excerpt": null,
     "experience": null,
@@ -4811,7 +4905,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4421437",
@@ -4853,7 +4947,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:1209315",
@@ -4908,7 +5002,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:1209314",
@@ -4963,7 +5057,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:1209313",
@@ -5018,7 +5112,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:1209312",
@@ -5073,7 +5167,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:1209311",
@@ -5128,7 +5222,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4219101",
@@ -5232,7 +5326,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4207050",
@@ -5294,7 +5388,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:3560356",
@@ -5339,7 +5433,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:3560355",
@@ -5384,7 +5478,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:3560354",
@@ -5429,7 +5523,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4416958",
@@ -5478,7 +5572,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4416079",
@@ -5527,7 +5621,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4416078",
@@ -5576,7 +5670,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4414742",
@@ -5616,7 +5710,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4412910",
@@ -5667,7 +5761,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4303661",
@@ -5724,7 +5818,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4303660",
@@ -5781,7 +5875,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4304429",
@@ -5890,7 +5984,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4411518",
@@ -5938,7 +6032,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:4303880",
@@ -5990,7 +6084,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4302366",
@@ -6047,7 +6141,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -6100,7 +6194,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:18+00:00"
   },
   {
     "id": "wttj:3460868",
@@ -6146,7 +6240,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:3460867",
@@ -6192,7 +6286,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:3460866",
@@ -6238,7 +6332,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4409810",
@@ -6279,7 +6373,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4370740",
@@ -6326,7 +6420,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4370739",
@@ -6373,7 +6467,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4370738",
@@ -6420,7 +6514,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4370737",
@@ -6467,7 +6561,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4370736",
@@ -6514,7 +6608,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:2612768",
@@ -6565,7 +6659,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:2612767",
@@ -6616,7 +6710,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:2612766",
@@ -6667,7 +6761,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:2612765",
@@ -6718,7 +6812,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4316022",
@@ -6850,7 +6944,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:2921987",
@@ -6916,7 +7010,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4405215",
@@ -6971,7 +7065,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4405214",
@@ -7026,7 +7120,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4309220",
@@ -7079,7 +7173,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4309219",
@@ -7132,7 +7226,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4186102",
@@ -7182,7 +7276,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4186101",
@@ -7232,7 +7326,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4186100",
@@ -7282,7 +7376,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4186099",
@@ -7332,7 +7426,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4186098",
@@ -7382,7 +7476,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4186097",
@@ -7432,7 +7526,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:19+00:00"
   },
   {
     "id": "wttj:4073284",
@@ -7490,7 +7584,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4073283",
@@ -7548,7 +7642,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4073282",
@@ -7606,7 +7700,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4073281",
@@ -7664,7 +7758,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4073280",
@@ -7722,7 +7816,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4403154",
@@ -7772,7 +7866,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4403025",
@@ -7823,7 +7917,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4400844",
@@ -7881,7 +7975,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4166461",
@@ -7944,7 +8038,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4166460",
@@ -8007,7 +8101,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4166459",
@@ -8070,7 +8164,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4166458",
@@ -8133,7 +8227,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4166457",
@@ -8196,7 +8290,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4166456",
@@ -8259,7 +8353,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3268652",
@@ -8305,7 +8399,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3268651",
@@ -8351,7 +8445,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3268650",
@@ -8397,7 +8491,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4296899",
@@ -8436,7 +8530,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4400746",
@@ -8490,7 +8584,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4399058",
@@ -8543,7 +8637,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4399057",
@@ -8596,7 +8690,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4398653",
@@ -8656,7 +8750,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4398652",
@@ -8716,7 +8810,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4398651",
@@ -8776,7 +8870,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4398650",
@@ -8836,7 +8930,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4179046",
@@ -8880,7 +8974,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4179045",
@@ -8924,7 +9018,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4179044",
@@ -8968,7 +9062,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4396522",
@@ -9017,7 +9111,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -9063,7 +9157,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -9109,7 +9203,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4319514",
@@ -9147,7 +9241,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/ab9b7e0e-abe6-438a-8e47-44934c2b07a8?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -9156,7 +9250,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4319513",
@@ -9194,7 +9288,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/ab9b7e0e-abe6-438a-8e47-44934c2b07a8?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -9203,7 +9297,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4319512",
@@ -9241,7 +9335,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/ab9b7e0e-abe6-438a-8e47-44934c2b07a8?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -9250,7 +9344,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4280490",
@@ -9303,7 +9397,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4280489",
@@ -9356,7 +9450,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4288809",
@@ -9414,7 +9508,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4337860",
@@ -9459,7 +9553,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4337859",
@@ -9504,7 +9598,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4337858",
@@ -9549,7 +9643,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4337857",
@@ -9594,7 +9688,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4337856",
@@ -9639,7 +9733,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3039617",
@@ -9691,7 +9785,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3039616",
@@ -9743,7 +9837,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3039615",
@@ -9795,7 +9889,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3039614",
@@ -9847,7 +9941,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3039613",
@@ -9899,7 +9993,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:3039612",
@@ -9951,7 +10045,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:20+00:00"
   },
   {
     "id": "wttj:4179201",
@@ -10002,7 +10096,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4391100",
@@ -10048,7 +10142,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4390980",
@@ -10097,7 +10191,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:30+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4390898",
@@ -10184,7 +10278,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4223236",
@@ -10241,139 +10335,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
-  },
-  {
-    "id": "wttj:4388404",
-    "title": "Développeur Senior Java H/F - GreenTech",
-    "company": "Bluecoders",
-    "company_slug": "bluecoders",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "55000–65000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-11-18T07:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/bluecoders/jobs/developpeur-senior-java-h-f_paris?o=BLUEC_3ZVwGAj",
-    "source": "wttj",
-    "stack": [
-      "Java",
-      "Kubernetes",
-      "Spring-Boot",
-      "TypeScript",
-      "Angular"
-    ],
-    "soft_skills": [
-      "Aptitude à résoudre les problèmes"
-    ],
-    "description": "Les missions\nLe ou la développeur·se senior aura pour missions de :\n• Concevoir et développer de nouvelles fonctionnalités en Java / Spring Boot et Angular, sur une architecture en microservices déployée sur Kubernetes.\n• Consacrer l’essentiel de son temps à l’innovation, avec une part de refonte, d’architecture et de résolution de bugs.\n• Participer au cadrage avec le produit : comprendre le besoin, challenger, proposer et rédiger des specs.\n• Prendre part à la maintenance, qui tourne régulièrement au sein de l’équipe.\n• Utiliser les process et agents IA déjà en place, en gardant un esprit critique et une réflexion produit.",
-    "description_excerpt": "Les missions\nLe ou la développeur·se senior aura pour missions de :\n• Concevoir et développer de nouvelles fonctionnalités en Java / Spring Boot et Angular, sur une architecture en microservices déployée sur Kubernetes.\n• Consacrer l’essentiel de son temps à l’innovation, avec une part de refonte, d’architecture et de résolution de…",
-    "profile_excerpt": "Le profil recherché\n• Au moins 7 ans d’expérience en développement.\n• Une très bonne maîtrise de Java / Spring Boot et d’Angular / TypeScript. L’expérience de Kubernetes et des microservices est un plus.\n• Bac+5, idéalement en école d’ingénieur.\n• Une vraie culture produit : une…",
-    "experience": "5–7 ans",
-    "education_level": "no_diploma",
-    "remote_detail": "full remote",
-    "apply_url": "https://api-v2-multidiff.xtramile.io/collect/0268b463a262a3106fa1649ecdbd5f21",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gGEk44v9sbgAH0TeOyuJsDeai2XPh1XY36RVFwrYfPw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8yMDYwLzE0Nzg1My9iZDZmMzUyMC03ZjllLTRkYzYtYWVlNy1hY2U2MjQ3MjMwMjYucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
-  },
-  {
-    "id": "wttj:4388403",
-    "title": "Développeur Senior Java H/F - GreenTech",
-    "company": "Bluecoders",
-    "company_slug": "bluecoders",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "55000–65000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-11-18T07:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/bluecoders/jobs/developpeur-senior-java-h-f_paris?o=BLUEC_3ZVwGAj",
-    "source": "wttj",
-    "stack": [
-      "Java",
-      "Kubernetes",
-      "Spring-Boot",
-      "TypeScript",
-      "Angular"
-    ],
-    "soft_skills": [
-      "Aptitude à résoudre les problèmes"
-    ],
-    "description": "Les missions\nLe ou la développeur·se senior aura pour missions de :\n• Concevoir et développer de nouvelles fonctionnalités en Java / Spring Boot et Angular, sur une architecture en microservices déployée sur Kubernetes.\n• Consacrer l’essentiel de son temps à l’innovation, avec une part de refonte, d’architecture et de résolution de bugs.\n• Participer au cadrage avec le produit : comprendre le besoin, challenger, proposer et rédiger des specs.\n• Prendre part à la maintenance, qui tourne régulièrement au sein de l’équipe.\n• Utiliser les process et agents IA déjà en place, en gardant un esprit critique et une réflexion produit.",
-    "description_excerpt": "Les missions\nLe ou la développeur·se senior aura pour missions de :\n• Concevoir et développer de nouvelles fonctionnalités en Java / Spring Boot et Angular, sur une architecture en microservices déployée sur Kubernetes.\n• Consacrer l’essentiel de son temps à l’innovation, avec une part de refonte, d’architecture et de résolution de…",
-    "profile_excerpt": "Le profil recherché\n• Au moins 7 ans d’expérience en développement.\n• Une très bonne maîtrise de Java / Spring Boot et d’Angular / TypeScript. L’expérience de Kubernetes et des microservices est un plus.\n• Bac+5, idéalement en école d’ingénieur.\n• Une vraie culture produit : une…",
-    "experience": "5–7 ans",
-    "education_level": "no_diploma",
-    "remote_detail": "full remote",
-    "apply_url": "https://api-v2-multidiff.xtramile.io/collect/0268b463a262a3106fa1649ecdbd5f21",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gGEk44v9sbgAH0TeOyuJsDeai2XPh1XY36RVFwrYfPw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8yMDYwLzE0Nzg1My9iZDZmMzUyMC03ZjllLTRkYzYtYWVlNy1hY2U2MjQ3MjMwMjYucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
-  },
-  {
-    "id": "wttj:4388402",
-    "title": "Développeur Senior Java H/F - GreenTech",
-    "company": "Bluecoders",
-    "company_slug": "bluecoders",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "55000–65000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-11-18T07:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/bluecoders/jobs/developpeur-senior-java-h-f_paris?o=BLUEC_3ZVwGAj",
-    "source": "wttj",
-    "stack": [
-      "Java",
-      "Kubernetes",
-      "Spring-Boot",
-      "TypeScript",
-      "Angular"
-    ],
-    "soft_skills": [
-      "Aptitude à résoudre les problèmes"
-    ],
-    "description": "Les missions\nLe ou la développeur·se senior aura pour missions de :\n• Concevoir et développer de nouvelles fonctionnalités en Java / Spring Boot et Angular, sur une architecture en microservices déployée sur Kubernetes.\n• Consacrer l’essentiel de son temps à l’innovation, avec une part de refonte, d’architecture et de résolution de bugs.\n• Participer au cadrage avec le produit : comprendre le besoin, challenger, proposer et rédiger des specs.\n• Prendre part à la maintenance, qui tourne régulièrement au sein de l’équipe.\n• Utiliser les process et agents IA déjà en place, en gardant un esprit critique et une réflexion produit.",
-    "description_excerpt": "Les missions\nLe ou la développeur·se senior aura pour missions de :\n• Concevoir et développer de nouvelles fonctionnalités en Java / Spring Boot et Angular, sur une architecture en microservices déployée sur Kubernetes.\n• Consacrer l’essentiel de son temps à l’innovation, avec une part de refonte, d’architecture et de résolution de…",
-    "profile_excerpt": "Le profil recherché\n• Au moins 7 ans d’expérience en développement.\n• Une très bonne maîtrise de Java / Spring Boot et d’Angular / TypeScript. L’expérience de Kubernetes et des microservices est un plus.\n• Bac+5, idéalement en école d’ingénieur.\n• Une vraie culture produit : une…",
-    "experience": "5–7 ans",
-    "education_level": "no_diploma",
-    "remote_detail": "full remote",
-    "apply_url": "https://api-v2-multidiff.xtramile.io/collect/0268b463a262a3106fa1649ecdbd5f21",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gGEk44v9sbgAH0TeOyuJsDeai2XPh1XY36RVFwrYfPw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8yMDYwLzE0Nzg1My9iZDZmMzUyMC03ZjllLTRkYzYtYWVlNy1hY2U2MjQ3MjMwMjYucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4386332",
@@ -10418,7 +10380,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4386215",
@@ -10509,7 +10471,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4385277",
@@ -10558,7 +10520,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4385276",
@@ -10607,7 +10569,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4385275",
@@ -10656,7 +10618,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4384769",
@@ -10701,7 +10663,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4384768",
@@ -10746,7 +10708,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4384767",
@@ -10791,7 +10753,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:3619064",
@@ -10842,7 +10804,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:495541",
@@ -10893,7 +10855,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:495540",
@@ -10944,7 +10906,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4169849",
@@ -10991,7 +10953,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4169848",
@@ -11038,7 +11000,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -11082,7 +11044,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4379399",
@@ -11135,7 +11097,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4379398",
@@ -11188,7 +11150,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4379397",
@@ -11221,7 +11183,7 @@
       "Gestion de carrière",
       "Stratégies SEO/SEM"
     ],
-    "description": "Team Leader SEO/GEO\nRemote (France) | 45-65K€ + Participation\n🌐 Contexte & Ambition\nLe pôle SEO d’Ad’s up Consulting regroupe 25 consultants et gère une centaine de comptes (Red Bull, Audible, KparK, OVH, SVR, etc.). Dans un marché du Search en pleine mutation (IA, AIO, GEO, Global Search,...), nous renforçons notre structure d'encadrement.\nTon rôle est double : piloter une équipe de 3 à 5 consultants pour assurer leur montée en compétences et garantir la qualité des stratégies SEO/GEO délivrées sur un portefeuille de clients premium.\n💡 Pourquoi nous rejoindre ?\n• Expertise technique réelle : Tu travailles sur des sujets de pointe (GEO, SEO, Global Search, maillage interne automatisé, exploitation des LLMs) avec des moyens techniques dédiés.\n\n• Management de proximité : Tu as un impact direct sur la trajectoire de carrière de ton équipe (recrutement, coaching, évaluation).\n\n• Vision transverse : Tu évolues dans un écosystème global (SEA, Social, Data, UX) permettant de construire des stratégies d'acquisition cohérentes.\n\n• Cadre structuré : Tu rejoins un pôle mature au sein du Groupe EDG, alliant méthodologie d'agence et agilité technique.\n\n🎯 Répartition de tes enjeux\n• 40% Management & Direction de pôle : Encadrement quotidien, suivi de la charge de travail, entretiens annuels et recrutement.\n\n• 30% Stratégie & Conseil Client : Conception de feuilles de route SEO complexes et présentation des résultats aux directions marketing.\n\n• 20% Développement Commercial : Réponses aux appels d’offres et identification de leviers de croissance sur ton portefeuille.\n\n• 10% Veille & R&D : Participation à l'évolution de l'offre SEO/GEO de l'agence face aux changements d'algorithmes et du marché.\n\n📈 Ta trajectoire\n• 30 jours : Onboarding technique, passation du portefeuille et premier contact individuel avec ton équipe.\n\n• 60 jours : Autonomie sur le pilotage de la rentabilité de ton pôle et validation des premières stratégies produites par tes consultants.\n\n• 90 jours : Rôle de référent établi. Tu contribues activement aux gains de nouveaux budgets et à l'optimisation des process internes.\n\n👤 Ton profil\n• Expérience : 5 ans minimum en SEO (agence ou annonceur) avec une première expérience de management d'équipe.\n\n• Technique : Maîtrise avancée des outils SEO (Screaming Frog, Google Search Console, Semrush, Botify) et des enjeux liés au JS / log analysis.\n\n• Leadership : Capacité à déléguer, à fixer des objectifs clairs et à vulgariser des sujets techniques pour des interlocuteurs non-experts.\n\n• Soft Skills : Rigueur opérationnelle, sens du business et capacité d'analyse de données (Looker Studio, GA4).\n\n💼 Ton Package & Ton cadre\n• Salaire : 45-65K€ (selon expérience) + Prime de participation.\n\n• Télétravail : Full remote envisageable.\n\n• Bureaux : Paris 11e.\n\n• Avantages : RCR, mutuelle Generation, tickets restaurant Edenred+, pass Wellpass.\n\n⚙️ Ton processus de recrutement\n• Test Assessfirst : Analyse des soft skills et de l'adéquation au management.\n\n• Entretien RH (30 min) : Premier échange sur ton parcours et tes motivations.\n\n• Entretien Métier (30 min) : Échange technique et managérial avec le Head of SEO.\n\n• Cas pratique : Présentation d'une recommandation stratégique et résolution d'une problématique management.\n\n• Offre 🤞🏻\n\nRejoindre Ad’s up Consulting\nDans un écosystème digital en constante mutation — où la data et l’intelligence artificielle redéfinissent chaque jour les codes du marketing — Ad’s up Consulting (European Digital Group), cabinet de conseil spécialisé en performances digitales, aide les marques à transformer la complexité en performance depuis 2012.\nNotre approche ?\nUne vision data-driven, portée par la technologie et l’intelligence collective.\nChez Ad’s up, les chiffres guident les idées, et les équipes pluridisciplinaires les transforment en leviers de croissance.\nTu évolueras au cœur d’un collectif de 140 experts passionnés de Paid Media, SEO, Création, Data & IA, réunis par quatre valeurs fortes :\n👉 Performance",
+    "description": "Team Leader SEO/GEO\nRemote (France) | 45-65K€ + Participation\n🌐 Contexte & Ambition\nLe pôle SEO d’Ad’s up Consulting regroupe 25 consultants et gère une centaine de comptes (Red Bull, Audible, KparK, OVH, SVR, etc.). Dans un marché du Search en pleine mutation (IA, AIO, GEO, Global Search,...), nous renforçons notre structure d'encadrement.\nTon rôle est double : piloter une équipe de 3 à 5 consultants pour assurer leur montée en compétences et garantir la qualité des stratégies SEO/GEO délivrées sur un portefeuille de clients premium.\n💡 Pourquoi nous rejoindre ?\n• Expertise technique réelle : Tu travailles sur des sujets de pointe (GEO, SEO, Global Search, maillage interne automatisé, exploitation des LLMs) avec des moyens techniques dédiés.\n\n• Management de proximité : Tu as un impact direct sur la trajectoire de carrière de ton équipe (recrutement, coaching, évaluation).\n\n• Vision transverse : Tu évolues dans un écosystème global (SEA, Social, Data, UX) permettant de construire des stratégies d'acquisition cohérentes.\n\n• Cadre structuré : Tu rejoins un pôle mature au sein du Groupe EDG, alliant méthodologie d'agence et agilité technique.\n\n🎯 Répartition de tes enjeux\n• 40% Management & Direction de pôle : Encadrement quotidien, suivi de la charge de travail, entretiens annuels et recrutement.\n\n• 30% Stratégie & Conseil Client : Conception de feuilles de route SEO complexes et présentation des résultats aux directions marketing.\n\n• 20% Développement Commercial : Réponses aux appels d’offres et identification de leviers de croissance sur ton portefeuille.\n\n• 10% Veille & R&D : Participation à l'évolution de l'offre SEO/GEO de l'agence face aux changements d'algorithmes et du marché.\n\n📈 Ta trajectoire\n• 30 jours : Onboarding technique, passation du portefeuille et premier contact individuel avec ton équipe.\n\n• 60 jours : Autonomie sur le pilotage de la rentabilité de ton pôle et validation des premières stratégies produites par tes consultants.\n\n• 90 jours : Rôle de référent établi. Tu contribues activement aux gains de nouveaux budgets et à l'optimisation des process internes.\n\n👤 Ton profil\n• Expérience : 5 ans minimum en SEO (agence ou annonceur) avec une première expérience de management d'équipe.\n\n• Technique : Maîtrise avancée des outils SEO (Screaming Frog, Google Search Console, Semrush, Botify) et des enjeux liés au JS / log analysis.\n\n• Leadership : Capacité à déléguer, à fixer des objectifs clairs et à vulgariser des sujets techniques pour des interlocuteurs non-experts.\n\n• Soft Skills : Rigueur opérationnelle, sens du business et capacité d'analyse de données (Looker Studio, GA4).\n\n💼 Ton Package & Ton cadre\n• Salaire : 45-65K€ (selon expérience) + Prime de participation.\n\n• Télétravail : Full remote envisageable.\n\n• Bureaux : Paris 2e.\n\n• Avantages : RCR, mutuelle Generation, tickets restaurant Edenred+, pass Wellpass.\n\n⚙️ Ton processus de recrutement\n• Test Assessfirst : Analyse des soft skills et de l'adéquation au management.\n\n• Entretien RH (30 min) : Premier échange sur ton parcours et tes motivations.\n\n• Entretien Métier (30 min) : Échange technique et managérial avec le Head of SEO.\n\n• Cas pratique : Présentation d'une recommandation stratégique et résolution d'une problématique management.\n\n• Offre 🤞🏻\n\nRejoindre Ad’s up Consulting\nDans un écosystème digital en constante mutation — où la data et l’intelligence artificielle redéfinissent chaque jour les codes du marketing — Ad’s up Consulting (European Digital Group), cabinet de conseil spécialisé en performances digitales, aide les marques à transformer la complexité en performance depuis 2012.\nNotre approche ?\nUne vision data-driven, portée par la technologie et l’intelligence collective.\nChez Ad’s up, les chiffres guident les idées, et les équipes pluridisciplinaires les transforment en leviers de croissance.\nTu évolueras au cœur d’un collectif de 140 experts passionnés de Paid Media, SEO, Création, Data & IA, réunis par quatre valeurs fortes :\n👉 Performance,",
     "description_excerpt": "Team Leader SEO/GEO\nRemote (France) | 45-65K€ + Participation\n🌐 Contexte & Ambition\nLe pôle SEO d’Ad’s up Consulting regroupe 25 consultants et gère une centaine de comptes (Red Bull, Audible, KparK, OVH, SVR, etc.). Dans un marché du Search en pleine mutation (IA, AIO, GEO, Global Search,...), nous renforçons notre structure…",
     "profile_excerpt": null,
     "experience": null,
@@ -11238,7 +11200,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4379396",
@@ -11271,7 +11233,7 @@
       "Gestion de carrière",
       "Stratégies SEO/SEM"
     ],
-    "description": "Team Leader SEO/GEO\nRemote (France) | 45-65K€ + Participation\n🌐 Contexte & Ambition\nLe pôle SEO d’Ad’s up Consulting regroupe 25 consultants et gère une centaine de comptes (Red Bull, Audible, KparK, OVH, SVR, etc.). Dans un marché du Search en pleine mutation (IA, AIO, GEO, Global Search,...), nous renforçons notre structure d'encadrement.\nTon rôle est double : piloter une équipe de 3 à 5 consultants pour assurer leur montée en compétences et garantir la qualité des stratégies SEO/GEO délivrées sur un portefeuille de clients premium.\n💡 Pourquoi nous rejoindre ?\n• Expertise technique réelle : Tu travailles sur des sujets de pointe (GEO, SEO, Global Search, maillage interne automatisé, exploitation des LLMs) avec des moyens techniques dédiés.\n\n• Management de proximité : Tu as un impact direct sur la trajectoire de carrière de ton équipe (recrutement, coaching, évaluation).\n\n• Vision transverse : Tu évolues dans un écosystème global (SEA, Social, Data, UX) permettant de construire des stratégies d'acquisition cohérentes.\n\n• Cadre structuré : Tu rejoins un pôle mature au sein du Groupe EDG, alliant méthodologie d'agence et agilité technique.\n\n🎯 Répartition de tes enjeux\n• 40% Management & Direction de pôle : Encadrement quotidien, suivi de la charge de travail, entretiens annuels et recrutement.\n\n• 30% Stratégie & Conseil Client : Conception de feuilles de route SEO complexes et présentation des résultats aux directions marketing.\n\n• 20% Développement Commercial : Réponses aux appels d’offres et identification de leviers de croissance sur ton portefeuille.\n\n• 10% Veille & R&D : Participation à l'évolution de l'offre SEO/GEO de l'agence face aux changements d'algorithmes et du marché.\n\n📈 Ta trajectoire\n• 30 jours : Onboarding technique, passation du portefeuille et premier contact individuel avec ton équipe.\n\n• 60 jours : Autonomie sur le pilotage de la rentabilité de ton pôle et validation des premières stratégies produites par tes consultants.\n\n• 90 jours : Rôle de référent établi. Tu contribues activement aux gains de nouveaux budgets et à l'optimisation des process internes.\n\n👤 Ton profil\n• Expérience : 5 ans minimum en SEO (agence ou annonceur) avec une première expérience de management d'équipe.\n\n• Technique : Maîtrise avancée des outils SEO (Screaming Frog, Google Search Console, Semrush, Botify) et des enjeux liés au JS / log analysis.\n\n• Leadership : Capacité à déléguer, à fixer des objectifs clairs et à vulgariser des sujets techniques pour des interlocuteurs non-experts.\n\n• Soft Skills : Rigueur opérationnelle, sens du business et capacité d'analyse de données (Looker Studio, GA4).\n\n💼 Ton Package & Ton cadre\n• Salaire : 45-65K€ (selon expérience) + Prime de participation.\n\n• Télétravail : Full remote envisageable.\n\n• Bureaux : Paris 11e.\n\n• Avantages : RCR, mutuelle Generation, tickets restaurant Edenred+, pass Wellpass.\n\n⚙️ Ton processus de recrutement\n• Test Assessfirst : Analyse des soft skills et de l'adéquation au management.\n\n• Entretien RH (30 min) : Premier échange sur ton parcours et tes motivations.\n\n• Entretien Métier (30 min) : Échange technique et managérial avec le Head of SEO.\n\n• Cas pratique : Présentation d'une recommandation stratégique et résolution d'une problématique management.\n\n• Offre 🤞🏻\n\nRejoindre Ad’s up Consulting\nDans un écosystème digital en constante mutation — où la data et l’intelligence artificielle redéfinissent chaque jour les codes du marketing — Ad’s up Consulting (European Digital Group), cabinet de conseil spécialisé en performances digitales, aide les marques à transformer la complexité en performance depuis 2012.\nNotre approche ?\nUne vision data-driven, portée par la technologie et l’intelligence collective.\nChez Ad’s up, les chiffres guident les idées, et les équipes pluridisciplinaires les transforment en leviers de croissance.\nTu évolueras au cœur d’un collectif de 140 experts passionnés de Paid Media, SEO, Création, Data & IA, réunis par quatre valeurs fortes :\n👉 Performance",
+    "description": "Team Leader SEO/GEO\nRemote (France) | 45-65K€ + Participation\n🌐 Contexte & Ambition\nLe pôle SEO d’Ad’s up Consulting regroupe 25 consultants et gère une centaine de comptes (Red Bull, Audible, KparK, OVH, SVR, etc.). Dans un marché du Search en pleine mutation (IA, AIO, GEO, Global Search,...), nous renforçons notre structure d'encadrement.\nTon rôle est double : piloter une équipe de 3 à 5 consultants pour assurer leur montée en compétences et garantir la qualité des stratégies SEO/GEO délivrées sur un portefeuille de clients premium.\n💡 Pourquoi nous rejoindre ?\n• Expertise technique réelle : Tu travailles sur des sujets de pointe (GEO, SEO, Global Search, maillage interne automatisé, exploitation des LLMs) avec des moyens techniques dédiés.\n\n• Management de proximité : Tu as un impact direct sur la trajectoire de carrière de ton équipe (recrutement, coaching, évaluation).\n\n• Vision transverse : Tu évolues dans un écosystème global (SEA, Social, Data, UX) permettant de construire des stratégies d'acquisition cohérentes.\n\n• Cadre structuré : Tu rejoins un pôle mature au sein du Groupe EDG, alliant méthodologie d'agence et agilité technique.\n\n🎯 Répartition de tes enjeux\n• 40% Management & Direction de pôle : Encadrement quotidien, suivi de la charge de travail, entretiens annuels et recrutement.\n\n• 30% Stratégie & Conseil Client : Conception de feuilles de route SEO complexes et présentation des résultats aux directions marketing.\n\n• 20% Développement Commercial : Réponses aux appels d’offres et identification de leviers de croissance sur ton portefeuille.\n\n• 10% Veille & R&D : Participation à l'évolution de l'offre SEO/GEO de l'agence face aux changements d'algorithmes et du marché.\n\n📈 Ta trajectoire\n• 30 jours : Onboarding technique, passation du portefeuille et premier contact individuel avec ton équipe.\n\n• 60 jours : Autonomie sur le pilotage de la rentabilité de ton pôle et validation des premières stratégies produites par tes consultants.\n\n• 90 jours : Rôle de référent établi. Tu contribues activement aux gains de nouveaux budgets et à l'optimisation des process internes.\n\n👤 Ton profil\n• Expérience : 5 ans minimum en SEO (agence ou annonceur) avec une première expérience de management d'équipe.\n\n• Technique : Maîtrise avancée des outils SEO (Screaming Frog, Google Search Console, Semrush, Botify) et des enjeux liés au JS / log analysis.\n\n• Leadership : Capacité à déléguer, à fixer des objectifs clairs et à vulgariser des sujets techniques pour des interlocuteurs non-experts.\n\n• Soft Skills : Rigueur opérationnelle, sens du business et capacité d'analyse de données (Looker Studio, GA4).\n\n💼 Ton Package & Ton cadre\n• Salaire : 45-65K€ (selon expérience) + Prime de participation.\n\n• Télétravail : Full remote envisageable.\n\n• Bureaux : Paris 2e.\n\n• Avantages : RCR, mutuelle Generation, tickets restaurant Edenred+, pass Wellpass.\n\n⚙️ Ton processus de recrutement\n• Test Assessfirst : Analyse des soft skills et de l'adéquation au management.\n\n• Entretien RH (30 min) : Premier échange sur ton parcours et tes motivations.\n\n• Entretien Métier (30 min) : Échange technique et managérial avec le Head of SEO.\n\n• Cas pratique : Présentation d'une recommandation stratégique et résolution d'une problématique management.\n\n• Offre 🤞🏻\n\nRejoindre Ad’s up Consulting\nDans un écosystème digital en constante mutation — où la data et l’intelligence artificielle redéfinissent chaque jour les codes du marketing — Ad’s up Consulting (European Digital Group), cabinet de conseil spécialisé en performances digitales, aide les marques à transformer la complexité en performance depuis 2012.\nNotre approche ?\nUne vision data-driven, portée par la technologie et l’intelligence collective.\nChez Ad’s up, les chiffres guident les idées, et les équipes pluridisciplinaires les transforment en leviers de croissance.\nTu évolueras au cœur d’un collectif de 140 experts passionnés de Paid Media, SEO, Création, Data & IA, réunis par quatre valeurs fortes :\n👉 Performance,",
     "description_excerpt": "Team Leader SEO/GEO\nRemote (France) | 45-65K€ + Participation\n🌐 Contexte & Ambition\nLe pôle SEO d’Ad’s up Consulting regroupe 25 consultants et gère une centaine de comptes (Red Bull, Audible, KparK, OVH, SVR, etc.). Dans un marché du Search en pleine mutation (IA, AIO, GEO, Global Search,...), nous renforçons notre structure…",
     "profile_excerpt": null,
     "experience": null,
@@ -11288,7 +11250,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:3905049",
@@ -11329,7 +11291,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:3905048",
@@ -11370,7 +11332,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:3905047",
@@ -11411,7 +11373,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4378958",
@@ -11460,7 +11422,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4378957",
@@ -11509,7 +11471,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:21+00:00"
   },
   {
     "id": "wttj:4043162",
@@ -11560,7 +11522,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043161",
@@ -11611,7 +11573,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043160",
@@ -11662,7 +11624,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043159",
@@ -11713,7 +11675,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043158",
@@ -11764,7 +11726,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:1143849",
@@ -11811,7 +11773,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266831",
@@ -11862,7 +11824,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266830",
@@ -11913,7 +11875,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266829",
@@ -11964,7 +11926,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266828",
@@ -12015,7 +11977,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266827",
@@ -12066,7 +12028,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266813",
@@ -12119,7 +12081,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266812",
@@ -12172,7 +12134,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266811",
@@ -12225,7 +12187,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266810",
@@ -12278,7 +12240,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4266809",
@@ -12331,7 +12293,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043321",
@@ -12391,7 +12353,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043320",
@@ -12451,7 +12413,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043319",
@@ -12511,7 +12473,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043318",
@@ -12571,7 +12533,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4043317",
@@ -12631,7 +12593,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4375879",
@@ -12690,7 +12652,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4375878",
@@ -12749,7 +12711,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4375877",
@@ -12808,7 +12770,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4375876",
@@ -12867,7 +12829,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:3436463",
@@ -12903,7 +12865,7 @@
       "Communication",
       "Aptitude à résoudre les problèmes"
     ],
-    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join our innovative and fast-paced team.\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n- Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n- Have the opportunity to work on the whole stack. The AI teams have frontend, backend (C# and python), infrastructure and CI skills\n- Work on AI features built on top of the Pigment computation engine that provides determinism, auditability and data visualizations\n- Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong programming skills in Python, and/or C#, Java, nodejs, or equivalent\n• Hands-on experience on prompting large language models. It can be through the usage of vibe coding tools, or having implemented GenAI features\n• Knowledge about the recent developments of agents is a plus\n• Excellent problem-solving skills and ability to work independently\n• Strong written and verbal communication skills\n• Product oriented. GenAI challenges are mainly about translating a user need into a simple technical solution\n• If you are passionate about Generative AI and want to work on a cutting-edge business planning platform, we encourage you to apply for this exciting opportunity at Pigment.\n• Bonus: experience working with kubernetes\n• Bonus: experience building agents using langgraph\n• Bonus: experience building and shipping complex products on top of LLMs\n• Bonus: experience building evaluation pipelines\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New York, San ",
+    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 800+ across Paris, London, Frankfurt, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join our innovative and fast-paced team.\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n- Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n- Have the opportunity to work on the whole stack. The AI teams have frontend, backend (C# and python), infrastructure and CI skills\n- Work on AI features built on top of the Pigment computation engine that provides determinism, auditability and data visualizations\n- Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong programming skills in Python, and/or C#, Java, nodejs, or equivalent\n• Hands-on experience on prompting large language models. It can be through the usage of vibe coding tools, or having implemented GenAI features\n• Knowledge about the recent developments of agents is a plus\n• Excellent problem-solving skills and ability to work independently\n• Strong written and verbal communication skills\n• Product oriented. GenAI challenges are mainly about translating a user need into a simple technical solution\n• If you are passionate about Generative AI and want to work on a cutting-edge business planning platform, we encourage you to apply for this exciting opportunity at Pigment.\n• Bonus: experience working with kubernetes\n• Bonus: experience building agents using langgraph\n• Bonus: experience building and shipping complex products on top of LLMs\n• Bonus: experience building evaluation pipelines\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New",
     "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic…",
     "profile_excerpt": null,
     "experience": null,
@@ -12915,7 +12877,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:3436462",
@@ -12951,7 +12913,7 @@
       "Communication",
       "Aptitude à résoudre les problèmes"
     ],
-    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 700+ across Paris, London, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join our innovative and fast-paced team.\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n- Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n- Have the opportunity to work on the whole stack. The AI teams have frontend, backend (C# and python), infrastructure and CI skills\n- Work on AI features built on top of the Pigment computation engine that provides determinism, auditability and data visualizations\n- Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong programming skills in Python, and/or C#, Java, nodejs, or equivalent\n• Hands-on experience on prompting large language models. It can be through the usage of vibe coding tools, or having implemented GenAI features\n• Knowledge about the recent developments of agents is a plus\n• Excellent problem-solving skills and ability to work independently\n• Strong written and verbal communication skills\n• Product oriented. GenAI challenges are mainly about translating a user need into a simple technical solution\n• If you are passionate about Generative AI and want to work on a cutting-edge business planning platform, we encourage you to apply for this exciting opportunity at Pigment.\n• Bonus: experience working with kubernetes\n• Bonus: experience building agents using langgraph\n• Bonus: experience building and shipping complex products on top of LLMs\n• Bonus: experience building evaluation pipelines\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New York, San ",
+    "description": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.\n\nFounded in 2019, Pigment is one of the fastest-growing SaaS companies globally, passing $100M in ARR in 2026 and doubling revenue for the second year in a row. Industry leaders like Unilever, Uber, Anthropic, Snowflake, and Siemens use Pigment every day to make better-informed decisions and navigate any scenario with confidence.\n\nIn October 2026, we raised a $250M Series E at a $2.3B valuation, bringing our total funding to $650M+. Today we’re a growing team of 800+ across Paris, London, Frankfurt, New York, Toronto, San Francisco, and Austin, and we’ve been named a Visionary in the Gartner® Magic Quadrant™ for Financial Planning Software two years running.\n\nAt Pigment, we take smart risks, celebrate bold ideas, and challenge the status quo - all while working as one team. If you’re driven by innovation and ready to make an impact at scale, we’d love to hear from you.\nPigment is seeking an experienced GenAI Engineer with a strong CS background and experience with Large Language Models (LLM) to join our innovative and fast-paced team.\nIn this role, you will work on cutting-edge NLP projects and play a crucial part in developing and refining our product. If you are passionate about machine learning, have a strong background in natural language processing, and thrive in a collaborative and high-impact environment, we'd love to hear from you!\n\nWhat you will do :\n\n- Work on bleeding edge multi-agents features. This includes the improvement of rolled-out features and the conception of new ones.\n- Have the opportunity to work on the whole stack. The AI teams have frontend, backend (C# and python), infrastructure and CI skills\n- Work on AI features built on top of the Pigment computation engine that provides determinism, auditability and data visualizations\n- Work on AI features with an ambitious product vision, that are actively used, have a real world impact and are built to last (high test coverage - you can focus on building the next step, not chasing bugs)\n\n🎧Listen to our podcast on Pigment’s GenAI team\n📖Read more about our vision: Agentic AI for Data Analysis\n\n#LI-GP1\n#LI-REMOTE\nRequirements\n• MS or Ph.D. in Computer Science, or experience writing production-grade code\n• Strong programming skills in Python, and/or C#, Java, nodejs, or equivalent\n• Hands-on experience on prompting large language models. It can be through the usage of vibe coding tools, or having implemented GenAI features\n• Knowledge about the recent developments of agents is a plus\n• Excellent problem-solving skills and ability to work independently\n• Strong written and verbal communication skills\n• Product oriented. GenAI challenges are mainly about translating a user need into a simple technical solution\n• If you are passionate about Generative AI and want to work on a cutting-edge business planning platform, we encourage you to apply for this exciting opportunity at Pigment.\n• Bonus: experience working with kubernetes\n• Bonus: experience building agents using langgraph\n• Bonus: experience building and shipping complex products on top of LLMs\n• Bonus: experience building evaluation pipelines\n\n• Competitive package\n• Stock options to ensure you have a stake in Pigment's growth\n• The best health insurance with Alan Blue entirely free for you and your family \n• Weekly Lunch and Lunch vouchers (Swile card) to cover your lunch breaks with total flexibility\n• Subscription to Egym Wellpass (ex-Gymlib) for full access to gyms, studios, and wellness spaces across France\n• Trust and flexible working hours\n• Along with one company offsite every year, we have brand new offices at the heart of major cities including New",
     "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning\n\nPigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic…",
     "profile_excerpt": null,
     "experience": null,
@@ -12963,7 +12925,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:3268631",
@@ -13010,7 +12972,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:3268630",
@@ -13057,7 +13019,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:3268629",
@@ -13104,7 +13066,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4371264",
@@ -13153,7 +13115,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4371263",
@@ -13202,7 +13164,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4370016",
@@ -13258,7 +13220,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4370015",
@@ -13314,7 +13276,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4370014",
@@ -13370,7 +13332,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4370013",
@@ -13426,7 +13388,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4370012",
@@ -13482,7 +13444,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4370011",
@@ -13538,7 +13500,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4257387",
@@ -13590,7 +13552,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4257386",
@@ -13642,7 +13604,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4364248",
@@ -13687,7 +13649,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4364247",
@@ -13736,7 +13698,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4364246",
@@ -13785,7 +13747,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4364032",
@@ -13847,7 +13809,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:22+00:00"
   },
   {
     "id": "wttj:4363744",
@@ -13893,7 +13855,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4363743",
@@ -13939,7 +13901,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4246562",
@@ -13985,7 +13947,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/10f93d16-2bdb-4ffb-bc60-fb44102924c3?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -13994,7 +13956,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4246561",
@@ -14040,7 +14002,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/10f93d16-2bdb-4ffb-bc60-fb44102924c3?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -14049,7 +14011,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4246560",
@@ -14095,7 +14057,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/10f93d16-2bdb-4ffb-bc60-fb44102924c3?utm_source=ZeqyWX1ye9 ",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
     "benefits_preview": [
       "Horaires de travail flexibles",
@@ -14104,7 +14066,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3067550",
@@ -14143,7 +14105,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3067549",
@@ -14182,7 +14144,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3067548",
@@ -14221,7 +14183,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3067547",
@@ -14260,7 +14222,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3067546",
@@ -14299,7 +14261,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3067545",
@@ -14338,7 +14300,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3588428",
@@ -14384,7 +14346,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3588427",
@@ -14430,7 +14392,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3588426",
@@ -14476,7 +14438,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:3882426",
@@ -14523,7 +14485,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4246424",
@@ -14572,7 +14534,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4352486",
@@ -14648,7 +14610,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4255387",
@@ -14703,7 +14665,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4255386",
@@ -14758,7 +14720,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4342538",
@@ -14812,7 +14774,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4342537",
@@ -14866,7 +14828,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4342536",
@@ -14920,7 +14882,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4350141",
@@ -14965,7 +14927,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4350140",
@@ -15010,7 +14972,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4350139",
@@ -15055,7 +15017,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4350138",
@@ -15101,7 +15063,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4350137",
@@ -15147,7 +15109,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4350136",
@@ -15193,7 +15155,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4347525",
@@ -15239,7 +15201,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4347391",
@@ -15287,7 +15249,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4347390",
@@ -15335,7 +15297,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4347148",
@@ -15394,7 +15356,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4347147",
@@ -15453,7 +15415,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4343988",
@@ -15507,7 +15469,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4343987",
@@ -15561,7 +15523,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4343986",
@@ -15615,7 +15577,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4343985",
@@ -15669,7 +15631,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4343984",
@@ -15723,7 +15685,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4343983",
@@ -15777,7 +15739,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:23+00:00"
   },
   {
     "id": "wttj:4339570",
@@ -15868,7 +15830,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4228990",
@@ -15917,7 +15879,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4117102",
@@ -15967,7 +15929,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4117101",
@@ -16017,7 +15979,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4117100",
@@ -16067,7 +16029,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4331105",
@@ -16113,7 +16075,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4331104",
@@ -16174,7 +16136,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4331099",
@@ -16220,7 +16182,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4029006",
@@ -16253,7 +16215,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://koala-interactive.factorial.fr/job_posting/growth-manager-mexico-297833?utm_source=welcome_to_the_jungle",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/q1s2_NPSC-o3RYGgJnKk_KF3dATjNwJFSTP_mdeO4jo/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8wNDAyLzE2NzAyNi9kODdkODRiMS1jZjExLTQwMTMtOTE2MC1jMThhZWJkYzU5YzIucG5n",
     "benefits_preview": [
       "Entre 2-3 jours de télétravail",
@@ -16265,7 +16227,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4028989",
@@ -16296,7 +16258,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://koala-interactive.factorial.fr/job_posting/growth-manager-dach-297837?utm_source=welcome_to_the_jungle",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/q1s2_NPSC-o3RYGgJnKk_KF3dATjNwJFSTP_mdeO4jo/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8wNDAyLzE2NzAyNi9kODdkODRiMS1jZjExLTQwMTMtOTE2MC1jMThhZWJkYzU5YzIucG5n",
     "benefits_preview": [
       "Entre 2-3 jours de télétravail",
@@ -16308,7 +16270,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4029004",
@@ -16339,7 +16301,7 @@
     "education_level": null,
     "remote_detail": "full remote",
     "apply_url": "https://koala-interactive.factorial.fr/job_posting/growth-manager-brazil-297835?utm_source=welcome_to_the_jungle",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/q1s2_NPSC-o3RYGgJnKk_KF3dATjNwJFSTP_mdeO4jo/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8wNDAyLzE2NzAyNi9kODdkODRiMS1jZjExLTQwMTMtOTE2MC1jMThhZWJkYzU5YzIucG5n",
     "benefits_preview": [
       "Entre 2-3 jours de télétravail",
@@ -16351,7 +16313,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4249842",
@@ -16390,7 +16352,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4249841",
@@ -16429,7 +16391,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4249840",
@@ -16468,7 +16430,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4249839",
@@ -16507,7 +16469,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4249838",
@@ -16546,7 +16508,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:4249837",
@@ -16585,7 +16547,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   },
   {
     "id": "wttj:3800828",
@@ -16638,6 +16600,6 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-16T16:00:31+00:00"
+    "enriched_at": "2026-12-17T11:43:24+00:00"
   }
 ]
