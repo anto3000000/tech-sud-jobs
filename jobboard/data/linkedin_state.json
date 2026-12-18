@@ -1,11 +1,11 @@
 {
-  "last_generated_date": "2026-12-17",
+  "last_generated_date": "2026-12-18",
   "bucket_last_used": {
     "eng-13": "2026-12-13",
     "eng-06": "2026-12-12",
     "eng-83": "2026-12-16",
     "eng-84": "2026-11-17",
-    "eng-paca": "2026-12-11",
+    "eng-paca": "2026-12-18",
     "data-13": "2026-12-10",
     "data-06": "2026-12-14",
     "data-83": "2026-12-02",
@@ -20,11 +20,6 @@
     "product-06": "2026-10-29"
   },
   "recent_slugs": {
-    "naval-group-fr-chef-de-projet-si-manufacturing-4-0-h-f-9fe13e": "2026-12-03",
-    "scalian-chef-de-projet-it-f-h-341c46": "2026-12-03",
-    "scalian-consultant-amoa-conduite-du-changement-erp-h-f-0868f0": "2026-12-03",
-    "la-securite-sociale-technicien-infrastructures-materiel-logiciel-h-f-f9e3e1": "2026-12-03",
-    "mc2i-consultant-e-transformation-digitale-naval-defense-toulon-h-f-746e57": "2026-12-03",
     "cgi-ingenieur-e-java-angular-f-h-6a542b": "2026-12-04",
     "cs-ingenieur-e-developpement-logiciel-defense-securite-aix-en-provence-330cd7": "2026-12-04",
     "meritis-developpeur-php-h-f-d288cd": "2026-12-04",
@@ -98,7 +93,12 @@
     "phenix-customer-success-manager-nice-e24456": "2026-12-17",
     "nalios-france-consultant-e-fonctionnel-odoo-69a267": "2026-12-17",
     "deloitte-ou-alternance-consultant-informatique-et-financement-de-l-inn-ed2ec1": "2026-12-17",
-    "scalian-pmo-it-h-f-8635e7": "2026-12-17"
+    "scalian-pmo-it-h-f-8635e7": "2026-12-17",
+    "b-hive-ingenieur-electronique-rf-hyperfrequence-0f5539": "2026-12-18",
+    "greenerwave-hardware-engineer-f-m-internship-96cdb9": "2026-12-18",
+    "greenerwave-ingenieur-hardware-f-h-stage-206e39": "2026-12-18",
+    "cs-developpeur-se-back-java-transport-aix-en-provence-1abb19": "2026-12-18",
+    "cs-ingenieur-e-developpement-evolution-des-logiciels-dun-recepteur-gns-1f9730": "2026-12-18"
   },
   "last_published_date": "2026-12-17"
 }
