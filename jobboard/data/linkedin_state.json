@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-18",
+  "last_generated_date": "2026-12-19",
   "bucket_last_used": {
     "eng-13": "2026-12-13",
     "eng-06": "2026-12-12",
@@ -17,14 +17,9 @@
     "product-paca": "2026-11-29",
     "tech-adjacent-paca": "2026-12-02",
     "tech-adjacent-83": "2026-12-03",
-    "product-06": "2026-10-29"
+    "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "cgi-ingenieur-e-java-angular-f-h-6a542b": "2026-12-04",
-    "cs-ingenieur-e-developpement-logiciel-defense-securite-aix-en-provence-330cd7": "2026-12-04",
-    "meritis-developpeur-php-h-f-d288cd": "2026-12-04",
-    "the-adecco-group-chef-de-projet-iot-h-f-593357": "2026-12-04",
-    "naval-group-fr-responsable-de-service-ingenierie-systemes-embarques-h-ef2451": "2026-12-04",
     "capgemini-developpeuse-developpeur-cpp-475b7e": "2026-12-05",
     "orange-ingenieur-expert-developpement-integration-operations-cloud-f-h-4ffd8a": "2026-12-05",
     "thales-ingenieur-developpement-automatisation-outils-informatiques-h-f-250002": "2026-12-05",
@@ -98,7 +93,11 @@
     "greenerwave-hardware-engineer-f-m-internship-96cdb9": "2026-12-18",
     "greenerwave-ingenieur-hardware-f-h-stage-206e39": "2026-12-18",
     "cs-developpeur-se-back-java-transport-aix-en-provence-1abb19": "2026-12-18",
-    "cs-ingenieur-e-developpement-evolution-des-logiciels-dun-recepteur-gns-1f9730": "2026-12-18"
+    "cs-ingenieur-e-developpement-evolution-des-logiciels-dun-recepteur-gns-1f9730": "2026-12-18",
+    "septeo-graphiste-brand-motion-designer-f-h-ecbe6a": "2026-12-19",
+    "thales-product-owner-batiments-de-surface-f-h-3bf055": "2026-12-19",
+    "exalt-product-designer-h-f-exalt-azur-64063f": "2026-12-19",
+    "exalt-product-owner-h-f-exalt-azur-d80a46": "2026-12-19"
   },
   "last_published_date": "2026-12-18"
 }
