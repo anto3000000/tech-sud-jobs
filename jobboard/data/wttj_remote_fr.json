@@ -1,5 +1,399 @@
 [
   {
+    "id": "wttj:3878400",
+    "title": "Ingénieur(e) IA - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Lille",
+    "cities": [
+      "Lille",
+      "Lyon",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "data",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 1,
+    "published_at": "2026-12-20T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "MySQL",
+      "TypeScript",
+      "Pytorch",
+      "PostgreSQL",
+      "OpenAI",
+      "Python"
+    ],
+    "soft_skills": [
+      "Amélioration continue",
+      "Communication écrite et orale"
+    ],
+    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
+    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
+    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
+    "experience": "1–2 ans",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
+    "id": "wttj:3878399",
+    "title": "Ingénieur(e) IA - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Lille",
+    "cities": [
+      "Lille",
+      "Lyon",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "data",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 1,
+    "published_at": "2026-12-20T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "MySQL",
+      "TypeScript",
+      "Pytorch",
+      "PostgreSQL",
+      "OpenAI",
+      "Python"
+    ],
+    "soft_skills": [
+      "Amélioration continue",
+      "Communication écrite et orale"
+    ],
+    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
+    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
+    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
+    "experience": "1–2 ans",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
+    "id": "wttj:3849070",
+    "title": "Software Engineer - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Barcelone",
+    "cities": [
+      "Barcelone",
+      "Genève",
+      "Lille",
+      "Lyon",
+      "Madrid",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Barcelona",
+    "region": "Catalonia",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 0.5,
+    "published_at": "2026-12-20T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL",
+      "Claude",
+      "AWS",
+      "JavaScript"
+    ],
+    "soft_skills": [
+      "Confidentialité des données",
+      "Amélioration continue",
+      "Design produit",
+      "Outils d'automatisation",
+      "Collaboration et travail d'équipe",
+      "Aptitude à résoudre les problèmes",
+      "Communication écrite et orale"
+    ],
+    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
+    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
+    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
+    "experience": "< 1 an",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
+    "id": "wttj:3849069",
+    "title": "Software Engineer - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Barcelone",
+    "cities": [
+      "Barcelone",
+      "Genève",
+      "Lille",
+      "Lyon",
+      "Madrid",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Barcelona",
+    "region": "Catalonia",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 0.5,
+    "published_at": "2026-12-20T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL",
+      "Claude",
+      "AWS",
+      "JavaScript"
+    ],
+    "soft_skills": [
+      "Confidentialité des données",
+      "Amélioration continue",
+      "Design produit",
+      "Outils d'automatisation",
+      "Collaboration et travail d'équipe",
+      "Aptitude à résoudre les problèmes",
+      "Communication écrite et orale"
+    ],
+    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
+    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
+    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
+    "experience": "< 1 an",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
+    "id": "wttj:4117102",
+    "title": "Senior Product Manager - Paris",
+    "company": "Yubo",
+    "company_slug": "yubo",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "product",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/yubo/jobs/senior-product-manager_paris_YUBO_8lW24Nm?o=YUBO_8lW24Nm",
+    "source": "wttj",
+    "stack": [
+      "Looker",
+      "ChatGpt",
+      "Android",
+      "Slack",
+      "Actively",
+      "Claude",
+      "Amplitude",
+      "Notion",
+      "SQL",
+      "Figma"
+    ],
+    "soft_skills": [
+      "Sensibilisation à la sécurité et à la surveillance",
+      "Machine learning"
+    ],
+    "description": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and human social world, one based on interaction, exploration and possibility.\n\nWe've pioneered a new way for Gen Z to socialize online, and with millions of active users, our goal is to redefine how we connect today and tomorrow. Our team is international, multicultural and deeply committed to its mission.\n\nAs the leading platform to socialize online, we have a special responsibility to build a safe digital space for our community. Safety is embedded in our DNA, and our proactive approach focuses on user protection, support, and education.\n\nWe also work closely with the broader technology industry to share our knowledge and NGOs create industry-leading child protection standards.\n\nJoin us in this exciting journey and help us shape the future of social interactions!\nAbout this role\n\nAt Yubo, Product Managers have real ownership. They work in strong partnership with Product Designers and Engineering, shaping strategy and decisions from problem definition all the way to delivery, with direct and visible impact on both the product and the business.\nWe're looking for a Senior Product Manager to form that partnership with a Product Designer: a duo jointly responsible for the end-to-end experiences you ship together. You'll take ownership of a strategic product area, identify the biggest opportunities, and turn them into clear product bets on a product used by millions of people.\nWe're moving away from small, isolated feature launches toward bigger, end-to-end experiences tested at scale. You'll combine user understanding, data and strong product convictions to frame problems, shape solutions with Design and Engineering, and decide what to scale, iterate, or stop.\nYou'll also work closely with Data, Machine Learning, Brand Marketing and Trust & Safety on challenges ranging from recommendation and discovery to retention, safety, monetization and AI.\nThis role is particularly well suited to someone who enjoys balancing strategic thinking with hands-on execution, and who wants their decisions to have a visible impact on both user experience and business outcomes.\nTo make this dream duo work, we’re basing this role in Paris and looking for someone willing to come to the office once or twice a week.\nYour responsibilities\n• Own a strategic product area from problem definition through delivery and post-launch iteration\n\n• Define product strategy and translate company objectives into clear priorities and measurable outcomes\n\n• Partner closely with Product Design and Engineering to shape end-to-end experiences rather than isolated features\n\n• Use data, research, user feedback, market insights, and product intuition to identify the problems worth solving\n\n• Turn opportunities into bold product bets, measure their impact, and decide whether to scale, iterate, or stop\n\n• Collaborate with Data, Machine Learning, Brand Marketing, Trust & Safety, and Legal to make informed product decisions\n\n• Balance user value, business impact, safety, and technical constraints when making trade-offs\n\n• Create alignment across stakeholders through clear problem framing, strong product conviction, and structured decision-making\n\nTools we use\n• Amplitude, SQL, Looker\n\n• Figma\n\n• Notion\n\n• Slack\n\n• Enterpret\n\n• AI tooling: Claude Code, ChatGPT Codex, Dust\n\nWho you are\n• You have 4+ years of experience as a Product Manager, ideally within consumer mobile products and a startup or scale-up environment\n\n• You are comfortable owning a product area from problem definition through launch and iteration\n\n• You combine strong product intuition with analytical rigor\n\n• You know how to use data, research, user feedback, and experimentation to gui",
+    "description_excerpt": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ashbyhq.com/yubo/3ef1fd1c-8e60-4edc-b62b-0b25ab6d1b35?utm_source=3RoY6YZEWl",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/M6IJhRfC3zeplDhIzQCciE335j6E4aC_CA2MI5SikiA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTk2LzE1Mjk2OC8zODlhOGFiNC01ODJlLTRhODMtYTBmYS0xZGM2YjFmOGNlZjAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
+    "id": "wttj:4117101",
+    "title": "Senior Product Manager - Paris",
+    "company": "Yubo",
+    "company_slug": "yubo",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "product",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/yubo/jobs/senior-product-manager_paris_YUBO_8lW24Nm?o=YUBO_8lW24Nm",
+    "source": "wttj",
+    "stack": [
+      "Looker",
+      "ChatGpt",
+      "Android",
+      "Slack",
+      "Actively",
+      "Claude",
+      "Amplitude",
+      "Notion",
+      "SQL",
+      "Figma"
+    ],
+    "soft_skills": [
+      "Sensibilisation à la sécurité et à la surveillance",
+      "Machine learning"
+    ],
+    "description": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and human social world, one based on interaction, exploration and possibility.\n\nWe've pioneered a new way for Gen Z to socialize online, and with millions of active users, our goal is to redefine how we connect today and tomorrow. Our team is international, multicultural and deeply committed to its mission.\n\nAs the leading platform to socialize online, we have a special responsibility to build a safe digital space for our community. Safety is embedded in our DNA, and our proactive approach focuses on user protection, support, and education.\n\nWe also work closely with the broader technology industry to share our knowledge and NGOs create industry-leading child protection standards.\n\nJoin us in this exciting journey and help us shape the future of social interactions!\nAbout this role\n\nAt Yubo, Product Managers have real ownership. They work in strong partnership with Product Designers and Engineering, shaping strategy and decisions from problem definition all the way to delivery, with direct and visible impact on both the product and the business.\nWe're looking for a Senior Product Manager to form that partnership with a Product Designer: a duo jointly responsible for the end-to-end experiences you ship together. You'll take ownership of a strategic product area, identify the biggest opportunities, and turn them into clear product bets on a product used by millions of people.\nWe're moving away from small, isolated feature launches toward bigger, end-to-end experiences tested at scale. You'll combine user understanding, data and strong product convictions to frame problems, shape solutions with Design and Engineering, and decide what to scale, iterate, or stop.\nYou'll also work closely with Data, Machine Learning, Brand Marketing and Trust & Safety on challenges ranging from recommendation and discovery to retention, safety, monetization and AI.\nThis role is particularly well suited to someone who enjoys balancing strategic thinking with hands-on execution, and who wants their decisions to have a visible impact on both user experience and business outcomes.\nTo make this dream duo work, we’re basing this role in Paris and looking for someone willing to come to the office once or twice a week.\nYour responsibilities\n• Own a strategic product area from problem definition through delivery and post-launch iteration\n\n• Define product strategy and translate company objectives into clear priorities and measurable outcomes\n\n• Partner closely with Product Design and Engineering to shape end-to-end experiences rather than isolated features\n\n• Use data, research, user feedback, market insights, and product intuition to identify the problems worth solving\n\n• Turn opportunities into bold product bets, measure their impact, and decide whether to scale, iterate, or stop\n\n• Collaborate with Data, Machine Learning, Brand Marketing, Trust & Safety, and Legal to make informed product decisions\n\n• Balance user value, business impact, safety, and technical constraints when making trade-offs\n\n• Create alignment across stakeholders through clear problem framing, strong product conviction, and structured decision-making\n\nTools we use\n• Amplitude, SQL, Looker\n\n• Figma\n\n• Notion\n\n• Slack\n\n• Enterpret\n\n• AI tooling: Claude Code, ChatGPT Codex, Dust\n\nWho you are\n• You have 4+ years of experience as a Product Manager, ideally within consumer mobile products and a startup or scale-up environment\n\n• You are comfortable owning a product area from problem definition through launch and iteration\n\n• You combine strong product intuition with analytical rigor\n\n• You know how to use data, research, user feedback, and experimentation to gui",
+    "description_excerpt": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ashbyhq.com/yubo/3ef1fd1c-8e60-4edc-b62b-0b25ab6d1b35?utm_source=3RoY6YZEWl",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/M6IJhRfC3zeplDhIzQCciE335j6E4aC_CA2MI5SikiA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTk2LzE1Mjk2OC8zODlhOGFiNC01ODJlLTRhODMtYTBmYS0xZGM2YjFmOGNlZjAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
+    "id": "wttj:4117100",
+    "title": "Senior Product Manager - Paris",
+    "company": "Yubo",
+    "company_slug": "yubo",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "product",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/yubo/jobs/senior-product-manager_paris_YUBO_8lW24Nm?o=YUBO_8lW24Nm",
+    "source": "wttj",
+    "stack": [
+      "Looker",
+      "ChatGpt",
+      "Android",
+      "Slack",
+      "Actively",
+      "Claude",
+      "Amplitude",
+      "Notion",
+      "SQL",
+      "Figma"
+    ],
+    "soft_skills": [
+      "Sensibilisation à la sécurité et à la surveillance",
+      "Machine learning"
+    ],
+    "description": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and human social world, one based on interaction, exploration and possibility.\n\nWe've pioneered a new way for Gen Z to socialize online, and with millions of active users, our goal is to redefine how we connect today and tomorrow. Our team is international, multicultural and deeply committed to its mission.\n\nAs the leading platform to socialize online, we have a special responsibility to build a safe digital space for our community. Safety is embedded in our DNA, and our proactive approach focuses on user protection, support, and education.\n\nWe also work closely with the broader technology industry to share our knowledge and NGOs create industry-leading child protection standards.\n\nJoin us in this exciting journey and help us shape the future of social interactions!\nAbout this role\n\nAt Yubo, Product Managers have real ownership. They work in strong partnership with Product Designers and Engineering, shaping strategy and decisions from problem definition all the way to delivery, with direct and visible impact on both the product and the business.\nWe're looking for a Senior Product Manager to form that partnership with a Product Designer: a duo jointly responsible for the end-to-end experiences you ship together. You'll take ownership of a strategic product area, identify the biggest opportunities, and turn them into clear product bets on a product used by millions of people.\nWe're moving away from small, isolated feature launches toward bigger, end-to-end experiences tested at scale. You'll combine user understanding, data and strong product convictions to frame problems, shape solutions with Design and Engineering, and decide what to scale, iterate, or stop.\nYou'll also work closely with Data, Machine Learning, Brand Marketing and Trust & Safety on challenges ranging from recommendation and discovery to retention, safety, monetization and AI.\nThis role is particularly well suited to someone who enjoys balancing strategic thinking with hands-on execution, and who wants their decisions to have a visible impact on both user experience and business outcomes.\nTo make this dream duo work, we’re basing this role in Paris and looking for someone willing to come to the office once or twice a week.\nYour responsibilities\n• Own a strategic product area from problem definition through delivery and post-launch iteration\n\n• Define product strategy and translate company objectives into clear priorities and measurable outcomes\n\n• Partner closely with Product Design and Engineering to shape end-to-end experiences rather than isolated features\n\n• Use data, research, user feedback, market insights, and product intuition to identify the problems worth solving\n\n• Turn opportunities into bold product bets, measure their impact, and decide whether to scale, iterate, or stop\n\n• Collaborate with Data, Machine Learning, Brand Marketing, Trust & Safety, and Legal to make informed product decisions\n\n• Balance user value, business impact, safety, and technical constraints when making trade-offs\n\n• Create alignment across stakeholders through clear problem framing, strong product conviction, and structured decision-making\n\nTools we use\n• Amplitude, SQL, Looker\n\n• Figma\n\n• Notion\n\n• Slack\n\n• Enterpret\n\n• AI tooling: Claude Code, ChatGPT Codex, Dust\n\nWho you are\n• You have 4+ years of experience as a Product Manager, ideally within consumer mobile products and a startup or scale-up environment\n\n• You are comfortable owning a product area from problem definition through launch and iteration\n\n• You combine strong product intuition with analytical rigor\n\n• You know how to use data, research, user feedback, and experimentation to gui",
+    "description_excerpt": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ashbyhq.com/yubo/3ef1fd1c-8e60-4edc-b62b-0b25ab6d1b35?utm_source=3RoY6YZEWl",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/M6IJhRfC3zeplDhIzQCciE335j6E4aC_CA2MI5SikiA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTk2LzE1Mjk2OC8zODlhOGFiNC01ODJlLTRhODMtYTBmYS0xZGM2YjFmOGNlZjAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:48+00:00"
+  },
+  {
     "id": "wttj:4438686",
     "title": "Administrateur Réseaux (H/F)",
     "company": "Atos",
@@ -46,251 +440,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
-  },
-  {
-    "id": "wttj:3878400",
-    "title": "Ingénieur(e) IA - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Lille",
-    "cities": [
-      "Lille",
-      "Lyon",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Nord",
-    "region": "Hauts-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 1,
-    "published_at": "2026-12-19T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "MySQL",
-      "TypeScript",
-      "Pytorch",
-      "PostgreSQL",
-      "OpenAI",
-      "Python"
-    ],
-    "soft_skills": [
-      "Amélioration continue",
-      "Communication écrite et orale"
-    ],
-    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
-    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
-    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
-    "experience": "1–2 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
-  },
-  {
-    "id": "wttj:3878399",
-    "title": "Ingénieur(e) IA - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Lille",
-    "cities": [
-      "Lille",
-      "Lyon",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Nord",
-    "region": "Hauts-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 1,
-    "published_at": "2026-12-19T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "MySQL",
-      "TypeScript",
-      "Pytorch",
-      "PostgreSQL",
-      "OpenAI",
-      "Python"
-    ],
-    "soft_skills": [
-      "Amélioration continue",
-      "Communication écrite et orale"
-    ],
-    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
-    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
-    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
-    "experience": "1–2 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
-  },
-  {
-    "id": "wttj:3849070",
-    "title": "Software Engineer - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Barcelone",
-    "cities": [
-      "Barcelone",
-      "Genève",
-      "Lille",
-      "Lyon",
-      "Madrid",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Barcelona",
-    "region": "Catalonia",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 0.5,
-    "published_at": "2026-12-19T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "React Native",
-      "TypeScript",
-      "PostgreSQL",
-      "Claude",
-      "AWS",
-      "JavaScript"
-    ],
-    "soft_skills": [
-      "Confidentialité des données",
-      "Amélioration continue",
-      "Design produit",
-      "Outils d'automatisation",
-      "Collaboration et travail d'équipe",
-      "Aptitude à résoudre les problèmes",
-      "Communication écrite et orale"
-    ],
-    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
-    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
-    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
-    "experience": "< 1 an",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
-  },
-  {
-    "id": "wttj:3849069",
-    "title": "Software Engineer - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Barcelone",
-    "cities": [
-      "Barcelone",
-      "Genève",
-      "Lille",
-      "Lyon",
-      "Madrid",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Barcelona",
-    "region": "Catalonia",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 0.5,
-    "published_at": "2026-12-19T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "React Native",
-      "TypeScript",
-      "PostgreSQL",
-      "Claude",
-      "AWS",
-      "JavaScript"
-    ],
-    "soft_skills": [
-      "Confidentialité des données",
-      "Amélioration continue",
-      "Design produit",
-      "Outils d'automatisation",
-      "Collaboration et travail d'équipe",
-      "Aptitude à résoudre les problèmes",
-      "Communication écrite et orale"
-    ],
-    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
-    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
-    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
-    "experience": "< 1 an",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437568",
@@ -338,7 +488,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437567",
@@ -386,7 +536,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437566",
@@ -434,7 +584,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437565",
@@ -482,7 +632,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437564",
@@ -530,7 +680,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437563",
@@ -575,7 +725,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437562",
@@ -620,7 +770,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437561",
@@ -665,7 +815,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437560",
@@ -710,7 +860,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437559",
@@ -755,7 +905,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -811,7 +961,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437181",
@@ -858,7 +1008,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4437180",
@@ -905,7 +1055,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -958,7 +1108,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4255301",
@@ -1007,7 +1157,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-07T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4436696",
@@ -1055,7 +1205,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4435735",
@@ -1101,7 +1251,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4435600",
@@ -1145,7 +1295,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4337860",
@@ -1190,7 +1340,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4337859",
@@ -1235,7 +1385,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4337858",
@@ -1280,7 +1430,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4337857",
@@ -1325,7 +1475,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4337856",
@@ -1370,7 +1520,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3973553",
@@ -1410,7 +1560,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3981027",
@@ -1453,7 +1603,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3980939",
@@ -1495,7 +1645,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4432138",
@@ -1542,7 +1692,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4432137",
@@ -1589,7 +1739,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4432059",
@@ -1647,7 +1797,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4432058",
@@ -1705,7 +1855,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4432057",
@@ -1763,7 +1913,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4226553",
@@ -1812,7 +1962,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4226552",
@@ -1861,7 +2011,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3675172",
@@ -1907,7 +2057,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3675171",
@@ -1953,7 +2103,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:49:03+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4431370",
@@ -2003,7 +2153,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4431369",
@@ -2053,7 +2203,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4431368",
@@ -2103,7 +2253,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4431367",
@@ -2153,7 +2303,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4431366",
@@ -2203,7 +2353,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4431365",
@@ -2253,7 +2403,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430843",
@@ -2316,7 +2466,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430842",
@@ -2379,7 +2529,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430841",
@@ -2442,7 +2592,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430840",
@@ -2505,7 +2655,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430839",
@@ -2568,7 +2718,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430833",
@@ -2623,7 +2773,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430832",
@@ -2678,7 +2828,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430831",
@@ -2733,7 +2883,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430830",
@@ -2788,7 +2938,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4430829",
@@ -2843,73 +2993,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
-  },
-  {
-    "id": "wttj:4429990",
-    "title": "Founding Backend Engineer (H/F)",
-    "company": "Cartesia Éducation",
-    "company_slug": "cartesia-education",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "70000 EUR",
-    "experience_min_years": null,
-    "published_at": "2026-12-14T11:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/cartesia-education/jobs/founding-backend-engineer-h-f_paris?o=CD_wjQVD21",
-    "source": "wttj",
-    "stack": [
-      "Prettier",
-      "React",
-      "GitHub",
-      "Vercel",
-      "Playwright",
-      "TypeScript",
-      "CloudFlare",
-      "Github Actions",
-      "Github Issues",
-      "Stripe",
-      "Redis",
-      "PostgreSQL",
-      "Storybook",
-      "Claude",
-      "OpenAI",
-      "Tailwind CSS",
-      "Zoho",
-      "SQL",
-      "Anthropic",
-      "Sentry",
-      "Prisma",
-      "ESLint",
-      "Webpack"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Amélioration continue",
-      "Sécurité IT",
-      "Diagnostic",
-      "Mécanique"
-    ],
-    "description": "Méthode Aristote propose du soutien scolaire de la 6ème à la terminale, avec des tuteurs qualifiés et des outils d’IA : chatbot éducatif, bilans et assistant. L’entreprise fait partie du groupe Cartesia, avec sa propre équipe et sa stack. Elle est AI-first, dans le produit comme dans les process.\nTa mission : maintenir et améliorer le socle technique pour que le reste de l’équipe travaille dans de bonnes conditions et puisse accélérer en continu.\nTu reprends progressivement le backend, la CI et le harnais d’agents de notre ancien Founding Engineer. Tu travailles en binôme avec Nico, Senior Founding Product Designer basé à Biarritz, ainsi qu’avec les Product Engineers de l’équipe produit et pédagogique : Augustin, Mathis, Ben et Antoine.\nL’organisation\nUne petite équipe tech, en majorité senior. Le suivi passe par un daily et un kanban, et on évite de multiplier les réunions.\nOn choisit une solution existante quand elle convient, comme Clerk pour l’authentification ou Knock pour les notifications (build or buy). Tu prends des initiatives et travailles avec l’équipe.\nLe poste est en full remote (France), avec des déplacements à Paris toutes les 4 à 6 semaines, notamment avec Nico. Les bureaux sont à proximité du Jardin du Luxembourg.\nLe projet et les chantiers\nLa plateforme est en production sur la T3 Stack, dans un monorepo pnpm. Le produit a avancé vite. Il reste du travail sur la structure du dépôt, la CI et la fiabilité, en parallèle des fonctionnalités à livrer.\nLe dépôt compte environ 2 500 PR fusionnées vers develop et une centaine de releases GitHub stables publiées en un peu plus d’un an. Le monorepo dépasse un million de lignes de code, avec une trentaine de workflows CI sur des runners Namespace.\nLes premiers chantiers : la lisibilité du monorepo, la fiabilité et la vitesse de la CI, la validation locale avant GitHub et la détection des régressions par les tests end-to-end.\nTes missions\nBackend et architecture\n• Concevoir et faire évoluer le backend : routers tRPC, services métier, repositories Prisma et PostgreSQL. Participer aux choix d’architecture, les expliquer et les documenter.\n\n• Améliorer les performances de la base, de l’API et du build. Préparer la montée en charge et faciliter la maintenance.\n\n• Sécuriser les accès et permissions, fiabiliser les paiements, données personnelles et intégrations.\n\n• Livrer des fonctionnalités, corriger les bugs et traiter les incidents et les demandes de support.\n\nCI et qualité\n• Fiabiliser et accélérer la CI GitHub Actions et les runners Namespace, et suivre leurs coûts.\n\n• Vérifier que les tests détectent les régressions, notamment en end-to-end.\n\n• Faire évoluer la validation locale, le process de release et les environnements.\n\nHarnais et agents de code\n• Maintenir et améliorer les instructions, skills, hooks, agents et reviewers IA.\n\n• Diagnostiquer les erreurs des agents et les bugs non détectés par les contrôles, puis en corriger les causes.\n\n• Assurer la veille sur la stack et les harnais d’agents. Tester les nouveautés et retenir celles qui améliorent le produit ou les pratiques de l’équipe.\n\nTransmission\n• Optimiser les boucles de travail et le harnais (loop engineering, harness optimization), puis transmettre ces pratiques à l’équipe et aider les profils juniors à progresser.\n\n• Documenter les choix techniques et les réglages du harnais.\n\nLa stack\n• T3 Stack : TypeScript, Next.js 16 App Router, React 19, tRPC 11, Zod 4, Node 22\n\n• Monorepo : pnpm, Turbopack en développement, Webpack pour le build\n\n• Données : Prisma 7, PostgreSQL sur Neon, pgvector, Redis (cache optionnel)\n\n• Infra : Vercel, Cloudflare (Turnstile, R2), Vercel Blob\n\n• Code et CI/CD : GitHub, GitHub Actions, runners Namespace\n\n• Services : Clerk, Stripe, Knock (e-mails via Resend, WhatsApp), Zoho CRM\n\n• Temps réel et visio : Pusher, LiveKit, Daily.co\n\n• IA produit : Vercel AI SDK (Anthropic, OpenAI, Google), OpenAI Agents SDK, MCP\n\n• Tests et qualité : Vitest, PGlite (tests SQL), Playwright, Storyboo",
-    "description_excerpt": "Méthode Aristote propose du soutien scolaire de la 6ème à la terminale, avec des tuteurs qualifiés et des outils d’IA : chatbot éducatif, bilans et assistant. L’entreprise fait partie du groupe Cartesia, avec sa propre équipe et sa stack. Elle est AI-first, dans le produit comme dans les process.\nTa mission : maintenir et améliorer le…",
-    "profile_excerpt": "Tu as 8 ans d’expérience minimum en développement, dont une expérience en startup early-stage, et tu as déjà développé et maintenu un backend en production.\n• Tu es solide en TypeScript et PostgreSQL, à l’aise en architecture logicielle, sécurité applicative, design patterns,…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/VBjv_wf7qaW87xKVTamRF23RxHg1H6RzIoS97MAgpbc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby84MDI4LzE0NTg3Mi9lZWZiYzM4ZC05Y2ZmLTRmM2UtYTU0OC1jMzE3YzZmNDdmZGEucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3554984",
@@ -2961,7 +3045,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3442523",
@@ -3013,7 +3097,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4377516",
@@ -3061,7 +3145,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4377515",
@@ -3109,7 +3193,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4377514",
@@ -3157,7 +3241,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4323455",
@@ -3208,7 +3292,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4318449",
@@ -3258,7 +3342,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4318448",
@@ -3308,7 +3392,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4318447",
@@ -3358,7 +3442,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4427150",
@@ -3407,7 +3491,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4427149",
@@ -3456,7 +3540,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4427148",
@@ -3505,7 +3589,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4427147",
@@ -3554,7 +3638,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4427146",
@@ -3603,7 +3687,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426610",
@@ -3650,7 +3734,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426609",
@@ -3697,7 +3781,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -3750,7 +3834,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-21T21:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4317266",
@@ -3801,7 +3885,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4317265",
@@ -3852,7 +3936,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4317264",
@@ -3903,7 +3987,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4317263",
@@ -3954,7 +4038,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4317262",
@@ -4005,7 +4089,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4317261",
@@ -4056,7 +4140,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426448",
@@ -4092,7 +4176,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426447",
@@ -4128,7 +4212,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426446",
@@ -4164,7 +4248,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426439",
@@ -4200,7 +4284,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426438",
@@ -4236,7 +4320,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4426437",
@@ -4272,7 +4356,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425951",
@@ -4323,7 +4407,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425950",
@@ -4374,7 +4458,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425949",
@@ -4425,7 +4509,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425948",
@@ -4476,7 +4560,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425947",
@@ -4527,7 +4611,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425760",
@@ -4574,7 +4658,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4425759",
@@ -4621,7 +4705,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322353",
@@ -4664,7 +4748,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322352",
@@ -4707,7 +4791,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322351",
@@ -4750,7 +4834,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4293992",
@@ -4800,7 +4884,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4293991",
@@ -4850,7 +4934,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4319517",
@@ -4899,7 +4983,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4319516",
@@ -4948,7 +5032,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4319515",
@@ -4997,7 +5081,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370728",
@@ -5044,7 +5128,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370727",
@@ -5091,7 +5175,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370726",
@@ -5138,7 +5222,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370725",
@@ -5185,7 +5269,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370724",
@@ -5232,7 +5316,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322287",
@@ -5280,7 +5364,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322286",
@@ -5328,7 +5412,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322285",
@@ -5376,7 +5460,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322284",
@@ -5424,7 +5508,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4322283",
@@ -5472,7 +5556,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4422939",
@@ -5521,7 +5605,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4422938",
@@ -5570,7 +5654,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4421437",
@@ -5612,7 +5696,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1209315",
@@ -5667,7 +5751,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1209314",
@@ -5722,7 +5806,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1209313",
@@ -5777,7 +5861,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1209312",
@@ -5832,7 +5916,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1209311",
@@ -5887,7 +5971,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4219101",
@@ -5991,7 +6075,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4207050",
@@ -6053,7 +6137,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3560356",
@@ -6098,7 +6182,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3560355",
@@ -6143,7 +6227,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3560354",
@@ -6188,7 +6272,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4416958",
@@ -6237,7 +6321,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4416079",
@@ -6286,7 +6370,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4416078",
@@ -6335,7 +6419,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4414742",
@@ -6375,7 +6459,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4412910",
@@ -6426,7 +6510,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4303661",
@@ -6483,7 +6567,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4303660",
@@ -6540,7 +6624,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4304429",
@@ -6649,7 +6733,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4411518",
@@ -6697,7 +6781,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4303880",
@@ -6749,7 +6833,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4302366",
@@ -6806,7 +6890,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -6859,7 +6943,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3460868",
@@ -6905,7 +6989,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3460867",
@@ -6951,7 +7035,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3460866",
@@ -6997,7 +7081,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4409810",
@@ -7038,7 +7122,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370740",
@@ -7085,7 +7169,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370739",
@@ -7132,7 +7216,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370738",
@@ -7179,7 +7263,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370737",
@@ -7226,7 +7310,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370736",
@@ -7273,7 +7357,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:2612768",
@@ -7324,7 +7408,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:2612767",
@@ -7375,7 +7459,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:2612766",
@@ -7426,7 +7510,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:2612765",
@@ -7477,7 +7561,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4316022",
@@ -7609,7 +7693,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:2921987",
@@ -7675,7 +7759,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4405215",
@@ -7730,7 +7814,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4405214",
@@ -7785,7 +7869,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4186102",
@@ -7835,7 +7919,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4186101",
@@ -7885,7 +7969,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4186100",
@@ -7935,7 +8019,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4186099",
@@ -7985,7 +8069,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4186098",
@@ -8035,7 +8119,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4186097",
@@ -8085,7 +8169,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4073284",
@@ -8143,7 +8227,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4073283",
@@ -8201,7 +8285,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4073282",
@@ -8259,7 +8343,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4073281",
@@ -8317,7 +8401,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4073280",
@@ -8375,7 +8459,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4403154",
@@ -8425,7 +8509,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4403025",
@@ -8476,65 +8560,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
-  },
-  {
-    "id": "wttj:4400844",
-    "title": "Software Engineer / Product Builder Tech",
-    "company": "Wanteeed",
-    "company_slug": "wanteeed",
-    "city": "Bordeaux",
-    "cities": [
-      "Bordeaux"
-    ],
-    "department": "Gironde",
-    "region": "Nouvelle-Aquitaine",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "product",
-    "profession": null,
-    "salary": "50000–60000 EUR",
-    "experience_min_years": 5,
-    "published_at": "2026-11-26T15:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/wanteeed/jobs/senior-software-engineer-squad-platform-growth_bordeaux?o=WANTE_3ZaWlYX",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "GitHub",
-      "React Native",
-      "TypeScript",
-      "Terraform",
-      "Github Actions",
-      "PostgreSQL",
-      "CircleCI",
-      "Claude",
-      "Google Cloud Platform"
-    ],
-    "soft_skills": [
-      "Communication",
-      "Gestion de la qualité",
-      "Collaboration et travail d'équipe"
-    ],
-    "description": "Chez Wanteeed, développer, c’est déjà penser produit : cadrer le problème, arbitrer, livrer et mesurer. L’IA ne change pas ça, elle le rend de plus en plus central. Si tu es convaincu·e que le métier de dev évolue dans ce sens, lis la suite.\nTon rôle\n• Tu rejoins la squad Platform & Growth (3 développeurs, tu seras le ou la 4e) pour construire, avec le produit, ce qui compte pour nos utilisateurs\n\n• Comme dans toutes nos squads, tu es animé·e par le produit : tu portes l’impact de ce que tu livres, de l’idée à la mesure des résultats\n\n• Tu travailles main dans la main avec les Product Designers : cadrer un problème avant d’écrire la première ligne, arbitrer un périmètre, découper pour livrer tôt\n\n• La squad porte aussi notre plateforme agentique, les socles applicatifs communs et l’incubation de nouveaux projets\n\nCe qu’on attend de toi au quotidien\n• Impact et vision : être moteur sur l’impact des métriques, et co-construire la roadmap avec l’équipe élargie (produit, marketing…)\n\n• Responsabilité produit : porter tes sujets de bout en bout, de la conception à la mesure des résultats, et les découper pour apporter de la valeur ou des réponses rapidement\n\n• Collaboration : aider les autres équipes, transférer tes connaissances et contribuer au setup agentique\n\n• Communication : être transparent·e sur les avancées et participer à une culture du feedback constant\n\n• Qualité de service : être garant du périmètre (alerting, maintenance) et gérer la dette technique de façon proactive\n\nL’IA dans ton quotidien\n• Utiliser des assistants de code et des agents au quotidien, et partager ce qui marche (et ce qui ne marche pas)\n\n• Rendre notre code « agent-friendly » : conventions, documentation, tests de bout en bout, contexte accessible, pour que humains et agents travaillent efficacement\n\n• Rester pleinement responsable du code généré : l’IA produit, tu assumes ce qui part en production\n\nCe que nous offrons\n• L’IA et l’agentique dans notre façon de travailler : dans les outils, dans le quotidien, dans ce que nous attendons de toi comme dans ce que nous te donnons pour le faire\n\n• Une autonomie réelle sur le delivery, un ownership partagé dans la squad, et des pratiques d’ingénierie sérieuses : pair / mob programming, tests automatisés, CI/CD, IaC, environnement de dev agentique\n\n• Une plateforme d’expérimentation qui mesure l’impact de ce que ta squad livre, via des A/B tests couvrant toute la stack\n\n• Horaires flexibles, full remote depuis la France, et 2 jours en présentiel tous les deux mois à Bordeaux\n\nNotre stack\n• Node.js / TypeScript / React / React Native\n\n• Google Cloud Platform (Cloud Run) + PostgreSQL sur CloudSQL\n\n• GitHub, CI via CircleCI, CD via GitHub Actions\n\n• Infrastructure as Code via Terraform\n\n• Claude / Codex / OpenRouter / Langfuse",
-    "description_excerpt": "Chez Wanteeed, développer, c’est déjà penser produit : cadrer le problème, arbitrer, livrer et mesurer. L’IA ne change pas ça, elle le rend de plus en plus central. Si tu es convaincu·e que le métier de dev évolue dans ce sens, lis la suite.\nTon rôle\n• Tu rejoins la squad Platform & Growth (3 développeurs, tu seras le ou la 4e) pour…",
-    "profile_excerpt": "• Tu as plus de 5 ans d’expérience en développement web\n\n• Tu as une pratique installée du travail avec le produit : tu as déjà cadré des problèmes avec un PM ou un designer, arbitré un périmètre, su dire non quand il le fallait\n\n• Tu aimes mesurer l’impact de ce que tu livres…",
-    "experience": "5–7 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/HPgHoAIQNOGDQ1Tj-meK2SuzmI6TtWIJAmfMKEeT7Iw/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8zOTEwLzE1NTM1My8yMmZjZDM0Zi1iYmNhLTRkYTctOGNiNy01YjI5MWY4NTJmMDUucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Ouvert au télétravail total",
-      "Subvention télétravail",
-      "Chèques cadeaux",
-      "Team building",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 6,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4166461",
@@ -8597,7 +8623,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4166460",
@@ -8660,7 +8686,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4166459",
@@ -8723,7 +8749,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4166458",
@@ -8786,7 +8812,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4166457",
@@ -8849,7 +8875,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4166456",
@@ -8912,7 +8938,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3268652",
@@ -8958,7 +8984,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3268651",
@@ -9004,7 +9030,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3268650",
@@ -9050,7 +9076,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4296899",
@@ -9089,7 +9115,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4400746",
@@ -9143,7 +9169,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4399058",
@@ -9196,7 +9222,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4399057",
@@ -9249,7 +9275,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4398653",
@@ -9309,7 +9335,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4398652",
@@ -9369,7 +9395,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4398651",
@@ -9429,7 +9455,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4398650",
@@ -9489,7 +9515,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4179046",
@@ -9533,7 +9559,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4179045",
@@ -9577,7 +9603,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4179044",
@@ -9621,7 +9647,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4396522",
@@ -9670,7 +9696,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -9716,7 +9742,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -9762,7 +9788,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4319514",
@@ -9809,7 +9835,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4319513",
@@ -9856,7 +9882,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4319512",
@@ -9903,7 +9929,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4280490",
@@ -9956,7 +9982,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4280489",
@@ -10009,7 +10035,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4288809",
@@ -10067,7 +10093,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3039617",
@@ -10119,7 +10145,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3039616",
@@ -10171,7 +10197,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3039615",
@@ -10223,7 +10249,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3039614",
@@ -10275,7 +10301,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3039613",
@@ -10327,7 +10353,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3039612",
@@ -10379,7 +10405,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4179201",
@@ -10430,7 +10456,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4391100",
@@ -10476,7 +10502,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4390898",
@@ -10575,7 +10601,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:04+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4386215",
@@ -10666,7 +10692,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4385277",
@@ -10715,7 +10741,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4385276",
@@ -10764,7 +10790,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4385275",
@@ -10813,7 +10839,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4384769",
@@ -10858,7 +10884,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4384768",
@@ -10903,7 +10929,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4384767",
@@ -10948,7 +10974,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3619064",
@@ -10999,7 +11025,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:495541",
@@ -11050,7 +11076,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:495540",
@@ -11101,7 +11127,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4169849",
@@ -11148,7 +11174,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4169848",
@@ -11195,7 +11221,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -11239,7 +11265,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4379399",
@@ -11292,7 +11318,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4379398",
@@ -11345,7 +11371,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4379397",
@@ -11395,7 +11421,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4379396",
@@ -11445,7 +11471,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3905049",
@@ -11486,7 +11512,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3905048",
@@ -11527,7 +11553,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3905047",
@@ -11568,7 +11594,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4378958",
@@ -11617,7 +11643,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4378957",
@@ -11666,7 +11692,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043162",
@@ -11717,7 +11743,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043161",
@@ -11768,7 +11794,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043160",
@@ -11819,7 +11845,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043159",
@@ -11870,7 +11896,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043158",
@@ -11921,7 +11947,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:1143849",
@@ -11968,7 +11994,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4378330",
@@ -12018,7 +12044,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266831",
@@ -12069,7 +12095,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266830",
@@ -12120,7 +12146,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266829",
@@ -12171,7 +12197,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266828",
@@ -12222,7 +12248,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266827",
@@ -12273,7 +12299,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266813",
@@ -12326,7 +12352,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266812",
@@ -12379,7 +12405,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266811",
@@ -12432,7 +12458,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266810",
@@ -12485,7 +12511,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4266809",
@@ -12538,7 +12564,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043321",
@@ -12598,7 +12624,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043320",
@@ -12658,7 +12684,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043319",
@@ -12718,7 +12744,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043318",
@@ -12778,7 +12804,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4043317",
@@ -12838,7 +12864,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4375879",
@@ -12897,7 +12923,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4375878",
@@ -12956,7 +12982,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4375877",
@@ -13015,7 +13041,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4375876",
@@ -13074,7 +13100,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3436463",
@@ -13122,7 +13148,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3436462",
@@ -13170,7 +13196,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3268631",
@@ -13217,7 +13243,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3268630",
@@ -13264,7 +13290,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3268629",
@@ -13311,7 +13337,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4371264",
@@ -13360,7 +13386,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4371263",
@@ -13409,7 +13435,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370016",
@@ -13465,7 +13491,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370015",
@@ -13521,7 +13547,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370014",
@@ -13577,7 +13603,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370013",
@@ -13633,7 +13659,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370012",
@@ -13689,7 +13715,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4370011",
@@ -13745,7 +13771,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4257387",
@@ -13797,7 +13823,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4257386",
@@ -13849,7 +13875,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4364248",
@@ -13894,7 +13920,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4364247",
@@ -13943,7 +13969,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4364246",
@@ -13992,7 +14018,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4364032",
@@ -14054,7 +14080,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4363744",
@@ -14100,7 +14126,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4363743",
@@ -14146,7 +14172,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4246562",
@@ -14201,7 +14227,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4246561",
@@ -14256,7 +14282,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4246560",
@@ -14311,7 +14337,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3067550",
@@ -14350,7 +14376,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3067549",
@@ -14389,7 +14415,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3067548",
@@ -14428,7 +14454,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3067547",
@@ -14467,7 +14493,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3067546",
@@ -14506,7 +14532,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3067545",
@@ -14545,7 +14571,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3588428",
@@ -14591,7 +14617,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3588427",
@@ -14637,7 +14663,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3588426",
@@ -14683,7 +14709,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:3882426",
@@ -14730,7 +14756,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4352486",
@@ -14806,7 +14832,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4255387",
@@ -14861,7 +14887,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4255386",
@@ -14916,7 +14942,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4342538",
@@ -14970,7 +14996,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4342537",
@@ -15024,7 +15050,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4342536",
@@ -15078,7 +15104,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4350141",
@@ -15123,7 +15149,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4350140",
@@ -15168,7 +15194,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4350139",
@@ -15213,7 +15239,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4350138",
@@ -15259,7 +15285,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4350137",
@@ -15305,7 +15331,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4350136",
@@ -15351,7 +15377,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4347525",
@@ -15397,7 +15423,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4347391",
@@ -15445,7 +15471,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4347390",
@@ -15493,7 +15519,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:48+00:00"
   },
   {
     "id": "wttj:4347148",
@@ -15552,7 +15578,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4347147",
@@ -15611,7 +15637,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4339570",
@@ -15702,7 +15728,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4228990",
@@ -15751,157 +15777,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
-  },
-  {
-    "id": "wttj:4117102",
-    "title": "Senior Product Manager - Paris",
-    "company": "Yubo",
-    "company_slug": "yubo",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "product",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-17T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/yubo/jobs/senior-product-manager_paris_YUBO_8lW24Nm?o=YUBO_8lW24Nm",
-    "source": "wttj",
-    "stack": [
-      "Looker",
-      "ChatGpt",
-      "Android",
-      "Slack",
-      "Actively",
-      "Claude",
-      "Amplitude",
-      "Notion",
-      "SQL",
-      "Figma"
-    ],
-    "soft_skills": [
-      "Sensibilisation à la sécurité et à la surveillance",
-      "Machine learning"
-    ],
-    "description": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and human social world, one based on interaction, exploration and possibility.\n\nWe've pioneered a new way for Gen Z to socialize online, and with millions of active users, our goal is to redefine how we connect today and tomorrow. Our team is international, multicultural and deeply committed to its mission.\n\nAs the leading platform to socialize online, we have a special responsibility to build a safe digital space for our community. Safety is embedded in our DNA, and our proactive approach focuses on user protection, support, and education.\n\nWe also work closely with the broader technology industry to share our knowledge and NGOs create industry-leading child protection standards.\n\nJoin us in this exciting journey and help us shape the future of social interactions!\nAbout this role\n\nAt Yubo, Product Managers have real ownership. They work in strong partnership with Product Designers and Engineering, shaping strategy and decisions from problem definition all the way to delivery, with direct and visible impact on both the product and the business.\nWe're looking for a Senior Product Manager to form that partnership with a Product Designer: a duo jointly responsible for the end-to-end experiences you ship together. You'll take ownership of a strategic product area, identify the biggest opportunities, and turn them into clear product bets on a product used by millions of people.\nWe're moving away from small, isolated feature launches toward bigger, end-to-end experiences tested at scale. You'll combine user understanding, data and strong product convictions to frame problems, shape solutions with Design and Engineering, and decide what to scale, iterate, or stop.\nYou'll also work closely with Data, Machine Learning, Brand Marketing and Trust & Safety on challenges ranging from recommendation and discovery to retention, safety, monetization and AI.\nThis role is particularly well suited to someone who enjoys balancing strategic thinking with hands-on execution, and who wants their decisions to have a visible impact on both user experience and business outcomes.\nTo make this dream duo work, we’re basing this role in Paris and looking for someone willing to come to the office once or twice a week.\nYour responsibilities\n• Own a strategic product area from problem definition through delivery and post-launch iteration\n\n• Define product strategy and translate company objectives into clear priorities and measurable outcomes\n\n• Partner closely with Product Design and Engineering to shape end-to-end experiences rather than isolated features\n\n• Use data, research, user feedback, market insights, and product intuition to identify the problems worth solving\n\n• Turn opportunities into bold product bets, measure their impact, and decide whether to scale, iterate, or stop\n\n• Collaborate with Data, Machine Learning, Brand Marketing, Trust & Safety, and Legal to make informed product decisions\n\n• Balance user value, business impact, safety, and technical constraints when making trade-offs\n\n• Create alignment across stakeholders through clear problem framing, strong product conviction, and structured decision-making\n\nTools we use\n• Amplitude, SQL, Looker\n\n• Figma\n\n• Notion\n\n• Slack\n\n• Enterpret\n\n• AI tooling: Claude Code, ChatGPT Codex, Dust\n\nWho you are\n• You have 4+ years of experience as a Product Manager, ideally within consumer mobile products and a startup or scale-up environment\n\n• You are comfortable owning a product area from problem definition through launch and iteration\n\n• You combine strong product intuition with analytical rigor\n\n• You know how to use data, research, user feedback, and experimentation to gui",
-    "description_excerpt": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/yubo/3ef1fd1c-8e60-4edc-b62b-0b25ab6d1b35?utm_source=3RoY6YZEWl",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/M6IJhRfC3zeplDhIzQCciE335j6E4aC_CA2MI5SikiA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTk2LzE1Mjk2OC8zODlhOGFiNC01ODJlLTRhODMtYTBmYS0xZGM2YjFmOGNlZjAucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
-  },
-  {
-    "id": "wttj:4117101",
-    "title": "Senior Product Manager - Paris",
-    "company": "Yubo",
-    "company_slug": "yubo",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "product",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-17T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/yubo/jobs/senior-product-manager_paris_YUBO_8lW24Nm?o=YUBO_8lW24Nm",
-    "source": "wttj",
-    "stack": [
-      "Looker",
-      "ChatGpt",
-      "Android",
-      "Slack",
-      "Actively",
-      "Claude",
-      "Amplitude",
-      "Notion",
-      "SQL",
-      "Figma"
-    ],
-    "soft_skills": [
-      "Sensibilisation à la sécurité et à la surveillance",
-      "Machine learning"
-    ],
-    "description": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and human social world, one based on interaction, exploration and possibility.\n\nWe've pioneered a new way for Gen Z to socialize online, and with millions of active users, our goal is to redefine how we connect today and tomorrow. Our team is international, multicultural and deeply committed to its mission.\n\nAs the leading platform to socialize online, we have a special responsibility to build a safe digital space for our community. Safety is embedded in our DNA, and our proactive approach focuses on user protection, support, and education.\n\nWe also work closely with the broader technology industry to share our knowledge and NGOs create industry-leading child protection standards.\n\nJoin us in this exciting journey and help us shape the future of social interactions!\nAbout this role\n\nAt Yubo, Product Managers have real ownership. They work in strong partnership with Product Designers and Engineering, shaping strategy and decisions from problem definition all the way to delivery, with direct and visible impact on both the product and the business.\nWe're looking for a Senior Product Manager to form that partnership with a Product Designer: a duo jointly responsible for the end-to-end experiences you ship together. You'll take ownership of a strategic product area, identify the biggest opportunities, and turn them into clear product bets on a product used by millions of people.\nWe're moving away from small, isolated feature launches toward bigger, end-to-end experiences tested at scale. You'll combine user understanding, data and strong product convictions to frame problems, shape solutions with Design and Engineering, and decide what to scale, iterate, or stop.\nYou'll also work closely with Data, Machine Learning, Brand Marketing and Trust & Safety on challenges ranging from recommendation and discovery to retention, safety, monetization and AI.\nThis role is particularly well suited to someone who enjoys balancing strategic thinking with hands-on execution, and who wants their decisions to have a visible impact on both user experience and business outcomes.\nTo make this dream duo work, we’re basing this role in Paris and looking for someone willing to come to the office once or twice a week.\nYour responsibilities\n• Own a strategic product area from problem definition through delivery and post-launch iteration\n\n• Define product strategy and translate company objectives into clear priorities and measurable outcomes\n\n• Partner closely with Product Design and Engineering to shape end-to-end experiences rather than isolated features\n\n• Use data, research, user feedback, market insights, and product intuition to identify the problems worth solving\n\n• Turn opportunities into bold product bets, measure their impact, and decide whether to scale, iterate, or stop\n\n• Collaborate with Data, Machine Learning, Brand Marketing, Trust & Safety, and Legal to make informed product decisions\n\n• Balance user value, business impact, safety, and technical constraints when making trade-offs\n\n• Create alignment across stakeholders through clear problem framing, strong product conviction, and structured decision-making\n\nTools we use\n• Amplitude, SQL, Looker\n\n• Figma\n\n• Notion\n\n• Slack\n\n• Enterpret\n\n• AI tooling: Claude Code, ChatGPT Codex, Dust\n\nWho you are\n• You have 4+ years of experience as a Product Manager, ideally within consumer mobile products and a startup or scale-up environment\n\n• You are comfortable owning a product area from problem definition through launch and iteration\n\n• You combine strong product intuition with analytical rigor\n\n• You know how to use data, research, user feedback, and experimentation to gui",
-    "description_excerpt": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/yubo/3ef1fd1c-8e60-4edc-b62b-0b25ab6d1b35?utm_source=3RoY6YZEWl",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/M6IJhRfC3zeplDhIzQCciE335j6E4aC_CA2MI5SikiA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTk2LzE1Mjk2OC8zODlhOGFiNC01ODJlLTRhODMtYTBmYS0xZGM2YjFmOGNlZjAucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
-  },
-  {
-    "id": "wttj:4117100",
-    "title": "Senior Product Manager - Paris",
-    "company": "Yubo",
-    "company_slug": "yubo",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "product",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-17T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/yubo/jobs/senior-product-manager_paris_YUBO_8lW24Nm?o=YUBO_8lW24Nm",
-    "source": "wttj",
-    "stack": [
-      "Looker",
-      "ChatGpt",
-      "Android",
-      "Slack",
-      "Actively",
-      "Claude",
-      "Amplitude",
-      "Notion",
-      "SQL",
-      "Figma"
-    ],
-    "soft_skills": [
-      "Sensibilisation à la sécurité et à la surveillance",
-      "Machine learning"
-    ],
-    "description": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and human social world, one based on interaction, exploration and possibility.\n\nWe've pioneered a new way for Gen Z to socialize online, and with millions of active users, our goal is to redefine how we connect today and tomorrow. Our team is international, multicultural and deeply committed to its mission.\n\nAs the leading platform to socialize online, we have a special responsibility to build a safe digital space for our community. Safety is embedded in our DNA, and our proactive approach focuses on user protection, support, and education.\n\nWe also work closely with the broader technology industry to share our knowledge and NGOs create industry-leading child protection standards.\n\nJoin us in this exciting journey and help us shape the future of social interactions!\nAbout this role\n\nAt Yubo, Product Managers have real ownership. They work in strong partnership with Product Designers and Engineering, shaping strategy and decisions from problem definition all the way to delivery, with direct and visible impact on both the product and the business.\nWe're looking for a Senior Product Manager to form that partnership with a Product Designer: a duo jointly responsible for the end-to-end experiences you ship together. You'll take ownership of a strategic product area, identify the biggest opportunities, and turn them into clear product bets on a product used by millions of people.\nWe're moving away from small, isolated feature launches toward bigger, end-to-end experiences tested at scale. You'll combine user understanding, data and strong product convictions to frame problems, shape solutions with Design and Engineering, and decide what to scale, iterate, or stop.\nYou'll also work closely with Data, Machine Learning, Brand Marketing and Trust & Safety on challenges ranging from recommendation and discovery to retention, safety, monetization and AI.\nThis role is particularly well suited to someone who enjoys balancing strategic thinking with hands-on execution, and who wants their decisions to have a visible impact on both user experience and business outcomes.\nTo make this dream duo work, we’re basing this role in Paris and looking for someone willing to come to the office once or twice a week.\nYour responsibilities\n• Own a strategic product area from problem definition through delivery and post-launch iteration\n\n• Define product strategy and translate company objectives into clear priorities and measurable outcomes\n\n• Partner closely with Product Design and Engineering to shape end-to-end experiences rather than isolated features\n\n• Use data, research, user feedback, market insights, and product intuition to identify the problems worth solving\n\n• Turn opportunities into bold product bets, measure their impact, and decide whether to scale, iterate, or stop\n\n• Collaborate with Data, Machine Learning, Brand Marketing, Trust & Safety, and Legal to make informed product decisions\n\n• Balance user value, business impact, safety, and technical constraints when making trade-offs\n\n• Create alignment across stakeholders through clear problem framing, strong product conviction, and structured decision-making\n\nTools we use\n• Amplitude, SQL, Looker\n\n• Figma\n\n• Notion\n\n• Slack\n\n• Enterpret\n\n• AI tooling: Claude Code, ChatGPT Codex, Dust\n\nWho you are\n• You have 4+ years of experience as a Product Manager, ideally within consumer mobile products and a startup or scale-up environment\n\n• You are comfortable owning a product area from problem definition through launch and iteration\n\n• You combine strong product intuition with analytical rigor\n\n• You know how to use data, research, user feedback, and experimentation to gui",
-    "description_excerpt": "Who we are\n\nYubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are and whenever they feel social. That's why we’re building a more spontaneous and…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/yubo/3ef1fd1c-8e60-4edc-b62b-0b25ab6d1b35?utm_source=3RoY6YZEWl",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/M6IJhRfC3zeplDhIzQCciE335j6E4aC_CA2MI5SikiA/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTk2LzE1Mjk2OC8zODlhOGFiNC01ODJlLTRhODMtYTBmYS0xZGM2YjFmOGNlZjAucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4331105",
@@ -15947,7 +15823,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4331104",
@@ -16008,7 +15884,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4331099",
@@ -16054,7 +15930,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4029006",
@@ -16099,7 +15975,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4028989",
@@ -16142,7 +16018,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4029004",
@@ -16185,7 +16061,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4249842",
@@ -16224,7 +16100,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4249841",
@@ -16263,7 +16139,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4249840",
@@ -16302,7 +16178,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4249839",
@@ -16341,7 +16217,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4249838",
@@ -16380,7 +16256,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:4249837",
@@ -16419,7 +16295,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   },
   {
     "id": "wttj:3800828",
@@ -16472,6 +16348,6 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:49:05+00:00"
+    "enriched_at": "2026-12-20T10:52:49+00:00"
   }
 ]

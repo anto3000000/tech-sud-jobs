@@ -1,8 +1,8 @@
 {
-  "last_generated_date": "2026-12-19",
+  "last_generated_date": "2026-12-20",
   "bucket_last_used": {
     "eng-13": "2026-12-13",
-    "eng-06": "2026-12-12",
+    "eng-06": "2026-12-20",
     "eng-83": "2026-12-16",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-18",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "capgemini-developpeuse-developpeur-cpp-475b7e": "2026-12-05",
-    "orange-ingenieur-expert-developpement-integration-operations-cloud-f-h-4ffd8a": "2026-12-05",
-    "thales-ingenieur-developpement-automatisation-outils-informatiques-h-f-250002": "2026-12-05",
-    "thales-ingenieur-developpement-espion-simulateur-can-h-f-839f05": "2026-12-05",
-    "capgemini-developpeuse-developpeur-logiciel-embarque-dc5724": "2026-12-05",
     "thales-cryptographie-post-quantique-embarquee-h-f-098a5a": "2026-12-06",
     "alten-developpeur-java-experimente-49bf7b": "2026-12-06",
     "cea-developpement-d-un-code-de-calcul-electromagnetique-dans-les-plasm-a0863e": "2026-12-06",
@@ -97,7 +92,12 @@
     "septeo-graphiste-brand-motion-designer-f-h-ecbe6a": "2026-12-19",
     "thales-product-owner-batiments-de-surface-f-h-3bf055": "2026-12-19",
     "exalt-product-designer-h-f-exalt-azur-64063f": "2026-12-19",
-    "exalt-product-owner-h-f-exalt-azur-d80a46": "2026-12-19"
+    "exalt-product-owner-h-f-exalt-azur-d80a46": "2026-12-19",
+    "thales-tech-lead-logiciel-infrastructure-sonar-f-h-cca9fb": "2026-12-20",
+    "capgemini-developpeuse-developpeur-confirme-java-fullstack-9b9793": "2026-12-20",
+    "meritis-software-engineer-cpp-h-f-5059b8": "2026-12-20",
+    "the-adecco-group-chef-de-projet-iot-h-f-593357": "2026-12-20",
+    "thales-ingenieur-informatique-conception-et-developpement-web-des-inte-7515b7": "2026-12-20"
   },
   "last_published_date": "2026-12-19"
 }

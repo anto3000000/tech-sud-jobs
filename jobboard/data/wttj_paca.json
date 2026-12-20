@@ -1,5 +1,303 @@
 [
   {
+    "id": "wttj:4330579",
+    "title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
+    "company": "Gojob",
+    "company_slug": "gojob",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "Stage",
+    "remote": "sur site",
+    "category": "devops",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/gojob/jobs/stage-platform-engineer-base-a-aix-en-provence-h-f_aix-en-provence?o=GOJOB_eNe0R2Z",
+    "source": "wttj",
+    "stack": [
+      "Grafana",
+      "GitLab CI",
+      "Kubernetes",
+      "ArgoCD",
+      "Elasticsearch",
+      "BigQuery",
+      "PostgreSQL",
+      "LangChain",
+      "Claude",
+      "Airbyte",
+      "MongoDB",
+      "OpenTelemetry",
+      "Google Cloud Platform",
+      "Prometheus"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Amélioration continue",
+      "Collaboration et travail d'équipe",
+      "Gestion de l’infrastructure cloud"
+    ],
+    "description": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en production.\nÀ l’issue du stage, l’aventure pourra se poursuivre en CDI.\n🌟 A quoi ressemblera votre quotidien\nDans le périmètre de votre squad, vous livrez principalement des features innovantes à fort impact : vous êtes amené·e à comprendre le besoin de l’équipe tech, à définir une solution correspondante, à l'implémenter en suivant les bonnes pratiques, vous assurer de sa mise en production et de son bon fonctionnement.\nDans le scope des guildes, vous serez amené·e à travailler sur des sujets techniques transverses qui vous passionnent et qui auront un fort impact sur vos pairs (frontend, backend, améliorations DX, architecture, librairies transverses, sujets IA…).\nEt c’est aussi partager des valeurs au sein de l’équipe tech :\n• Passion : on aime apprendre, partager et faire évoluer nos pratiques. Meet-ups, talks, conférences ou BBL font régulièrement partie de la vie de l’équipe.\n\n• Pragmatisme : on privilégie les solutions simples et efficaces, avec un objectif clair : créer de la valeur rapidement, sans sur-ingénierie.\n\n• Humilité : le feedback fait partie de notre quotidien. On partage ce qui fonctionne comme ce qui peut être amélioré, avec transparence et bienveillance.\n\nEn termes de stack tech, de quoi parlons-nous ?\nLa squad Platform maintient et améliore en continu de nombreux assets, dont :\nInfrastructure - Kubernetes, Google Cloud Platform\nGestion de la configuration - as-code et versionnée (Config Connector, Crossplane, OpenTofu)\nRéseau - Ingress / Gateway API controllers (points d’entrée trafic)\nSécurité - cert-manager, firewalls, protections acteurs malveillants\nMonitoring - OpenTelemetry first, Tsuga, Prometheus, Grafana\nCI/CD - Gitlab CI, ArgoCD, runners self-hosted\nData - Airflow, Airbyte, PostgreSQL, Elasticsearch, MongoDB, BigQuery\nGenAI - Claude, LiteLLM, LangChain, Langfuse\n🤖 L’IA au service de nos équipes\nL’IA ne se limite pas à nos produits : elle fait partie de notre façon de travailler. Les développeurs utilisent notamment Claude pour construire des features, investiguer et corriger des bugs, avec un harness que nous faisons évoluer en continu.\n• Côté tech : les devs s’appuient sur Claude pour construire des features et corriger des bugs, et nous améliorons en continu notre harness (l’outillage et les conventions qui encadrent l’IA dans notre code).\n\n• Côté produit et ops : les PM et les équipes opérationnelles construisent elles-mêmes leurs apps, publiées sur notre app store interne.\n\n🎁 Ce qui vous attend\nDe l’autonomie et de l’impact\nVous ne serez pas là pour exécuter des tickets. Vous prendrez progressivement en charge des sujets de bout en bout, participerez aux décisions techniques et produit, et verrez directement l’impact de ce que vous construisez sur nos utilisateurs.\nCet impact est aussi social : en 2025, 35 % de nos intérimaires étaient des jeunes ni en emploi, ni en études, ni en formation (NEET), soit plus de 5 400 jeunes accompagnés vers l’emploi.\nUne vraie culture d’ingénierie\nDéploiement continu, pair programming, TDD, Domain-Driven Design, Clean Architecture… Nous cherchons en permanence à améliorer notre façon de construire, sans transformer nos pratiques en dogmes.\nDu temps pour apprendre et progresser\nFormations internes et externes, veille, guildes, partage de connaissances : l’apprentissage fait partie du quotidien. Chaque semaine, notre Tech Book Club nous permet également d’approfondir ensemble des sujets techniques, avec des dizaines de livres disponibles.\nUne équipe ouverte sur l’extérieur\nNous participons régulièrement à des meet-ups et conférences comme Sunny Tech, NodeConf ou DevOps D-Day, pour apprendre mais aussi partager nos pratiques avec ",
+    "description_excerpt": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "sur site",
+    "apply_url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc/apply?lever-origin=applied&lever-source=wttj",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/1jm5DsA5-foM8kPQ9FmQxjPNhH4RiimkWH1yaC_txwI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTIwLzE1MDU4My84MDE3NjE4OS0wNDk0LTRkMDEtYTVmNy1mZmIyYjc4Yzg0ZWYucG5n",
+    "benefits_preview": [
+      "Congés payés supplémentaires",
+      "Entre 1-2 jours de télétravail",
+      "Plan de développement professionnel",
+      "Afterworks, Déjeuners d'équipe, etc.",
+      "Allocation sportive",
+      "Subventions CSE (Sport, Culture,...)"
+    ],
+    "benefits_count": 10,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:43+00:00"
+  },
+  {
+    "id": "wttj:4330578",
+    "title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
+    "company": "Gojob",
+    "company_slug": "gojob",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "Stage",
+    "remote": "sur site",
+    "category": "devops",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/gojob/jobs/stage-platform-engineer-base-a-aix-en-provence-h-f_aix-en-provence?o=GOJOB_eNe0R2Z",
+    "source": "wttj",
+    "stack": [
+      "Grafana",
+      "GitLab CI",
+      "Kubernetes",
+      "ArgoCD",
+      "Elasticsearch",
+      "BigQuery",
+      "PostgreSQL",
+      "LangChain",
+      "Claude",
+      "Airbyte",
+      "MongoDB",
+      "OpenTelemetry",
+      "Google Cloud Platform",
+      "Prometheus"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Amélioration continue",
+      "Collaboration et travail d'équipe",
+      "Gestion de l’infrastructure cloud"
+    ],
+    "description": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en production.\nÀ l’issue du stage, l’aventure pourra se poursuivre en CDI.\n🌟 A quoi ressemblera votre quotidien\nDans le périmètre de votre squad, vous livrez principalement des features innovantes à fort impact : vous êtes amené·e à comprendre le besoin de l’équipe tech, à définir une solution correspondante, à l'implémenter en suivant les bonnes pratiques, vous assurer de sa mise en production et de son bon fonctionnement.\nDans le scope des guildes, vous serez amené·e à travailler sur des sujets techniques transverses qui vous passionnent et qui auront un fort impact sur vos pairs (frontend, backend, améliorations DX, architecture, librairies transverses, sujets IA…).\nEt c’est aussi partager des valeurs au sein de l’équipe tech :\n• Passion : on aime apprendre, partager et faire évoluer nos pratiques. Meet-ups, talks, conférences ou BBL font régulièrement partie de la vie de l’équipe.\n\n• Pragmatisme : on privilégie les solutions simples et efficaces, avec un objectif clair : créer de la valeur rapidement, sans sur-ingénierie.\n\n• Humilité : le feedback fait partie de notre quotidien. On partage ce qui fonctionne comme ce qui peut être amélioré, avec transparence et bienveillance.\n\nEn termes de stack tech, de quoi parlons-nous ?\nLa squad Platform maintient et améliore en continu de nombreux assets, dont :\nInfrastructure - Kubernetes, Google Cloud Platform\nGestion de la configuration - as-code et versionnée (Config Connector, Crossplane, OpenTofu)\nRéseau - Ingress / Gateway API controllers (points d’entrée trafic)\nSécurité - cert-manager, firewalls, protections acteurs malveillants\nMonitoring - OpenTelemetry first, Tsuga, Prometheus, Grafana\nCI/CD - Gitlab CI, ArgoCD, runners self-hosted\nData - Airflow, Airbyte, PostgreSQL, Elasticsearch, MongoDB, BigQuery\nGenAI - Claude, LiteLLM, LangChain, Langfuse\n🤖 L’IA au service de nos équipes\nL’IA ne se limite pas à nos produits : elle fait partie de notre façon de travailler. Les développeurs utilisent notamment Claude pour construire des features, investiguer et corriger des bugs, avec un harness que nous faisons évoluer en continu.\n• Côté tech : les devs s’appuient sur Claude pour construire des features et corriger des bugs, et nous améliorons en continu notre harness (l’outillage et les conventions qui encadrent l’IA dans notre code).\n\n• Côté produit et ops : les PM et les équipes opérationnelles construisent elles-mêmes leurs apps, publiées sur notre app store interne.\n\n🎁 Ce qui vous attend\nDe l’autonomie et de l’impact\nVous ne serez pas là pour exécuter des tickets. Vous prendrez progressivement en charge des sujets de bout en bout, participerez aux décisions techniques et produit, et verrez directement l’impact de ce que vous construisez sur nos utilisateurs.\nCet impact est aussi social : en 2025, 35 % de nos intérimaires étaient des jeunes ni en emploi, ni en études, ni en formation (NEET), soit plus de 5 400 jeunes accompagnés vers l’emploi.\nUne vraie culture d’ingénierie\nDéploiement continu, pair programming, TDD, Domain-Driven Design, Clean Architecture… Nous cherchons en permanence à améliorer notre façon de construire, sans transformer nos pratiques en dogmes.\nDu temps pour apprendre et progresser\nFormations internes et externes, veille, guildes, partage de connaissances : l’apprentissage fait partie du quotidien. Chaque semaine, notre Tech Book Club nous permet également d’approfondir ensemble des sujets techniques, avec des dizaines de livres disponibles.\nUne équipe ouverte sur l’extérieur\nNous participons régulièrement à des meet-ups et conférences comme Sunny Tech, NodeConf ou DevOps D-Day, pour apprendre mais aussi partager nos pratiques avec ",
+    "description_excerpt": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "sur site",
+    "apply_url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc/apply?lever-origin=applied&lever-source=wttj",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/1jm5DsA5-foM8kPQ9FmQxjPNhH4RiimkWH1yaC_txwI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTIwLzE1MDU4My84MDE3NjE4OS0wNDk0LTRkMDEtYTVmNy1mZmIyYjc4Yzg0ZWYucG5n",
+    "benefits_preview": [
+      "Congés payés supplémentaires",
+      "Entre 1-2 jours de télétravail",
+      "Plan de développement professionnel",
+      "Afterworks, Déjeuners d'équipe, etc.",
+      "Allocation sportive",
+      "Subventions CSE (Sport, Culture,...)"
+    ],
+    "benefits_count": 10,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:43+00:00"
+  },
+  {
+    "id": "wttj:4330577",
+    "title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
+    "company": "Gojob",
+    "company_slug": "gojob",
+    "city": "Aix-En-Provence",
+    "cities": [
+      "Aix-En-Provence"
+    ],
+    "department": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "Stage",
+    "remote": "sur site",
+    "category": "devops",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/gojob/jobs/stage-platform-engineer-base-a-aix-en-provence-h-f_aix-en-provence?o=GOJOB_eNe0R2Z",
+    "source": "wttj",
+    "stack": [
+      "Grafana",
+      "GitLab CI",
+      "Kubernetes",
+      "ArgoCD",
+      "Elasticsearch",
+      "BigQuery",
+      "PostgreSQL",
+      "LangChain",
+      "Claude",
+      "Airbyte",
+      "MongoDB",
+      "OpenTelemetry",
+      "Google Cloud Platform",
+      "Prometheus"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Amélioration continue",
+      "Collaboration et travail d'équipe",
+      "Gestion de l’infrastructure cloud"
+    ],
+    "description": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en production.\nÀ l’issue du stage, l’aventure pourra se poursuivre en CDI.\n🌟 A quoi ressemblera votre quotidien\nDans le périmètre de votre squad, vous livrez principalement des features innovantes à fort impact : vous êtes amené·e à comprendre le besoin de l’équipe tech, à définir une solution correspondante, à l'implémenter en suivant les bonnes pratiques, vous assurer de sa mise en production et de son bon fonctionnement.\nDans le scope des guildes, vous serez amené·e à travailler sur des sujets techniques transverses qui vous passionnent et qui auront un fort impact sur vos pairs (frontend, backend, améliorations DX, architecture, librairies transverses, sujets IA…).\nEt c’est aussi partager des valeurs au sein de l’équipe tech :\n• Passion : on aime apprendre, partager et faire évoluer nos pratiques. Meet-ups, talks, conférences ou BBL font régulièrement partie de la vie de l’équipe.\n\n• Pragmatisme : on privilégie les solutions simples et efficaces, avec un objectif clair : créer de la valeur rapidement, sans sur-ingénierie.\n\n• Humilité : le feedback fait partie de notre quotidien. On partage ce qui fonctionne comme ce qui peut être amélioré, avec transparence et bienveillance.\n\nEn termes de stack tech, de quoi parlons-nous ?\nLa squad Platform maintient et améliore en continu de nombreux assets, dont :\nInfrastructure - Kubernetes, Google Cloud Platform\nGestion de la configuration - as-code et versionnée (Config Connector, Crossplane, OpenTofu)\nRéseau - Ingress / Gateway API controllers (points d’entrée trafic)\nSécurité - cert-manager, firewalls, protections acteurs malveillants\nMonitoring - OpenTelemetry first, Tsuga, Prometheus, Grafana\nCI/CD - Gitlab CI, ArgoCD, runners self-hosted\nData - Airflow, Airbyte, PostgreSQL, Elasticsearch, MongoDB, BigQuery\nGenAI - Claude, LiteLLM, LangChain, Langfuse\n🤖 L’IA au service de nos équipes\nL’IA ne se limite pas à nos produits : elle fait partie de notre façon de travailler. Les développeurs utilisent notamment Claude pour construire des features, investiguer et corriger des bugs, avec un harness que nous faisons évoluer en continu.\n• Côté tech : les devs s’appuient sur Claude pour construire des features et corriger des bugs, et nous améliorons en continu notre harness (l’outillage et les conventions qui encadrent l’IA dans notre code).\n\n• Côté produit et ops : les PM et les équipes opérationnelles construisent elles-mêmes leurs apps, publiées sur notre app store interne.\n\n🎁 Ce qui vous attend\nDe l’autonomie et de l’impact\nVous ne serez pas là pour exécuter des tickets. Vous prendrez progressivement en charge des sujets de bout en bout, participerez aux décisions techniques et produit, et verrez directement l’impact de ce que vous construisez sur nos utilisateurs.\nCet impact est aussi social : en 2025, 35 % de nos intérimaires étaient des jeunes ni en emploi, ni en études, ni en formation (NEET), soit plus de 5 400 jeunes accompagnés vers l’emploi.\nUne vraie culture d’ingénierie\nDéploiement continu, pair programming, TDD, Domain-Driven Design, Clean Architecture… Nous cherchons en permanence à améliorer notre façon de construire, sans transformer nos pratiques en dogmes.\nDu temps pour apprendre et progresser\nFormations internes et externes, veille, guildes, partage de connaissances : l’apprentissage fait partie du quotidien. Chaque semaine, notre Tech Book Club nous permet également d’approfondir ensemble des sujets techniques, avec des dizaines de livres disponibles.\nUne équipe ouverte sur l’extérieur\nNous participons régulièrement à des meet-ups et conférences comme Sunny Tech, NodeConf ou DevOps D-Day, pour apprendre mais aussi partager nos pratiques avec ",
+    "description_excerpt": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "sur site",
+    "apply_url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc/apply?lever-origin=applied&lever-source=wttj",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/1jm5DsA5-foM8kPQ9FmQxjPNhH4RiimkWH1yaC_txwI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTIwLzE1MDU4My84MDE3NjE4OS0wNDk0LTRkMDEtYTVmNy1mZmIyYjc4Yzg0ZWYucG5n",
+    "benefits_preview": [
+      "Congés payés supplémentaires",
+      "Entre 1-2 jours de télétravail",
+      "Plan de développement professionnel",
+      "Afterworks, Déjeuners d'équipe, etc.",
+      "Allocation sportive",
+      "Subventions CSE (Sport, Culture,...)"
+    ],
+    "benefits_count": 10,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:43+00:00"
+  },
+  {
+    "id": "wttj:3897335",
+    "title": "Chef de projet infrastructure  (H/F)",
+    "company": "Meritis",
+    "company_slug": "meritis",
+    "city": "Valbonne",
+    "cities": [
+      "Valbonne"
+    ],
+    "department": "Maritime Alps",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": 4,
+    "published_at": "2026-12-20T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ingenieur-de-production-mqseries-h-f_sophia-antipolis?o=MERIT_R1q1p2A",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [
+      "Accessibilité",
+      "Cahier des charges techniques",
+      "Aptitude à résoudre les problèmes"
+    ],
+    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\nDans le cadre d’un projet d’envergure chez l’un de nos clients, nous recherchons un Chef de projet Infrastructure confirmé, qui aura pour principales missions :\n• Coordonner les équipes. \n\n• Suivre les plannings, budgets, risques et délais.\n\n• Anticiper les difficultés et gérer les priorités.\n\n• Organiser les réunions et assurer le reporting.\n\n• Piloter les migrations et déménagements.\n\nExpertise technique\n• Rédiger les cahiers des charges.\n\n• Définir les architectures techniques.\n\n• Étudier et proposer des solutions.\n\n• Préparer les plans de migration et de bascule.\n\n• Résoudre les problèmes techniques et organisationnels.",
+    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
+    "profile_excerpt": "• Vous avez un Bac+5 \n• Environ 15 ans d’expérience dans les infrastructures informatiques.\n\n• 8 à 10 ans d’expérience dans le pilotage de projets techniques complexes.\n\nAdditional Information\nDevenir collaborateur Meritis c’est :\n• Des parcours professionnels sur mesure…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": null,
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000167922813-chef-de-projet-infrastructure-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
+    "benefits_preview": [
+      "Entre 1-2 jours de télétravail",
+      "Remboursement au delà des 50%",
+      "RTT / Jour de repos",
+      "Allocation sportive",
+      "Afterworks, Déjeuners d'équipe, etc."
+    ],
+    "benefits_count": 24,
+    "start_date": null,
+    "enriched_at": "2026-12-20T10:52:44+00:00"
+  },
+  {
+    "id": "wttj:4325861",
+    "title": "Backend Engineer JED-3608 test",
+    "company": "Isahit - Compte de tests",
+    "company_slug": "isahit-compte-de-tests",
+    "city": "Nice",
+    "cities": [
+      "Nice"
+    ],
+    "department": "Maritime Alps",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "sur site",
+    "category": "eng",
+    "profession": null,
+    "salary": "3500–5000 EUR",
+    "experience_min_years": 3,
+    "published_at": "2026-12-19T17:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/isahit-compte-de-tests/jobs/backend-engineer-jed-3608-test_nice?o=ICDT_40V6Qla",
+    "source": "wttj"
+  },
+  {
+    "id": "wttj:4325860",
+    "title": "Backend Engineer JED-3608 test",
+    "company": "Isahit - Compte de tests",
+    "company_slug": "isahit-compte-de-tests",
+    "city": "Nice",
+    "cities": [
+      "Nice"
+    ],
+    "department": "Maritime Alps",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "sur site",
+    "category": "eng",
+    "profession": null,
+    "salary": "3500–5000 EUR",
+    "experience_min_years": 3,
+    "published_at": "2026-12-19T17:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/isahit-compte-de-tests/jobs/backend-engineer-jed-3608-test_nice?o=ICDT_40V6Qla",
+    "source": "wttj"
+  },
+  {
+    "id": "wttj:4325859",
+    "title": "Backend Engineer JED-3608 test",
+    "company": "Isahit - Compte de tests",
+    "company_slug": "isahit-compte-de-tests",
+    "city": "Nice",
+    "cities": [
+      "Nice"
+    ],
+    "department": "Maritime Alps",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "contract": "CDI",
+    "remote": "sur site",
+    "category": "eng",
+    "profession": null,
+    "salary": "3500–5000 EUR",
+    "experience_min_years": 3,
+    "published_at": "2026-12-19T17:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/isahit-compte-de-tests/jobs/backend-engineer-jed-3608-test_nice?o=ICDT_40V6Qla",
+    "source": "wttj"
+  },
+  {
     "id": "wttj:4438403",
     "title": "Ingénieur Suivi Fournisseurs - Équipements Électriques / Électroniques",
     "company": "B-HIVE",
@@ -42,7 +340,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4438040",
@@ -96,7 +394,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437972",
@@ -146,7 +444,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437806",
@@ -193,7 +491,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437791",
@@ -242,7 +540,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437713",
@@ -292,7 +590,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4346380",
@@ -335,7 +633,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437485",
@@ -388,7 +686,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437453",
@@ -441,7 +739,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437405",
@@ -500,7 +798,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437404",
@@ -559,7 +857,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437350",
@@ -604,7 +902,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437342",
@@ -644,7 +942,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437338",
@@ -689,7 +987,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437267",
@@ -744,7 +1042,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -800,7 +1098,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437238",
@@ -840,7 +1138,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437234",
@@ -881,7 +1179,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437231",
@@ -923,7 +1221,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -976,7 +1274,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437142",
@@ -1033,7 +1331,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4437106",
@@ -1076,7 +1374,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4436730",
@@ -1115,7 +1413,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4328879",
@@ -1168,7 +1466,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4436166",
@@ -1224,7 +1522,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4436164",
@@ -1268,7 +1566,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4436160",
@@ -1316,7 +1614,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4339033",
@@ -1370,7 +1668,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4339025",
@@ -1414,7 +1712,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4435735",
@@ -1460,7 +1758,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:1473573",
@@ -1509,7 +1807,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4435501",
@@ -1554,7 +1852,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4435477",
@@ -1601,7 +1899,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:1669187",
@@ -1654,7 +1952,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4435416",
@@ -1702,7 +2000,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4435413",
@@ -1751,7 +2049,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4337886",
@@ -1802,7 +2100,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4108290",
@@ -1854,7 +2152,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-07T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4435222",
@@ -1896,7 +2194,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4434473",
@@ -1945,7 +2243,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4324648",
@@ -1994,7 +2292,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4434424",
@@ -2050,7 +2348,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4434414",
@@ -2099,7 +2397,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4434296",
@@ -2144,7 +2442,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4434290",
@@ -2188,7 +2486,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4346258",
@@ -2236,7 +2534,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4336723",
@@ -2282,7 +2580,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4434129",
@@ -2333,7 +2631,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4433702",
@@ -2377,7 +2675,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4394675",
@@ -2419,7 +2717,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4394637",
@@ -2459,7 +2757,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4432718",
@@ -2507,7 +2805,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4432581",
@@ -2558,7 +2856,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4432433",
@@ -2617,7 +2915,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4336813",
@@ -2665,7 +2963,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4291646",
@@ -2735,7 +3033,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4291645",
@@ -2805,7 +3103,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3990400",
@@ -2875,7 +3173,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3990399",
@@ -2945,7 +3243,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3893556",
@@ -2997,7 +3295,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3893555",
@@ -3049,7 +3347,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3893332",
@@ -3096,7 +3394,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3893331",
@@ -3143,7 +3441,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:51+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3488253",
@@ -3193,7 +3491,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3488252",
@@ -3243,7 +3541,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3407194",
@@ -3294,7 +3592,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3407193",
@@ -3345,7 +3643,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3100019",
@@ -3397,7 +3695,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-03-02T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3100018",
@@ -3449,7 +3747,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-03-02T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:2889191",
@@ -3497,7 +3795,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:2889190",
@@ -3545,7 +3843,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:2738863",
@@ -3590,7 +3888,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:2738862",
@@ -3635,7 +3933,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4431183",
@@ -3684,7 +3982,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4430866",
@@ -3745,7 +4043,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4158519",
@@ -3790,7 +4088,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4109279",
@@ -3839,7 +4137,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4430580",
@@ -3886,7 +4184,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4430546",
@@ -3938,7 +4236,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4430515",
@@ -3992,7 +4290,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4341457",
@@ -4040,7 +4338,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4254821",
@@ -4092,7 +4390,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3235984",
@@ -4141,7 +4439,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4402788",
@@ -4190,7 +4488,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429967",
@@ -4242,7 +4540,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429965",
@@ -4284,7 +4582,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429956",
@@ -4323,7 +4621,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:467999",
@@ -4392,7 +4690,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:462301",
@@ -4461,7 +4759,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429878",
@@ -4510,7 +4808,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429875",
@@ -4549,7 +4847,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3616484",
@@ -4592,7 +4890,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-11-30T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3616483",
@@ -4635,7 +4933,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2025-11-30T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4323814",
@@ -4680,7 +4978,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429653",
@@ -4731,7 +5029,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4106856",
@@ -4794,7 +5092,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4331037",
@@ -4836,7 +5134,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429416",
@@ -4883,7 +5181,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429094",
@@ -4932,7 +5230,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429088",
@@ -4990,7 +5288,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4429076",
@@ -5041,64 +5339,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
-  },
-  {
-    "id": "wttj:4219272",
-    "title": "Devops (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Valbonne",
-    "cities": [
-      "Valbonne"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "devops",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 4,
-    "published_at": "2026-12-13T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ingenieur-systeme-linux-h-f_valbonne?o=MERIT_LG91XWy",
-    "source": "wttj",
-    "stack": [
-      "Grafana",
-      "Linux",
-      "GitLab CI",
-      "Kubernetes",
-      "Ansible",
-      "Jenkins",
-      "Terraform",
-      "Docker",
-      "Prometheus"
-    ],
-    "soft_skills": [
-      "Accessibilité",
-      "Gestion de carrière",
-      "Administration des systèmes",
-      "Gestion de l’infrastructure cloud"
-    ],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\n• Administrer, maintenir et faire évoluer des infrastructures Cloud et des plateformes Kubernetes\n• Assurer le déploiement, la configuration et l'exploitation des clusters Kubernetes\n\n• Automatiser le provisionnement et la gestion des infrastructures à l'aide d'outils d'Infrastructure as Code\n\n• Concevoir, maintenir et optimiser les pipelines CI/CD\n\n• Participer à la gestion des incidents de production, au diagnostic des dysfonctionnements et à l'analyse des causes racines\n\n• Mettre en place et améliorer les dispositifs de supervision, de monitoring et d'observabilité\n\n• Garantir la disponibilité, la performance, la sécurité et la résilience des plateformes\n\n• Collaborer avec les équipes systèmes, réseau, Cloud et développement afin d'améliorer les pratiques d'exploitation et de déploiement\n\n• Contribuer à l'industrialisation des processus et à l'amélioration continue des infrastructures",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• Kubernetes : administration de clusters, orchestration de conteneurs et diagnostic d'incidents.\n\n• Systèmes Linux : administration, configuration et troubleshooting\n\n• Automatisation : Terraform, Ansible ou outils équivalents\n\n• CI/CD : GitLab CI, Jenkins ou solutions…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000166652790-devops-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4214451",
@@ -5144,7 +5385,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4330965",
@@ -5196,7 +5437,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:3781403",
@@ -5239,7 +5480,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4323818",
@@ -5290,7 +5531,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:43+00:00"
   },
   {
     "id": "wttj:4427601",
@@ -5343,7 +5584,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4427600",
@@ -5396,7 +5637,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4427599",
@@ -5449,7 +5690,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4427349",
@@ -5490,7 +5731,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4329097",
@@ -5537,7 +5778,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4329049",
@@ -5586,7 +5827,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4329044",
@@ -5631,7 +5872,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4427005",
@@ -5669,7 +5910,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4426938",
@@ -5710,7 +5951,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4393058",
@@ -5751,7 +5992,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4426906",
@@ -5800,7 +6041,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4426889",
@@ -5842,7 +6083,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -5895,7 +6136,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-21T21:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4425799",
@@ -5942,7 +6183,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316419",
@@ -6003,7 +6244,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316418",
@@ -6064,7 +6305,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316417",
@@ -6125,7 +6366,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4425741",
@@ -6170,7 +6411,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4425696",
@@ -6222,7 +6463,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4425685",
@@ -6270,7 +6511,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4181100",
@@ -6338,7 +6579,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4423764",
@@ -6400,7 +6641,7 @@
     ],
     "benefits_count": 5,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:52+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316931",
@@ -6449,7 +6690,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4314731",
@@ -6498,55 +6739,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
-  },
-  {
-    "id": "wttj:4424115",
-    "title": "DevSecOps - Azure (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Valbonne",
-    "cities": [
-      "Valbonne"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "devops",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 4,
-    "published_at": "2026-12-10T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/devsecops-azure-h-f_valbonne?o=MERIT_dgyMNRr",
-    "source": "wttj",
-    "stack": [
-      "Kubernetes",
-      "Azure"
-    ],
-    "soft_skills": [
-      "Accessibilité",
-      "Gestion de carrière"
-    ],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\nVous intervenez sur la sécurisation et l'industrialisation d'environnements cloud Azure conteneurisés sous Kubernetes. Le poste associe pratiques DevSecOps, réseau et protection applicative (WAF).\nVos missions :\n• Déployer, administrer et sécuriser des clusters Kubernetes sur Azure \n• Intégrer la sécurité dans les chaînes CI/CD selon une approche DevSecOps\n• Configurer et maintenir les solutions WAF et les règles de filtrage applicatif\n• Concevoir et sécuriser l'architecture réseau Azure (flux, segmentation, exposition des services)\n• Automatiser le déploiement et la configuration des infrastructures\n• Assurer le suivi des vulnérabilités et la conformité sécurité des plateformes",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• Expertise DevSecOps et intégration de la sécurité dans les chaînes CI/CD\n• Maîtrise de Kubernetes en production\n• Expérience significative du cloud Azure\n• Solides compétences en réseau\n• Expérience de la configuration et de l'administration de WAF\nAdditional Information\n• Des…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000167436844-devsecops-azure-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4094287",
@@ -6607,7 +6800,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4094286",
@@ -6668,7 +6861,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4094285",
@@ -6729,7 +6922,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4424051",
@@ -6774,7 +6967,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4424035",
@@ -6819,7 +7012,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4408331",
@@ -6873,7 +7066,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3616441",
@@ -6916,7 +7109,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3616440",
@@ -6959,7 +7152,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4423409",
@@ -7013,7 +7206,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:810351",
@@ -7061,7 +7254,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4273252",
@@ -7109,7 +7302,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4319117",
@@ -7154,7 +7347,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4213652",
@@ -7209,7 +7402,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3949961",
@@ -7259,7 +7452,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3886454",
@@ -7304,7 +7497,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4422014",
@@ -7356,7 +7549,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421961",
@@ -7409,7 +7602,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421954",
@@ -7470,7 +7663,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421700",
@@ -7515,7 +7708,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421508",
@@ -7558,7 +7751,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421375",
@@ -7607,7 +7800,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421373",
@@ -7654,7 +7847,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421366",
@@ -7703,7 +7896,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4421278",
@@ -7760,7 +7953,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4314271",
@@ -7804,7 +7997,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4124699",
@@ -7855,7 +8048,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4273257",
@@ -7920,7 +8113,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2739126",
@@ -7985,7 +8178,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2739125",
@@ -8050,7 +8243,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4419416",
@@ -8098,7 +8291,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4419415",
@@ -8146,7 +8339,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4311474",
@@ -8213,7 +8406,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4308904",
@@ -8280,7 +8473,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4418427",
@@ -8326,7 +8519,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4417896",
@@ -8383,7 +8576,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4311129",
@@ -8430,7 +8623,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4417234",
@@ -8475,9 +8668,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4417210",
@@ -8528,9 +8721,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4417204",
@@ -8583,9 +8776,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4417195",
@@ -8654,9 +8847,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316825",
@@ -8700,7 +8893,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316764",
@@ -8749,7 +8942,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4316759",
@@ -8789,7 +8982,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4416970",
@@ -8834,7 +9027,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4416018",
@@ -8878,7 +9071,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4414780",
@@ -8938,7 +9131,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4414706",
@@ -8988,7 +9181,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4414508",
@@ -9033,7 +9226,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4206667",
@@ -9097,7 +9290,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4314600",
@@ -9143,7 +9336,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2974096",
@@ -9191,7 +9384,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4414062",
@@ -9237,7 +9430,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4414061",
@@ -9283,7 +9476,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4414060",
@@ -9329,7 +9522,7 @@
     ],
     "benefits_count": 16,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4413898",
@@ -9376,7 +9569,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3887337",
@@ -9441,7 +9634,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3880571",
@@ -9503,7 +9696,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3880566",
@@ -9556,7 +9749,7 @@
     ],
     "benefits_count": 4,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4358577",
@@ -9592,7 +9785,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4358576",
@@ -9628,7 +9821,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4412943",
@@ -9681,7 +9874,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4412939",
@@ -9726,7 +9919,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4412578",
@@ -9788,7 +9981,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4185276",
@@ -9851,7 +10044,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4412343",
@@ -9897,7 +10090,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4412318",
@@ -9943,7 +10136,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4412255",
@@ -9999,7 +10192,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4174239",
@@ -10062,7 +10255,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4174238",
@@ -10125,7 +10318,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4174237",
@@ -10188,7 +10381,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4411526",
@@ -10231,7 +10424,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -10284,7 +10477,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4410334",
@@ -10328,7 +10521,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4410307",
@@ -10374,7 +10567,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4410283",
@@ -10419,7 +10612,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4410281",
@@ -10477,7 +10670,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4410210",
@@ -10521,7 +10714,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2974037",
@@ -10569,7 +10762,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4409901",
@@ -10618,7 +10811,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-10-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4409900",
@@ -10667,7 +10860,7 @@
     ],
     "benefits_count": 9,
     "start_date": "2026-10-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4409809",
@@ -10718,7 +10911,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4351034",
@@ -10769,7 +10962,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-01T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4409701",
@@ -10828,7 +11021,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4409700",
@@ -10887,7 +11080,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4327875",
@@ -10937,7 +11130,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4408944",
@@ -10988,7 +11181,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:53+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3083845",
@@ -11034,7 +11227,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2974087",
@@ -11078,7 +11271,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2974083",
@@ -11124,7 +11317,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2974062",
@@ -11173,7 +11366,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:2974047",
@@ -11220,7 +11413,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4103027",
@@ -11267,7 +11460,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4408043",
@@ -11313,7 +11506,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3954104",
@@ -11380,7 +11573,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4407379",
@@ -11426,7 +11619,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4157674",
@@ -11485,7 +11678,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4299598",
@@ -11537,7 +11730,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3813645",
@@ -11588,7 +11781,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4308724",
@@ -11637,9 +11830,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4308294",
@@ -11684,7 +11877,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4308284",
@@ -11728,7 +11921,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4308174",
@@ -11775,7 +11968,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4406979",
@@ -11820,7 +12013,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4406967",
@@ -11867,7 +12060,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4305297",
@@ -11921,7 +12114,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4305265",
@@ -11975,7 +12168,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4405697",
@@ -12036,7 +12229,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4374549",
@@ -12068,7 +12261,7 @@
     "experience": null,
     "education_level": null,
     "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000164010865-chef-de-projet-business-analyst-senior-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000167444853-chef-de-projet-business-analyst-senior-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
     "ats": "external",
     "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
     "benefits_preview": [
@@ -12080,7 +12273,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:3901143",
@@ -12115,7 +12308,7 @@
     "experience": "Débutant",
     "education_level": null,
     "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000164009199-chef-de-projet-it-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000167618343-chef-de-projet-it-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
     "ats": "external",
     "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
     "benefits_preview": [
@@ -12127,7 +12320,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4363262",
@@ -12175,7 +12368,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4213365",
@@ -12220,7 +12413,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4102107",
@@ -12267,7 +12460,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:44+00:00"
   },
   {
     "id": "wttj:4405217",
@@ -12303,19 +12496,19 @@
       "Collaboration et travail d'équipe",
       "Gestion d'équipe"
     ],
-    "description": "N2JSoft est une fintech B2B SaaS spécialisée dans la digitalisation des processus RH et financiers, qui développe deux solutions : N2F et Vertical Expense.\nTu seras amené(e) à travailler plus particulièrement sur Vertical Expense, notre solution SaaS de gestion des notes de frais qui accompagne les entreprises et les organisations publiques dans leur transformation digitale.\n\nNotre mission : simplifier, automatiser et sécuriser la gestion des frais professionnels, tout en nous adaptant aux besoins et aux contextes parfois complexes de nos clients. Notre solution est très personnalisable, hautement interopérable, et déployée auprès de structures exigeantes, souvent multi-populations (collaborateurs nomades, agents, intérimaires, prestataires externes…).\n\nLe poste\nEn tant que Coordinateur.trice Support Technique tu rejoindras la Team Customer Success & Delivery. Véritable point de contact de nos clients, tu les accompagneras dans l'utilisation de notre solution en assurant le traitement, le suivi et la résolution de leurs demandes. Tu auras aussi un rôle clé dans le pilotage de l'activité support, en interne comme auprès des clients.\n\nTu auras pour mission de :\n• Qualifier et traiter les demandes entrantes (outil de ticketing, e-mail) dans le respect des SLA (anomalies, demandes de support utilisateur, demandes d'évolution, demandes de travaux).\n\n• Vérifier la complétude des tickets (informations nécessaires, pièces jointes, contexte).\n\n• Réaliser le diagnostic des incidents (N1/N2) afin de déterminer la nature du besoin.\n\n• Prendre en charge et résoudre les demandes ne nécessitant ni paramétrage technique ni développement informatique.\n\n• Assurer la résolution des incidents ou leur escalade vers les équipes Produit ou Tech si nécessaire, en garantissant un transfert clair et documenté.\n\n• Assurer le suivi des demandes de bout en bout, informer régulièrement les clients et documenter chaque étape.\n\n• Veiller au respect des niveaux de service (SLA) et relancer les équipes de niveau 2 et 3 si nécessaire.\n\n• Formaliser la base de connaissances (FAQ, guides, tutoriels) et structurer les macros de réponse.\n\n• Participer aux tests et aux recettes des nouvelles versions et remonter les retours clients pertinents à l'équipe Produit.\n\n• Piloter l'activité support : prioriser et suivre les tickets de l'équipe, assurer le reporting et proposer des plans d'amélioration.\n\n• Animer les points réguliers avec certains clients (mensuels, trimestriels ou annuels) pour présenter le bilan du support sur la période.\n\nLes outils et environnements de travail :\n• Utilisation basique de Base de données (via phpMyAdmin).\n\n• Utilisation de Mantis (gestion des tickets).\n\n• Utilisation de base documentaire et procédures internes.\n\nRequirements:\nCe qu'on va attendre de toi :\n• Tu es diplômé(e) d'une formation Bac+2 à Bac+3 (informatique de gestion, gestion de projet, école d'ingénieur ou équivalent).\n\n• Tu justifies d'au moins 3 ans d'expérience en support logiciel B2B, idéalement dans un environnement SaaS, avec une vraie dimension pilotage : priorisation et suivi des tickets, reporting, actions d'amélioration.\n\n• Tu as déjà animé des points réguliers avec des clients.\n\n• Tu comprends les environnements SaaS (web et mobile), tu possèdes des notions d'API et de SSO, et tu sais réaliser des requêtes SQL simples.\n\n• Tu fais preuve d'un bon esprit d'analyse, de rigueur et de méthode pour diagnostiquer, qualifier et suivre les demandes.\n\n• Tu sais prioriser tes activités et gérer plusieurs sollicitations en parallèle.\n\n• Tu as un excellent sens du service client et tu apprécies d'accompagner les utilisateurs dans la recherche de solutions.\n\n• Tu communiques avec aisance, à l'écrit comme à l'oral, et tu sais vulgariser des sujets techniques.\n\n• Tu aimes travailler en équipe et collaborer avec des interlocuteurs techniques comme fonctionnels.\n\n• Tu es organisé(e), réactif(ve) et animé(e) par une démarche d'amélioration continue.\n\nC'est un plus si :\n• Tu parles ang",
+    "description": "N2JSoft est une fintech B2B SaaS spécialisée dans la digitalisation des processus RH et financiers, qui développe deux solutions : N2F et Vertical Expense.\nTu seras amené(e) à travailler plus particulièrement sur Vertical Expense, notre solution SaaS de gestion des notes de frais qui accompagne les entreprises et les organisations publiques dans leur transformation digitale.\n\nNotre mission : simplifier, automatiser et sécuriser la gestion des frais professionnels, tout en nous adaptant aux besoins et aux contextes parfois complexes de nos clients. Notre solution est très personnalisable, hautement interopérable, et déployée auprès de structures exigeantes, souvent multi-populations (collaborateurs nomades, agents, intérimaires, prestataires externes…).\n\nLe poste\nEn tant que Consultant.e Support Technique tu rejoindras la Team Customer Success & Delivery. Véritable point de contact de nos clients, tu les accompagneras dans l'utilisation de notre solution en assurant le traitement, le suivi et la résolution de leurs demandes. Tu auras aussi un rôle clé dans le pilotage de l'activité support, en interne comme auprès des clients.\n\nTu auras pour mission de :\n• Qualifier et traiter les demandes entrantes (outil de ticketing, e-mail) dans le respect des SLA (anomalies, demandes de support utilisateur, demandes d'évolution, demandes de travaux).\n\n• Vérifier la complétude des tickets (informations nécessaires, pièces jointes, contexte).\n\n• Réaliser le diagnostic des incidents (N1/N2) afin de déterminer la nature du besoin.\n\n• Prendre en charge et résoudre les demandes pouvant nécessiter du paramétrage technique.\n\n• Assurer la résolution des incidents ou leur escalade vers les équipes Produit ou Tech si nécessaire, en garantissant un transfert clair et documenté.\n\n• Assurer le suivi des demandes de bout en bout, informer régulièrement les clients et documenter chaque étape.\n\n• Veiller au respect des niveaux de service (SLA) et relancer les équipes de niveau 2 et 3 si nécessaire.\n\n• Formaliser la base de connaissances (FAQ, guides, tutoriels) et structurer les macros de réponse.\n\n• Participer aux tests et aux recettes des nouvelles versions et remonter les retours clients pertinents à l'équipe Produit.\n\n• Piloter l'activité support : prioriser et suivre les tickets de l'équipe, assurer le reporting et proposer des plans d'amélioration.\n\n• Animer les points réguliers avec certains clients (mensuels, trimestriels ou annuels) pour présenter le bilan du support sur la période.\n\nLes outils et environnements de travail :\n• Utilisation basique de Base de données (via phpMyAdmin).\n\n• Utilisation de Mantis (gestion des tickets).\n\n• Utilisation de base documentaire et procédures internes.\n\nRequirements:\nCe qu'on va attendre de toi :\n• Tu es diplômé(e) d'une formation Bac+2 à Bac+5 (informatique de gestion, gestion de projet, école d'ingénieur ou équivalent).\n\n• Tu justifies d'au moins 3 ans d'expérience en support logiciel B2B, idéalement dans un environnement SaaS, avec une vraie dimension pilotage : priorisation et suivi des tickets, reporting, actions d'amélioration.\n\n• Tu as déjà animé des points réguliers avec des clients.\n\n• Tu comprends les environnements SaaS (web et mobile), tu possèdes des notions d'API et de SSO, et tu sais réaliser des requêtes SQL simples.\n\n• Tu fais preuve d'un bon esprit d'analyse, de rigueur et de méthode pour diagnostiquer, qualifier et suivre les demandes.\n\n• Tu sais prioriser tes activités et gérer plusieurs sollicitations en parallèle.\n\n• Tu as un excellent sens du service client et tu apprécies d'accompagner les utilisateurs dans la recherche de solutions.\n\n• Tu communiques avec aisance, à l'écrit comme à l'oral, et tu sais vulgariser des sujets techniques.\n\n• Tu aimes travailler en équipe et collaborer avec des interlocuteurs techniques comme fonctionnels.\n\n• Tu es organisé(e), réactif(ve) et animé(e) par une démarche d'amélioration continue.\n\nC'est un plus si :\n• Tu parles anglais.\n\n• Tu as déjà participé à ",
     "description_excerpt": "N2JSoft est une fintech B2B SaaS spécialisée dans la digitalisation des processus RH et financiers, qui développe deux solutions : N2F et Vertical Expense.\nTu seras amené(e) à travailler plus particulièrement sur Vertical Expense, notre solution SaaS de gestion des notes de frais qui accompagne les entreprises et les organisations…",
     "profile_excerpt": null,
     "experience": null,
     "education_level": null,
     "remote_detail": "sur site",
-    "apply_url": "https://n2jsoft.recruitee.com/o/support-technique-hf?source=wttj",
+    "apply_url": "https://n2jsoft.recruitee.com/o/consultante-support-technique-hf?source=wttj",
     "ats": "external",
     "logo": "https://cdn-images.welcometothejungle.com/0Db0KAVnmoISg0xIlfDDM92WC0RRtAbXINoYDQdkkr0/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83NTIxLzE2NzU3OC9lZjQ0MjUyNC0xZGQyLTQ2M2YtYjliNC0zNDkyOWRjMDg2MTkucG5n",
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4405216",
@@ -12351,19 +12544,19 @@
       "Collaboration et travail d'équipe",
       "Gestion d'équipe"
     ],
-    "description": "N2JSoft est une fintech B2B SaaS spécialisée dans la digitalisation des processus RH et financiers, qui développe deux solutions : N2F et Vertical Expense.\nTu seras amené(e) à travailler plus particulièrement sur Vertical Expense, notre solution SaaS de gestion des notes de frais qui accompagne les entreprises et les organisations publiques dans leur transformation digitale.\n\nNotre mission : simplifier, automatiser et sécuriser la gestion des frais professionnels, tout en nous adaptant aux besoins et aux contextes parfois complexes de nos clients. Notre solution est très personnalisable, hautement interopérable, et déployée auprès de structures exigeantes, souvent multi-populations (collaborateurs nomades, agents, intérimaires, prestataires externes…).\n\nLe poste\nEn tant que Coordinateur.trice Support Technique tu rejoindras la Team Customer Success & Delivery. Véritable point de contact de nos clients, tu les accompagneras dans l'utilisation de notre solution en assurant le traitement, le suivi et la résolution de leurs demandes. Tu auras aussi un rôle clé dans le pilotage de l'activité support, en interne comme auprès des clients.\n\nTu auras pour mission de :\n• Qualifier et traiter les demandes entrantes (outil de ticketing, e-mail) dans le respect des SLA (anomalies, demandes de support utilisateur, demandes d'évolution, demandes de travaux).\n\n• Vérifier la complétude des tickets (informations nécessaires, pièces jointes, contexte).\n\n• Réaliser le diagnostic des incidents (N1/N2) afin de déterminer la nature du besoin.\n\n• Prendre en charge et résoudre les demandes ne nécessitant ni paramétrage technique ni développement informatique.\n\n• Assurer la résolution des incidents ou leur escalade vers les équipes Produit ou Tech si nécessaire, en garantissant un transfert clair et documenté.\n\n• Assurer le suivi des demandes de bout en bout, informer régulièrement les clients et documenter chaque étape.\n\n• Veiller au respect des niveaux de service (SLA) et relancer les équipes de niveau 2 et 3 si nécessaire.\n\n• Formaliser la base de connaissances (FAQ, guides, tutoriels) et structurer les macros de réponse.\n\n• Participer aux tests et aux recettes des nouvelles versions et remonter les retours clients pertinents à l'équipe Produit.\n\n• Piloter l'activité support : prioriser et suivre les tickets de l'équipe, assurer le reporting et proposer des plans d'amélioration.\n\n• Animer les points réguliers avec certains clients (mensuels, trimestriels ou annuels) pour présenter le bilan du support sur la période.\n\nLes outils et environnements de travail :\n• Utilisation basique de Base de données (via phpMyAdmin).\n\n• Utilisation de Mantis (gestion des tickets).\n\n• Utilisation de base documentaire et procédures internes.\n\nRequirements:\nCe qu'on va attendre de toi :\n• Tu es diplômé(e) d'une formation Bac+2 à Bac+3 (informatique de gestion, gestion de projet, école d'ingénieur ou équivalent).\n\n• Tu justifies d'au moins 3 ans d'expérience en support logiciel B2B, idéalement dans un environnement SaaS, avec une vraie dimension pilotage : priorisation et suivi des tickets, reporting, actions d'amélioration.\n\n• Tu as déjà animé des points réguliers avec des clients.\n\n• Tu comprends les environnements SaaS (web et mobile), tu possèdes des notions d'API et de SSO, et tu sais réaliser des requêtes SQL simples.\n\n• Tu fais preuve d'un bon esprit d'analyse, de rigueur et de méthode pour diagnostiquer, qualifier et suivre les demandes.\n\n• Tu sais prioriser tes activités et gérer plusieurs sollicitations en parallèle.\n\n• Tu as un excellent sens du service client et tu apprécies d'accompagner les utilisateurs dans la recherche de solutions.\n\n• Tu communiques avec aisance, à l'écrit comme à l'oral, et tu sais vulgariser des sujets techniques.\n\n• Tu aimes travailler en équipe et collaborer avec des interlocuteurs techniques comme fonctionnels.\n\n• Tu es organisé(e), réactif(ve) et animé(e) par une démarche d'amélioration continue.\n\nC'est un plus si :\n• Tu parles ang",
+    "description": "N2JSoft est une fintech B2B SaaS spécialisée dans la digitalisation des processus RH et financiers, qui développe deux solutions : N2F et Vertical Expense.\nTu seras amené(e) à travailler plus particulièrement sur Vertical Expense, notre solution SaaS de gestion des notes de frais qui accompagne les entreprises et les organisations publiques dans leur transformation digitale.\n\nNotre mission : simplifier, automatiser et sécuriser la gestion des frais professionnels, tout en nous adaptant aux besoins et aux contextes parfois complexes de nos clients. Notre solution est très personnalisable, hautement interopérable, et déployée auprès de structures exigeantes, souvent multi-populations (collaborateurs nomades, agents, intérimaires, prestataires externes…).\n\nLe poste\nEn tant que Consultant.e Support Technique tu rejoindras la Team Customer Success & Delivery. Véritable point de contact de nos clients, tu les accompagneras dans l'utilisation de notre solution en assurant le traitement, le suivi et la résolution de leurs demandes. Tu auras aussi un rôle clé dans le pilotage de l'activité support, en interne comme auprès des clients.\n\nTu auras pour mission de :\n• Qualifier et traiter les demandes entrantes (outil de ticketing, e-mail) dans le respect des SLA (anomalies, demandes de support utilisateur, demandes d'évolution, demandes de travaux).\n\n• Vérifier la complétude des tickets (informations nécessaires, pièces jointes, contexte).\n\n• Réaliser le diagnostic des incidents (N1/N2) afin de déterminer la nature du besoin.\n\n• Prendre en charge et résoudre les demandes pouvant nécessiter du paramétrage technique.\n\n• Assurer la résolution des incidents ou leur escalade vers les équipes Produit ou Tech si nécessaire, en garantissant un transfert clair et documenté.\n\n• Assurer le suivi des demandes de bout en bout, informer régulièrement les clients et documenter chaque étape.\n\n• Veiller au respect des niveaux de service (SLA) et relancer les équipes de niveau 2 et 3 si nécessaire.\n\n• Formaliser la base de connaissances (FAQ, guides, tutoriels) et structurer les macros de réponse.\n\n• Participer aux tests et aux recettes des nouvelles versions et remonter les retours clients pertinents à l'équipe Produit.\n\n• Piloter l'activité support : prioriser et suivre les tickets de l'équipe, assurer le reporting et proposer des plans d'amélioration.\n\n• Animer les points réguliers avec certains clients (mensuels, trimestriels ou annuels) pour présenter le bilan du support sur la période.\n\nLes outils et environnements de travail :\n• Utilisation basique de Base de données (via phpMyAdmin).\n\n• Utilisation de Mantis (gestion des tickets).\n\n• Utilisation de base documentaire et procédures internes.\n\nRequirements:\nCe qu'on va attendre de toi :\n• Tu es diplômé(e) d'une formation Bac+2 à Bac+5 (informatique de gestion, gestion de projet, école d'ingénieur ou équivalent).\n\n• Tu justifies d'au moins 3 ans d'expérience en support logiciel B2B, idéalement dans un environnement SaaS, avec une vraie dimension pilotage : priorisation et suivi des tickets, reporting, actions d'amélioration.\n\n• Tu as déjà animé des points réguliers avec des clients.\n\n• Tu comprends les environnements SaaS (web et mobile), tu possèdes des notions d'API et de SSO, et tu sais réaliser des requêtes SQL simples.\n\n• Tu fais preuve d'un bon esprit d'analyse, de rigueur et de méthode pour diagnostiquer, qualifier et suivre les demandes.\n\n• Tu sais prioriser tes activités et gérer plusieurs sollicitations en parallèle.\n\n• Tu as un excellent sens du service client et tu apprécies d'accompagner les utilisateurs dans la recherche de solutions.\n\n• Tu communiques avec aisance, à l'écrit comme à l'oral, et tu sais vulgariser des sujets techniques.\n\n• Tu aimes travailler en équipe et collaborer avec des interlocuteurs techniques comme fonctionnels.\n\n• Tu es organisé(e), réactif(ve) et animé(e) par une démarche d'amélioration continue.\n\nC'est un plus si :\n• Tu parles anglais.\n\n• Tu as déjà participé à ",
     "description_excerpt": "N2JSoft est une fintech B2B SaaS spécialisée dans la digitalisation des processus RH et financiers, qui développe deux solutions : N2F et Vertical Expense.\nTu seras amené(e) à travailler plus particulièrement sur Vertical Expense, notre solution SaaS de gestion des notes de frais qui accompagne les entreprises et les organisations…",
     "profile_excerpt": null,
     "experience": null,
     "education_level": null,
     "remote_detail": "sur site",
-    "apply_url": "https://n2jsoft.recruitee.com/o/support-technique-hf?source=wttj",
+    "apply_url": "https://n2jsoft.recruitee.com/o/consultante-support-technique-hf?source=wttj",
     "ats": "external",
     "logo": "https://cdn-images.welcometothejungle.com/0Db0KAVnmoISg0xIlfDDM92WC0RRtAbXINoYDQdkkr0/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83NTIxLzE2NzU3OC9lZjQ0MjUyNC0xZGQyLTQ2M2YtYjliNC0zNDkyOWRjMDg2MTkucG5n",
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4404726",
@@ -12425,7 +12618,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403947",
@@ -12477,7 +12670,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403838",
@@ -12530,7 +12723,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403837",
@@ -12583,7 +12776,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403836",
@@ -12636,7 +12829,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403619",
@@ -12674,7 +12867,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4302179",
@@ -12716,7 +12909,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4301875",
@@ -12772,7 +12965,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403014",
@@ -12841,7 +13034,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4403013",
@@ -12910,7 +13103,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4082818",
@@ -12968,7 +13161,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4402433",
@@ -13024,7 +13217,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4401307",
@@ -13069,56 +13262,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
-  },
-  {
-    "id": "wttj:4376996",
-    "title": "Ingénieur IA Générative - LLM et Agents (H/F)",
-    "company": "Meritis",
-    "company_slug": "meritis",
-    "city": "Valbonne",
-    "cities": [
-      "Valbonne"
-    ],
-    "department": "Maritime Alps",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "CDI",
-    "remote": "",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 4,
-    "published_at": "2026-11-26T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/meritis/jobs/ingenieur-ia-generative-llm-et-agents-h-f_valbonne?o=MERIT_RloWeoy",
-    "source": "wttj",
-    "stack": [
-      "Java",
-      "Spring",
-      "Python"
-    ],
-    "soft_skills": [
-      "Accessibilité",
-      "Gestion de carrière"
-    ],
-    "description": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans l’intégralité de leurs besoins en transformation numérique à travers de nombreux domaines d’expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité.​\nIntervenant aussi bien dans les secteurs de la Banque, de l'Assurance, des Télécommunications que de l'Industrie ou des Transports, aujourd'hui 40% des entreprises du CAC40 sont clientes Meritis.​\nFort de nos valeurs d’exigence, d’humilité, de bienveillance et de proximité, nous comptons aujourd’hui plus de 900 collaborateurs.​\nNous mettons un point d’honneur à être proche de nos collaborateurs et à les accompagner de manière individualisée quelles que soient leurs fonctions dans l’entreprise. Certifiée Great Place To Work depuis 2013, notre conception du bien-être au travail va bien au-delà d'un simple label, ce sont nos collaborateurs qui en parlent le mieux : https://www.glassdoor.fr/Avis/Meritis-Avis-E1163008.htm.​\n\nJob Description\nVos missions :\n• Concevoir et mettre en production des systèmes d'IA générative : LLM, agents, RAG\n• Orchestrer des agents (usage d'outils, retrieval) et travailler l'ingénierie de prompt et de contexte\n• Construire le harnais d'évaluation des composants LLM et laisser les résultats trancher\n• Suivre les tokens, la latence et les taux d'échec des appels de modèles\n• Prendre et documenter les décisions d'architecture des systèmes IA dans le dépôt\n• Livrer chaque fonctionnalité de bout en bout (Java Spring, .NET ou Python), en binôme avec un agent de code IA",
-    "description_excerpt": "Meritis est un cabinet de conseil, pilotage et développement IT fondé en 2007 présent à Paris, Sophia-Antipolis, Aix-en-Provence, Montpellier, Toulouse, Nantes... Et bientôt sur de nouveaux territoires ! Notre mission ? Connecter les meilleurs talents aux entreprises pour leur donner un temps d’avance.​\nNous accompagnons nos clients dans…",
-    "profile_excerpt": "• 5 ans d'expérience minimum, dont des systèmes d'IA générative livrés en production avec de vrais utilisateurs\n• Maîtrise des LLM, du RAG et de l'orchestration d'agents\n• Ingénierie de prompt et de contexte, usage d'outils, retrieval\n• Capacité à concevoir et exploiter des…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000167437019-ingenieur-ia-generative-llm-et-agents-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Remboursement au delà des 50%",
-      "RTT / Jour de repos",
-      "Allocation sportive",
-      "Afterworks, Déjeuners d'équipe, etc."
-    ],
-    "benefits_count": 24,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4196396",
@@ -13164,7 +13308,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4401242",
@@ -13210,7 +13354,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4401241",
@@ -13255,7 +13399,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4401197",
@@ -13301,7 +13445,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4208748",
@@ -13360,7 +13504,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4400031",
@@ -13410,7 +13554,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4400025",
@@ -13466,7 +13610,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4233327",
@@ -13521,7 +13665,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4233326",
@@ -13576,7 +13720,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399678",
@@ -13639,7 +13783,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399502",
@@ -13697,7 +13841,7 @@
     ],
     "benefits_count": 5,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4285607",
@@ -13755,7 +13899,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:54+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399439",
@@ -13800,7 +13944,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399350",
@@ -13845,7 +13989,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399347",
@@ -13890,7 +14034,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399312",
@@ -13937,7 +14081,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399235",
@@ -13984,7 +14128,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4097079",
@@ -14027,7 +14171,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4097005",
@@ -14075,7 +14219,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4096941",
@@ -14123,7 +14267,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4181085",
@@ -14185,7 +14329,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399065",
@@ -14236,7 +14380,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4399064",
@@ -14290,7 +14434,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3801799",
@@ -14336,7 +14480,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3801798",
@@ -14382,7 +14526,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4398340",
@@ -14440,7 +14584,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4314620",
@@ -14494,7 +14638,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4396939",
@@ -14547,7 +14691,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4396817",
@@ -14591,7 +14735,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4181091",
@@ -14642,7 +14786,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4181086",
@@ -14693,7 +14837,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -14739,7 +14883,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -14785,7 +14929,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4283494",
@@ -14835,7 +14979,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4058419",
@@ -14885,7 +15029,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3847930",
@@ -14936,7 +15080,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4395345",
@@ -14980,7 +15124,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4284604",
@@ -15027,7 +15171,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4284577",
@@ -15076,7 +15220,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4284439",
@@ -15125,7 +15269,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4395197",
@@ -15178,7 +15322,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4316935",
@@ -15226,7 +15370,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4255736",
@@ -15279,7 +15423,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4394186",
@@ -15343,7 +15487,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4394040",
@@ -15375,7 +15519,7 @@
     "experience": null,
     "education_level": null,
     "remote_detail": null,
-    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000164010929-product-owner-cro-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+    "apply_url": "https://jobs.smartrecruiters.com/Meritis/744000167444359-product-owner-cro-h-f-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
     "ats": "external",
     "logo": "https://cdn-images.welcometothejungle.com/gy92j1_wmhReQLffHL9FlI2Dk4bvGc3Vf01np8KRDJE/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MDQ0LzE1NjE0NS8wMmE4OThkZi03OGIxLTRkMGUtYWMyMC0xYjVkYzg0MTBjYWEucG5n",
     "benefits_preview": [
@@ -15387,7 +15531,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4394007",
@@ -15427,7 +15571,7 @@
     "education_level": null,
     "remote_detail": "hybride",
     "apply_url": "https://jobs.smartrecruiters.com/NEXTON/744000162700339-chef-de-projet-acquisition-digitale-traffic-manager-h-f?trid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
-    "ats": "external",
+    "ats": "kombo",
     "logo": "https://cdn-images.welcometothejungle.com/iPMhD2RE0VTawlw1o-CdfWGN_XP1vVpw_juywHOjhSI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby85ODIyLzE2NjAwMy8yOTM5Zjc5Yi1lMjE5LTQzNmItYjJhYy04ZDMwYmJhNmM5YzIucG5n",
     "benefits_preview": [
       "Afterworks, Déjeuners d'équipe, etc.",
@@ -15438,7 +15582,7 @@
     ],
     "benefits_count": 5,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4393914",
@@ -15495,7 +15639,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4393898",
@@ -15540,7 +15684,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4393877",
@@ -15598,7 +15742,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4393776",
@@ -15639,7 +15783,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3588722",
@@ -15684,7 +15828,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4393097",
@@ -15725,7 +15869,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4392056",
@@ -15775,7 +15919,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4249065",
@@ -15838,7 +15982,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4391910",
@@ -15882,7 +16026,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4391831",
@@ -15929,9 +16073,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4342596",
@@ -15983,7 +16127,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4387334",
@@ -16036,7 +16180,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4194716",
@@ -16086,7 +16230,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4396315",
@@ -16133,7 +16277,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4396314",
@@ -16181,7 +16325,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4396313",
@@ -16227,7 +16371,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4385476",
@@ -16284,7 +16428,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4385141",
@@ -16331,7 +16475,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384726",
@@ -16375,7 +16519,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384597",
@@ -16428,7 +16572,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3924533",
@@ -16476,7 +16620,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384249",
@@ -16531,7 +16675,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384246",
@@ -16585,7 +16729,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384188",
@@ -16641,7 +16785,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384187",
@@ -16697,7 +16841,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4384039",
@@ -16744,7 +16888,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3997964",
@@ -16802,7 +16946,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-12-14T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4273575",
@@ -16864,7 +17008,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4028936",
@@ -16915,7 +17059,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4004663",
@@ -16969,7 +17113,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3812851",
@@ -17027,7 +17171,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3812823",
@@ -17088,7 +17232,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3812812",
@@ -17140,7 +17284,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3812811",
@@ -17194,7 +17338,7 @@
     ],
     "benefits_count": 31,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3997961",
@@ -17246,7 +17390,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2026-11-30T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4274147",
@@ -17303,7 +17447,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4161912",
@@ -17348,7 +17492,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4273164",
@@ -17405,7 +17549,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4374590",
@@ -17450,7 +17594,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3781518",
@@ -17495,7 +17639,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:2198970",
@@ -17551,7 +17695,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4282756",
@@ -17592,7 +17736,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4382344",
@@ -17622,9 +17766,9 @@
       "Gestion de projets",
       "Gestion des entretiens"
     ],
-    "description": "Rejoignez la direction ES (Équipements Systèmes) et le site d’Ollioules qui accueille des activités de conception, de développement et d’intégration à bord de systèmes informatiques de haute technologie équipant les navires de la Marine nationale et des clients internationaux.\n\nLe département RH, recherche un.e stagiaire à compter du mois de janvier 2027, pour une durée de 6 mois.\n\nDécouvrez l’Académie du Digital en charge de porter les actions de développement (dont formations) pour NAVAL GROUP dans le domaine des métiers du digital (logiciel, data, IA, …).\n\nRattaché(e) au Responsable de l’Académie et en interface avec de multiples métiers, vous aurez la responsabilité des missions suivantes :\n\nGestion de contenus numériques au sein de l’Académie du Digital :\n• Création montage vidéo pour l'académie (création de short)\n• Participer à l’animation des plateformes numériques au profit des utilisateurs\n• Création de contenu à l'aide de modèles d'IA à la pointe de la technologie\n• Si compétence de gestion de projet, gérer au quotidien le déploiement des plans de formation 2027\n\nLES AVANTAGES NAVAL GROUP\n·       Une gratification est prévue selon le niveau et le diplôme préparé\nUn comité social et économique (CSE) dynamique proposant des activités sociales et culturelles.\nUn environnement de travail agréable et un accès au restaurant d'entreprise avec participation employeur.\nUne prise en charge des frais de transport (50% du titre de transport en commun)",
-    "description_excerpt": "Rejoignez la direction ES (Équipements Systèmes) et le site d’Ollioules qui accueille des activités de conception, de développement et d’intégration à bord de systèmes informatiques de haute technologie équipant les navires de la Marine nationale et des clients internationaux.\n\nLe département RH, recherche un.e stagiaire à compter du…",
-    "profile_excerpt": "Vous préparez, en tant qu’étudiant(e), un bac+4/5 dans le domaine numérique.\nVous avez des connaissances ou une expérience en montage vidéo et développement logiciel.\n\n- Qualités recherchées : autonomie, curiosité, créativité.\n- Langues : anglais, niveau technique requis.\n-…",
+    "description": "Rejoignez la direction ES (Équipements Systèmes) et le site d’Ollioules qui accueille des activités de conception, de développement et d’intégration à bord de systèmes informatiques de haute technologie équipant les navires de la Marine nationale et des clients internationaux.\n\nRejoignez l'Académie du Digital et le site d’Ollioules pour une mission technique variée et ambitieuse, à la pointe des technologies.\n\nL'Académie du Digital recherche un.e stagiaire à compter du mois de janvier 2027, pour une durée de 6 mois.\n\nDécouvrez l’Académie du Digital en charge de porter les solutions digitales liées aux actions de formation pour NAVAL GROUP.\n\nRattaché(e) au Responsable de l’Académie et en interface avec de multiples métiers, vous aurez le choix dans le menu ci-dessous :\n• Participation à la création d'un LMS (Learning Management System) - conception, développement logiciel et administration ;\n• Gestion de contenus numériques : Création et montage vidéo, Story board, etc...\n• Partiiper à l’animation des plateformes d'e-learning pour booster l'apprentissage\n• Si compétence de gestion de projet, gérer au quotidien le déploiement des plans de formation 2027\nA vous de savoir si vous êtes entrée + plat, plat+dessert ou tout le menu !\n\nOn allait oublier : il y aura ni poivre ni sel mais de l'IA à utiliser sans modération (un peu quand même car il faudra apprendre à le faire de manière éthique)\n\nLES AVANTAGES NAVAL GROUP\n·       Une gratification est prévue selon le niveau et le diplôme préparé\nUn comité social et économique (CSE) dynamique proposant des activités sociales et culturelles.\nUn environnement de travail agréable et un accès au restaurant d'entreprise avec participation employeur.\nUne prise en charge des frais de transport (50% du titre de transport en commun)",
+    "description_excerpt": "Rejoignez la direction ES (Équipements Systèmes) et le site d’Ollioules qui accueille des activités de conception, de développement et d’intégration à bord de systèmes informatiques de haute technologie équipant les navires de la Marine nationale et des clients internationaux.\n\nRejoignez l'Académie du Digital et le site d’Ollioules pour…",
+    "profile_excerpt": "Vous préparez, en tant qu’étudiant(e), un bac+4/5 dans le domaine numérique.\nVous avez des connaissances ou une expérience en développement logiciel, montage vidéo, ...\n\n- Qualités recherchées : autonomie, curiosité, créativité.\n- Langues : anglais, niveau technique requis.\n-…",
     "experience": "Débutant",
     "education_level": "bac_5",
     "remote_detail": null,
@@ -17641,7 +17785,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4381539",
@@ -17687,9 +17831,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4381496",
@@ -17739,9 +17883,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -17785,7 +17929,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4173804",
@@ -17832,7 +17976,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4173803",
@@ -17879,7 +18023,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4173789",
@@ -17926,7 +18070,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4173788",
@@ -17973,7 +18117,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4321555",
@@ -18023,7 +18167,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4311472",
@@ -18076,7 +18220,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4379389",
@@ -18124,7 +18268,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4379366",
@@ -18176,7 +18320,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4379359",
@@ -18230,7 +18374,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3753845",
@@ -18287,7 +18431,7 @@
     ],
     "benefits_count": 11,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4311291",
@@ -18339,7 +18483,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4377636",
@@ -18391,7 +18535,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4043800",
@@ -18442,7 +18586,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4376888",
@@ -18487,7 +18631,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4376848",
@@ -18549,7 +18693,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4376808",
@@ -18592,7 +18736,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4376564",
@@ -18637,7 +18781,7 @@
     ],
     "benefits_count": 13,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4245835",
@@ -18685,7 +18829,7 @@
     ],
     "benefits_count": 24,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4049862",
@@ -18733,7 +18877,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4271321",
@@ -18778,7 +18922,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:55+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4373822",
@@ -18819,7 +18963,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-08T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4276379",
@@ -18883,7 +19027,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4276378",
@@ -18947,7 +19091,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4276377",
@@ -19011,7 +19155,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4275953",
@@ -19074,7 +19218,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4275952",
@@ -19137,7 +19281,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4275951",
@@ -19200,7 +19344,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4275805",
@@ -19260,7 +19404,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4275804",
@@ -19320,7 +19464,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4275803",
@@ -19380,7 +19524,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3599981",
@@ -19430,7 +19574,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:3599980",
@@ -19480,7 +19624,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4159182",
@@ -19531,7 +19675,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:45+00:00"
   },
   {
     "id": "wttj:4371847",
@@ -19583,7 +19727,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4371200",
@@ -19627,7 +19771,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3962599",
@@ -19681,7 +19825,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3962594",
@@ -19739,7 +19883,7 @@
     ],
     "benefits_count": 23,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4369746",
@@ -19785,7 +19929,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4369323",
@@ -19856,7 +20000,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4369063",
@@ -19906,7 +20050,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4368763",
@@ -19950,7 +20094,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-11-04T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4367126",
@@ -19998,7 +20142,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4366990",
@@ -20051,7 +20195,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4366954",
@@ -20097,7 +20241,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4273248",
@@ -20159,7 +20303,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:2076627",
@@ -20221,7 +20365,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:2076626",
@@ -20283,7 +20427,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4364356",
@@ -20346,7 +20490,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4364354",
@@ -20406,7 +20550,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4364353",
@@ -20459,7 +20603,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4364352",
@@ -20510,7 +20654,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4364351",
@@ -20569,7 +20713,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4132462",
@@ -20616,7 +20760,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023490",
@@ -20686,7 +20830,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4363783",
@@ -20733,7 +20877,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4363285",
@@ -20780,7 +20924,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4363207",
@@ -20834,7 +20978,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4362669",
@@ -20883,7 +21027,7 @@
     ],
     "benefits_count": 11,
     "start_date": "2026-08-31T22:00:00Z",
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023647",
@@ -20931,7 +21075,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023567",
@@ -20986,7 +21130,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023466",
@@ -21046,7 +21190,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4359535",
@@ -21091,7 +21235,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3924358",
@@ -21138,7 +21282,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4358574",
@@ -21197,7 +21341,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2026-11-01T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4357774",
@@ -21251,7 +21395,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4357184",
@@ -21299,7 +21443,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4357102",
@@ -21338,7 +21482,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:56+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023748",
@@ -21405,7 +21549,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023636",
@@ -21461,7 +21605,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023601",
@@ -21519,7 +21663,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4023588",
@@ -21579,7 +21723,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355427",
@@ -21625,7 +21769,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355354",
@@ -21671,7 +21815,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355301",
@@ -21720,7 +21864,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355300",
@@ -21769,7 +21913,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355291",
@@ -21816,7 +21960,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355285",
@@ -21869,7 +22013,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355276",
@@ -21916,7 +22060,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355193",
@@ -21961,7 +22105,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4355146",
@@ -22007,7 +22151,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4353376",
@@ -22062,7 +22206,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4352721",
@@ -22116,7 +22260,7 @@
     ],
     "benefits_count": 20,
     "start_date": "2026-11-30T23:00:00Z",
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4259996",
@@ -22167,7 +22311,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351944",
@@ -22227,7 +22371,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351931",
@@ -22276,7 +22420,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351354",
@@ -22326,7 +22470,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351280",
@@ -22381,7 +22525,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351275",
@@ -22432,7 +22576,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351274",
@@ -22484,7 +22628,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351273",
@@ -22533,7 +22677,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351267",
@@ -22591,7 +22735,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4351266",
@@ -22646,7 +22790,7 @@
     ],
     "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4249504",
@@ -22690,7 +22834,7 @@
     ],
     "benefits_count": 32,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4135623",
@@ -22746,7 +22890,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3744108",
@@ -22806,7 +22950,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4348492",
@@ -22857,9 +23001,9 @@
       "Plan de développement professionnel",
       "Prime de cooptation"
     ],
-    "benefits_count": 27,
+    "benefits_count": 38,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4348322",
@@ -22906,7 +23050,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4348310",
@@ -22952,7 +23096,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4348221",
@@ -23007,7 +23151,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4346543",
@@ -23056,7 +23200,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4346542",
@@ -23108,7 +23252,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4346538",
@@ -23159,7 +23303,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4345700",
@@ -23218,7 +23362,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4236836",
@@ -23276,7 +23420,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4343295",
@@ -23322,7 +23466,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3758232",
@@ -23378,7 +23522,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4339248",
@@ -23433,7 +23577,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4338861",
@@ -23482,7 +23626,7 @@
     ],
     "benefits_count": 47,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4338735",
@@ -23547,7 +23691,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3723081",
@@ -23595,7 +23739,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3580377",
@@ -23657,7 +23801,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4335947",
@@ -23707,7 +23851,7 @@
     ],
     "benefits_count": 27,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4334025",
@@ -23752,196 +23896,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:57+00:00"
-  },
-  {
-    "id": "wttj:4330579",
-    "title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
-    "company": "Gojob",
-    "company_slug": "gojob",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "Stage",
-    "remote": "sur site",
-    "category": "devops",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-15T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/gojob/jobs/stage-platform-engineer-base-a-aix-en-provence-h-f_aix-en-provence?o=GOJOB_eNe0R2Z",
-    "source": "wttj",
-    "stack": [
-      "Grafana",
-      "GitLab CI",
-      "Kubernetes",
-      "ArgoCD",
-      "Elasticsearch",
-      "BigQuery",
-      "PostgreSQL",
-      "LangChain",
-      "Claude",
-      "Airbyte",
-      "MongoDB",
-      "OpenTelemetry",
-      "Google Cloud Platform",
-      "Prometheus"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Amélioration continue",
-      "Collaboration et travail d'équipe",
-      "Gestion de l’infrastructure cloud"
-    ],
-    "description": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en production.\nÀ l’issue du stage, l’aventure pourra se poursuivre en CDI.\n🌟 A quoi ressemblera votre quotidien\nDans le périmètre de votre squad, vous livrez principalement des features innovantes à fort impact : vous êtes amené·e à comprendre le besoin de l’équipe tech, à définir une solution correspondante, à l'implémenter en suivant les bonnes pratiques, vous assurer de sa mise en production et de son bon fonctionnement.\nDans le scope des guildes, vous serez amené·e à travailler sur des sujets techniques transverses qui vous passionnent et qui auront un fort impact sur vos pairs (frontend, backend, améliorations DX, architecture, librairies transverses, sujets IA…).\nEt c’est aussi partager des valeurs au sein de l’équipe tech :\n• Passion : on aime apprendre, partager et faire évoluer nos pratiques. Meet-ups, talks, conférences ou BBL font régulièrement partie de la vie de l’équipe.\n\n• Pragmatisme : on privilégie les solutions simples et efficaces, avec un objectif clair : créer de la valeur rapidement, sans sur-ingénierie.\n\n• Humilité : le feedback fait partie de notre quotidien. On partage ce qui fonctionne comme ce qui peut être amélioré, avec transparence et bienveillance.\n\nEn termes de stack tech, de quoi parlons-nous ?\nLa squad Platform maintient et améliore en continu de nombreux assets, dont :\nInfrastructure - Kubernetes, Google Cloud Platform\nGestion de la configuration - as-code et versionnée (Config Connector, Crossplane, OpenTofu)\nRéseau - Ingress / Gateway API controllers (points d’entrée trafic)\nSécurité - cert-manager, firewalls, protections acteurs malveillants\nMonitoring - OpenTelemetry first, Tsuga, Prometheus, Grafana\nCI/CD - Gitlab CI, ArgoCD, runners self-hosted\nData - Airflow, Airbyte, PostgreSQL, Elasticsearch, MongoDB, BigQuery\nGenAI - Claude, LiteLLM, LangChain, Langfuse\n🤖 L’IA au service de nos équipes\nL’IA ne se limite pas à nos produits : elle fait partie de notre façon de travailler. Les développeurs utilisent notamment Claude pour construire des features, investiguer et corriger des bugs, avec un harness que nous faisons évoluer en continu.\n• Côté tech : les devs s’appuient sur Claude pour construire des features et corriger des bugs, et nous améliorons en continu notre harness (l’outillage et les conventions qui encadrent l’IA dans notre code).\n\n• Côté produit et ops : les PM et les équipes opérationnelles construisent elles-mêmes leurs apps, publiées sur notre app store interne.\n\n🎁 Ce qui vous attend\nDe l’autonomie et de l’impact\nVous ne serez pas là pour exécuter des tickets. Vous prendrez progressivement en charge des sujets de bout en bout, participerez aux décisions techniques et produit, et verrez directement l’impact de ce que vous construisez sur nos utilisateurs.\nCet impact est aussi social : en 2025, 35 % de nos intérimaires étaient des jeunes ni en emploi, ni en études, ni en formation (NEET), soit plus de 5 400 jeunes accompagnés vers l’emploi.\nUne vraie culture d’ingénierie\nDéploiement continu, pair programming, TDD, Domain-Driven Design, Clean Architecture… Nous cherchons en permanence à améliorer notre façon de construire, sans transformer nos pratiques en dogmes.\nDu temps pour apprendre et progresser\nFormations internes et externes, veille, guildes, partage de connaissances : l’apprentissage fait partie du quotidien. Chaque semaine, notre Tech Book Club nous permet également d’approfondir ensemble des sujets techniques, avec des dizaines de livres disponibles.\nUne équipe ouverte sur l’extérieur\nNous participons régulièrement à des meet-ups et conférences comme Sunny Tech, NodeConf ou DevOps D-Day, pour apprendre mais aussi partager nos pratiques avec ",
-    "description_excerpt": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "sur site",
-    "apply_url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc/apply?lever-origin=applied&lever-source=wttj",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/1jm5DsA5-foM8kPQ9FmQxjPNhH4RiimkWH1yaC_txwI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTIwLzE1MDU4My84MDE3NjE4OS0wNDk0LTRkMDEtYTVmNy1mZmIyYjc4Yzg0ZWYucG5n",
-    "benefits_preview": [
-      "Congés payés supplémentaires",
-      "Entre 1-2 jours de télétravail",
-      "Plan de développement professionnel",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Allocation sportive",
-      "Subventions CSE (Sport, Culture,...)"
-    ],
-    "benefits_count": 10,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
-  },
-  {
-    "id": "wttj:4330578",
-    "title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
-    "company": "Gojob",
-    "company_slug": "gojob",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "Stage",
-    "remote": "sur site",
-    "category": "devops",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-15T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/gojob/jobs/stage-platform-engineer-base-a-aix-en-provence-h-f_aix-en-provence?o=GOJOB_eNe0R2Z",
-    "source": "wttj",
-    "stack": [
-      "Grafana",
-      "GitLab CI",
-      "Kubernetes",
-      "ArgoCD",
-      "Elasticsearch",
-      "BigQuery",
-      "PostgreSQL",
-      "LangChain",
-      "Claude",
-      "Airbyte",
-      "MongoDB",
-      "OpenTelemetry",
-      "Google Cloud Platform",
-      "Prometheus"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Amélioration continue",
-      "Collaboration et travail d'équipe",
-      "Gestion de l’infrastructure cloud"
-    ],
-    "description": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en production.\nÀ l’issue du stage, l’aventure pourra se poursuivre en CDI.\n🌟 A quoi ressemblera votre quotidien\nDans le périmètre de votre squad, vous livrez principalement des features innovantes à fort impact : vous êtes amené·e à comprendre le besoin de l’équipe tech, à définir une solution correspondante, à l'implémenter en suivant les bonnes pratiques, vous assurer de sa mise en production et de son bon fonctionnement.\nDans le scope des guildes, vous serez amené·e à travailler sur des sujets techniques transverses qui vous passionnent et qui auront un fort impact sur vos pairs (frontend, backend, améliorations DX, architecture, librairies transverses, sujets IA…).\nEt c’est aussi partager des valeurs au sein de l’équipe tech :\n• Passion : on aime apprendre, partager et faire évoluer nos pratiques. Meet-ups, talks, conférences ou BBL font régulièrement partie de la vie de l’équipe.\n\n• Pragmatisme : on privilégie les solutions simples et efficaces, avec un objectif clair : créer de la valeur rapidement, sans sur-ingénierie.\n\n• Humilité : le feedback fait partie de notre quotidien. On partage ce qui fonctionne comme ce qui peut être amélioré, avec transparence et bienveillance.\n\nEn termes de stack tech, de quoi parlons-nous ?\nLa squad Platform maintient et améliore en continu de nombreux assets, dont :\nInfrastructure - Kubernetes, Google Cloud Platform\nGestion de la configuration - as-code et versionnée (Config Connector, Crossplane, OpenTofu)\nRéseau - Ingress / Gateway API controllers (points d’entrée trafic)\nSécurité - cert-manager, firewalls, protections acteurs malveillants\nMonitoring - OpenTelemetry first, Tsuga, Prometheus, Grafana\nCI/CD - Gitlab CI, ArgoCD, runners self-hosted\nData - Airflow, Airbyte, PostgreSQL, Elasticsearch, MongoDB, BigQuery\nGenAI - Claude, LiteLLM, LangChain, Langfuse\n🤖 L’IA au service de nos équipes\nL’IA ne se limite pas à nos produits : elle fait partie de notre façon de travailler. Les développeurs utilisent notamment Claude pour construire des features, investiguer et corriger des bugs, avec un harness que nous faisons évoluer en continu.\n• Côté tech : les devs s’appuient sur Claude pour construire des features et corriger des bugs, et nous améliorons en continu notre harness (l’outillage et les conventions qui encadrent l’IA dans notre code).\n\n• Côté produit et ops : les PM et les équipes opérationnelles construisent elles-mêmes leurs apps, publiées sur notre app store interne.\n\n🎁 Ce qui vous attend\nDe l’autonomie et de l’impact\nVous ne serez pas là pour exécuter des tickets. Vous prendrez progressivement en charge des sujets de bout en bout, participerez aux décisions techniques et produit, et verrez directement l’impact de ce que vous construisez sur nos utilisateurs.\nCet impact est aussi social : en 2025, 35 % de nos intérimaires étaient des jeunes ni en emploi, ni en études, ni en formation (NEET), soit plus de 5 400 jeunes accompagnés vers l’emploi.\nUne vraie culture d’ingénierie\nDéploiement continu, pair programming, TDD, Domain-Driven Design, Clean Architecture… Nous cherchons en permanence à améliorer notre façon de construire, sans transformer nos pratiques en dogmes.\nDu temps pour apprendre et progresser\nFormations internes et externes, veille, guildes, partage de connaissances : l’apprentissage fait partie du quotidien. Chaque semaine, notre Tech Book Club nous permet également d’approfondir ensemble des sujets techniques, avec des dizaines de livres disponibles.\nUne équipe ouverte sur l’extérieur\nNous participons régulièrement à des meet-ups et conférences comme Sunny Tech, NodeConf ou DevOps D-Day, pour apprendre mais aussi partager nos pratiques avec ",
-    "description_excerpt": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "sur site",
-    "apply_url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc/apply?lever-origin=applied&lever-source=wttj",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/1jm5DsA5-foM8kPQ9FmQxjPNhH4RiimkWH1yaC_txwI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTIwLzE1MDU4My84MDE3NjE4OS0wNDk0LTRkMDEtYTVmNy1mZmIyYjc4Yzg0ZWYucG5n",
-    "benefits_preview": [
-      "Congés payés supplémentaires",
-      "Entre 1-2 jours de télétravail",
-      "Plan de développement professionnel",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Allocation sportive",
-      "Subventions CSE (Sport, Culture,...)"
-    ],
-    "benefits_count": 10,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
-  },
-  {
-    "id": "wttj:4330577",
-    "title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
-    "company": "Gojob",
-    "company_slug": "gojob",
-    "city": "Aix-En-Provence",
-    "cities": [
-      "Aix-En-Provence"
-    ],
-    "department": "Bouches-du-Rhône",
-    "region": "Provence-Alpes-Cote d'Azur",
-    "contract": "Stage",
-    "remote": "sur site",
-    "category": "devops",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-15T00:00:00.000+02:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/gojob/jobs/stage-platform-engineer-base-a-aix-en-provence-h-f_aix-en-provence?o=GOJOB_eNe0R2Z",
-    "source": "wttj",
-    "stack": [
-      "Grafana",
-      "GitLab CI",
-      "Kubernetes",
-      "ArgoCD",
-      "Elasticsearch",
-      "BigQuery",
-      "PostgreSQL",
-      "LangChain",
-      "Claude",
-      "Airbyte",
-      "MongoDB",
-      "OpenTelemetry",
-      "Google Cloud Platform",
-      "Prometheus"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Amélioration continue",
-      "Collaboration et travail d'équipe",
-      "Gestion de l’infrastructure cloud"
-    ],
-    "description": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en production.\nÀ l’issue du stage, l’aventure pourra se poursuivre en CDI.\n🌟 A quoi ressemblera votre quotidien\nDans le périmètre de votre squad, vous livrez principalement des features innovantes à fort impact : vous êtes amené·e à comprendre le besoin de l’équipe tech, à définir une solution correspondante, à l'implémenter en suivant les bonnes pratiques, vous assurer de sa mise en production et de son bon fonctionnement.\nDans le scope des guildes, vous serez amené·e à travailler sur des sujets techniques transverses qui vous passionnent et qui auront un fort impact sur vos pairs (frontend, backend, améliorations DX, architecture, librairies transverses, sujets IA…).\nEt c’est aussi partager des valeurs au sein de l’équipe tech :\n• Passion : on aime apprendre, partager et faire évoluer nos pratiques. Meet-ups, talks, conférences ou BBL font régulièrement partie de la vie de l’équipe.\n\n• Pragmatisme : on privilégie les solutions simples et efficaces, avec un objectif clair : créer de la valeur rapidement, sans sur-ingénierie.\n\n• Humilité : le feedback fait partie de notre quotidien. On partage ce qui fonctionne comme ce qui peut être amélioré, avec transparence et bienveillance.\n\nEn termes de stack tech, de quoi parlons-nous ?\nLa squad Platform maintient et améliore en continu de nombreux assets, dont :\nInfrastructure - Kubernetes, Google Cloud Platform\nGestion de la configuration - as-code et versionnée (Config Connector, Crossplane, OpenTofu)\nRéseau - Ingress / Gateway API controllers (points d’entrée trafic)\nSécurité - cert-manager, firewalls, protections acteurs malveillants\nMonitoring - OpenTelemetry first, Tsuga, Prometheus, Grafana\nCI/CD - Gitlab CI, ArgoCD, runners self-hosted\nData - Airflow, Airbyte, PostgreSQL, Elasticsearch, MongoDB, BigQuery\nGenAI - Claude, LiteLLM, LangChain, Langfuse\n🤖 L’IA au service de nos équipes\nL’IA ne se limite pas à nos produits : elle fait partie de notre façon de travailler. Les développeurs utilisent notamment Claude pour construire des features, investiguer et corriger des bugs, avec un harness que nous faisons évoluer en continu.\n• Côté tech : les devs s’appuient sur Claude pour construire des features et corriger des bugs, et nous améliorons en continu notre harness (l’outillage et les conventions qui encadrent l’IA dans notre code).\n\n• Côté produit et ops : les PM et les équipes opérationnelles construisent elles-mêmes leurs apps, publiées sur notre app store interne.\n\n🎁 Ce qui vous attend\nDe l’autonomie et de l’impact\nVous ne serez pas là pour exécuter des tickets. Vous prendrez progressivement en charge des sujets de bout en bout, participerez aux décisions techniques et produit, et verrez directement l’impact de ce que vous construisez sur nos utilisateurs.\nCet impact est aussi social : en 2025, 35 % de nos intérimaires étaient des jeunes ni en emploi, ni en études, ni en formation (NEET), soit plus de 5 400 jeunes accompagnés vers l’emploi.\nUne vraie culture d’ingénierie\nDéploiement continu, pair programming, TDD, Domain-Driven Design, Clean Architecture… Nous cherchons en permanence à améliorer notre façon de construire, sans transformer nos pratiques en dogmes.\nDu temps pour apprendre et progresser\nFormations internes et externes, veille, guildes, partage de connaissances : l’apprentissage fait partie du quotidien. Chaque semaine, notre Tech Book Club nous permet également d’approfondir ensemble des sujets techniques, avec des dizaines de livres disponibles.\nUne équipe ouverte sur l’extérieur\nNous participons régulièrement à des meet-ups et conférences comme Sunny Tech, NodeConf ou DevOps D-Day, pour apprendre mais aussi partager nos pratiques avec ",
-    "description_excerpt": "Pourquoi nous rejoindre ?\nVous rejoindrez une squad composée de Platform Engineers. Cette squad est transverse et donc aussi en interaction directe avec Software Engineers, Product Builders et Data Engineers. Vous travaillerez sur de vrais sujets avec un impact fort sur toute l’équipe technique, de leur conception jusqu’à leur mise en…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "sur site",
-    "apply_url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc/apply?lever-origin=applied&lever-source=wttj",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/1jm5DsA5-foM8kPQ9FmQxjPNhH4RiimkWH1yaC_txwI/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTIwLzE1MDU4My84MDE3NjE4OS0wNDk0LTRkMDEtYTVmNy1mZmIyYjc4Yzg0ZWYucG5n",
-    "benefits_preview": [
-      "Congés payés supplémentaires",
-      "Entre 1-2 jours de télétravail",
-      "Plan de développement professionnel",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Allocation sportive",
-      "Subventions CSE (Sport, Culture,...)"
-    ],
-    "benefits_count": 10,
-    "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3283001",
@@ -23993,7 +23948,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3829043",
@@ -24064,7 +24019,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3828837",
@@ -24120,7 +24075,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3828807",
@@ -24173,7 +24128,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3829042",
@@ -24232,7 +24187,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3829002",
@@ -24284,7 +24239,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3828744",
@@ -24340,7 +24295,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:4083582",
@@ -24394,7 +24349,7 @@
     ],
     "benefits_count": 28,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:3921007",
@@ -24449,7 +24404,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   },
   {
     "id": "wttj:1128344",
@@ -24513,6 +24468,6 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-19T10:48:58+00:00"
+    "enriched_at": "2026-12-20T10:52:46+00:00"
   }
 ]
