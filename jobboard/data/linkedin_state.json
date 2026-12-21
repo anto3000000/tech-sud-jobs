@@ -1,7 +1,7 @@
 {
-  "last_generated_date": "2026-12-20",
+  "last_generated_date": "2026-12-21",
   "bucket_last_used": {
-    "eng-13": "2026-12-13",
+    "eng-13": "2026-12-21",
     "eng-06": "2026-12-20",
     "eng-83": "2026-12-16",
     "eng-84": "2026-11-17",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "thales-cryptographie-post-quantique-embarquee-h-f-098a5a": "2026-12-06",
-    "alten-developpeur-java-experimente-49bf7b": "2026-12-06",
-    "cea-developpement-d-un-code-de-calcul-electromagnetique-dans-les-plasm-a0863e": "2026-12-06",
-    "thales-architecture-et-mise-en-place-de-mecanismes-de-reaction-dans-de-958959": "2026-12-06",
-    "atos-developpeur-java-h-f-e737b0": "2026-12-06",
     "cma-cgm-group-tax-reporting-data-intern-automation-ai-january-2027-84a684": "2026-12-07",
     "sopra-steria-expert-e-openshift-genai-aix-en-provence-91c38b": "2026-12-07",
     "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-48576e": "2026-12-07",
@@ -97,7 +92,12 @@
     "capgemini-developpeuse-developpeur-confirme-java-fullstack-9b9793": "2026-12-20",
     "meritis-software-engineer-cpp-h-f-5059b8": "2026-12-20",
     "the-adecco-group-chef-de-projet-iot-h-f-593357": "2026-12-20",
-    "thales-ingenieur-informatique-conception-et-developpement-web-des-inte-7515b7": "2026-12-20"
+    "thales-ingenieur-informatique-conception-et-developpement-web-des-inte-7515b7": "2026-12-20",
+    "atos-developpeur-java-h-f-061184": "2026-12-21",
+    "b-hive-ingenieur-suivi-fournisseurs-equipements-electriques-electroniq-f009fb": "2026-12-21",
+    "capgemini-developpeuse-developpeur-java-stage-337406": "2026-12-21",
+    "capgemini-ingenieur-e-informatique-industrielle-stage-a1e64a": "2026-12-21",
+    "bpce-solutions-informatiques-developpeur-h-f-connaissance-client-part-0d0c37": "2026-12-21"
   },
   "last_published_date": "2026-12-20"
 }
