@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-21",
+  "last_generated_date": "2026-12-22",
   "bucket_last_used": {
     "eng-13": "2026-12-21",
     "eng-06": "2026-12-20",
@@ -8,7 +8,7 @@
     "eng-paca": "2026-12-18",
     "data-13": "2026-12-10",
     "data-06": "2026-12-14",
-    "data-83": "2026-12-02",
+    "data-83": "2026-12-22",
     "data-paca": "2026-12-07",
     "data-84": "2026-12-08",
     "product-13": "2026-12-13",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "cma-cgm-group-tax-reporting-data-intern-automation-ai-january-2027-84a684": "2026-12-07",
-    "sopra-steria-expert-e-openshift-genai-aix-en-provence-91c38b": "2026-12-07",
-    "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-48576e": "2026-12-07",
-    "meritis-business-analyst-data-h-f-a72ce5": "2026-12-07",
-    "naval-group-fr-business-analyst-ingenierie-systeme-h-f-2d2226": "2026-12-07",
     "inrae-ingenieur-e-en-calcul-et-analyses-des-donnees-dimpact-du-changem-70be58": "2026-12-08",
     "scalian-administrateur-bases-de-donnees-dba-n2-h-f-17e248": "2026-12-08",
     "cgi-data-engineer-snowflake-f-h-fd312b": "2026-12-08",
@@ -97,7 +92,12 @@
     "b-hive-ingenieur-suivi-fournisseurs-equipements-electriques-electroniq-f009fb": "2026-12-21",
     "capgemini-developpeuse-developpeur-java-stage-337406": "2026-12-21",
     "capgemini-ingenieur-e-informatique-industrielle-stage-a1e64a": "2026-12-21",
-    "bpce-solutions-informatiques-developpeur-h-f-connaissance-client-part-0d0c37": "2026-12-21"
+    "bpce-solutions-informatiques-developpeur-h-f-connaissance-client-part-0d0c37": "2026-12-21",
+    "naval-group-fr-developpeur-developpeuse-outillage-ia-h-f-94a76f": "2026-12-22",
+    "naval-group-fr-ingenieur-developpement-logiciel-devops-agile-et-assist-ca1eb8": "2026-12-22",
+    "cs-developpeur-se-cpp-qt-ia-implementation-d-un-chatbot-dans-le-produi-466d6a": "2026-12-22",
+    "naval-group-fr-technicien-analyse-fonctionnelle-base-de-donnees-h-f-0bcd21": "2026-12-22",
+    "naval-group-fr-developpeur-se-agents-ia-open-lab-h-f-bbef3f": "2026-12-22"
   },
   "last_published_date": "2026-12-21"
 }
