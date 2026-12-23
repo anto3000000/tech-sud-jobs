@@ -1,143 +1,5 @@
 [
   {
-    "id": "wttj:4442142",
-    "title": "Ingénieur(e) R&D Vision (industrialisation)",
-    "company": "Wemap",
-    "company_slug": "wemap",
-    "city": "Montpellier",
-    "cities": [
-      "Montpellier"
-    ],
-    "department": "Hérault",
-    "region": "Occitanie",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-12-22T11:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/wemap/jobs/ingenieur-r-d-vision-industrialisation_montpellier?o=WEMAP_6DOONk9",
-    "source": "wttj",
-    "stack": [
-      "Terraform",
-      "Django",
-      "AWS",
-      "Docker",
-      "Python"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Gestion des données",
-      "Gestion des performances"
-    ],
-    "description": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap Vision transforme une simple captation vidéo 360° en une carte exploitable : reconstruction 3D, géoréférencement, puis des services qui s’appuient sur cette carte, comme la visionneuse 360°, la recherche d’objets dans les images ou le positionnement visuel (VPS), déployé dans plus de 40 gares SNCF. Wemap Vision est utilisé notamment par la SNCF, ADP, Vinci Airports, Unibail-Rodamco-Westfield, la RATP, la SNCB et les Galeries Lafayette.\nPour accompagner le passage à l’échelle de ces déploiements, l’équipe R&D recrute un(e) ingénieur(e) chargé(e) d’industrialiser ses algorithmes de vision : les faire passer du laboratoire à des services fiables, mesurés et performants, qui tournent sur des centaines de lieux.\nMission\nAu sein de l’équipe R&D, vous êtes responsable de la chaîne de traitement Wemap Vision en production, de la vidéo captée sur le terrain jusqu’aux services livrés aux clients. Vous travaillez avec les chercheurs, qui conçoivent les algorithmes, et avec l’équipe back-end, qui opère la plateforme. Vos missions :\n• Opérer la chaîne de traitement. Suivre les traitements, diagnostiquer les cas difficiles et faire remonter aux chercheurs ce qui doit évoluer dans les algorithmes.\n\n• Mettre les algorithmes en production. Avec les chercheurs, transformer un algorithme validé en un traitement fiable : packaging, tests, déploiement, suivi.\n\n• Mesurer la qualité. Bancs d’évaluation automatisés et métriques suivies dans le temps, pour savoir à chaque version ce qui progresse et ce qui régresse.\n\n• Optimiser les performances. Temps de calcul, utilisation des GPU, coût des traitements.\n\n• Fiabiliser les données. Traçabilité et reproductibilité des traitements, gestion du cycle de vie des données.\n\n• Outiller l’équipe. Gabarits de traitements, outils et documentation qui permettent aux chercheurs de mettre eux-mêmes leurs algorithmes en production.\n\nEnvironnement technique\nPython et Django ; traitements par lots sur AWS (CPU et GPU), stockage S3, infrastructure décrite en code avec Terraform, conteneurs Docker. Briques de vision : structure from motion et SLAM, apprentissage profond (détection, segmentation, profondeur), positionnement visuel.\nLocalisation\nLe poste est basé de préférence à Montpellier, où se trouve notre siège, ou à Grenoble, où travaille déjà une partie de l’équipe R&D. Paris et Toulouse sont aussi envisageables. Le télétravail complet ailleurs en France reste possible et se discute.",
-    "description_excerpt": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap…",
-    "profile_excerpt": "• Ingénieur(e) ou docteur(e) en vision par ordinateur, en photogrammétrie ou en informatique, vous avez déjà mis en production et fait vivre une chaîne de traitement d’images ou de vidéos.\n\n• Vous êtes autonome sur des traitements en production : orchestration, conteneurs,…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/5QH_cpw8a1oorSmgnyP66pLYu-qpeaYXmk5LLwX-8Wg/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MTgxLzE2NDU0NS8yMjE4Y2M4OC1jZmEzLTQ5NDEtOTNjMi04ZTU3ZjJjYzZlMzQuanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
-  },
-  {
-    "id": "wttj:4442141",
-    "title": "Ingénieur(e) R&D Vision (industrialisation)",
-    "company": "Wemap",
-    "company_slug": "wemap",
-    "city": "Montpellier",
-    "cities": [
-      "Montpellier"
-    ],
-    "department": "Hérault",
-    "region": "Occitanie",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-12-22T11:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/wemap/jobs/ingenieur-r-d-vision-industrialisation_montpellier?o=WEMAP_6DOONk9",
-    "source": "wttj",
-    "stack": [
-      "Terraform",
-      "Django",
-      "AWS",
-      "Docker",
-      "Python"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Gestion des données",
-      "Gestion des performances"
-    ],
-    "description": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap Vision transforme une simple captation vidéo 360° en une carte exploitable : reconstruction 3D, géoréférencement, puis des services qui s’appuient sur cette carte, comme la visionneuse 360°, la recherche d’objets dans les images ou le positionnement visuel (VPS), déployé dans plus de 40 gares SNCF. Wemap Vision est utilisé notamment par la SNCF, ADP, Vinci Airports, Unibail-Rodamco-Westfield, la RATP, la SNCB et les Galeries Lafayette.\nPour accompagner le passage à l’échelle de ces déploiements, l’équipe R&D recrute un(e) ingénieur(e) chargé(e) d’industrialiser ses algorithmes de vision : les faire passer du laboratoire à des services fiables, mesurés et performants, qui tournent sur des centaines de lieux.\nMission\nAu sein de l’équipe R&D, vous êtes responsable de la chaîne de traitement Wemap Vision en production, de la vidéo captée sur le terrain jusqu’aux services livrés aux clients. Vous travaillez avec les chercheurs, qui conçoivent les algorithmes, et avec l’équipe back-end, qui opère la plateforme. Vos missions :\n• Opérer la chaîne de traitement. Suivre les traitements, diagnostiquer les cas difficiles et faire remonter aux chercheurs ce qui doit évoluer dans les algorithmes.\n\n• Mettre les algorithmes en production. Avec les chercheurs, transformer un algorithme validé en un traitement fiable : packaging, tests, déploiement, suivi.\n\n• Mesurer la qualité. Bancs d’évaluation automatisés et métriques suivies dans le temps, pour savoir à chaque version ce qui progresse et ce qui régresse.\n\n• Optimiser les performances. Temps de calcul, utilisation des GPU, coût des traitements.\n\n• Fiabiliser les données. Traçabilité et reproductibilité des traitements, gestion du cycle de vie des données.\n\n• Outiller l’équipe. Gabarits de traitements, outils et documentation qui permettent aux chercheurs de mettre eux-mêmes leurs algorithmes en production.\n\nEnvironnement technique\nPython et Django ; traitements par lots sur AWS (CPU et GPU), stockage S3, infrastructure décrite en code avec Terraform, conteneurs Docker. Briques de vision : structure from motion et SLAM, apprentissage profond (détection, segmentation, profondeur), positionnement visuel.\nLocalisation\nLe poste est basé de préférence à Montpellier, où se trouve notre siège, ou à Grenoble, où travaille déjà une partie de l’équipe R&D. Paris et Toulouse sont aussi envisageables. Le télétravail complet ailleurs en France reste possible et se discute.",
-    "description_excerpt": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap…",
-    "profile_excerpt": "• Ingénieur(e) ou docteur(e) en vision par ordinateur, en photogrammétrie ou en informatique, vous avez déjà mis en production et fait vivre une chaîne de traitement d’images ou de vidéos.\n\n• Vous êtes autonome sur des traitements en production : orchestration, conteneurs,…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/5QH_cpw8a1oorSmgnyP66pLYu-qpeaYXmk5LLwX-8Wg/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MTgxLzE2NDU0NS8yMjE4Y2M4OC1jZmEzLTQ5NDEtOTNjMi04ZTU3ZjJjYzZlMzQuanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
-  },
-  {
-    "id": "wttj:4442140",
-    "title": "Ingénieur(e) R&D Vision (industrialisation)",
-    "company": "Wemap",
-    "company_slug": "wemap",
-    "city": "Montpellier",
-    "cities": [
-      "Montpellier"
-    ],
-    "department": "Hérault",
-    "region": "Occitanie",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-12-22T11:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/wemap/jobs/ingenieur-r-d-vision-industrialisation_montpellier?o=WEMAP_6DOONk9",
-    "source": "wttj",
-    "stack": [
-      "Terraform",
-      "Django",
-      "AWS",
-      "Docker",
-      "Python"
-    ],
-    "soft_skills": [
-      "Travail d'équipe",
-      "Gestion des données",
-      "Gestion des performances"
-    ],
-    "description": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap Vision transforme une simple captation vidéo 360° en une carte exploitable : reconstruction 3D, géoréférencement, puis des services qui s’appuient sur cette carte, comme la visionneuse 360°, la recherche d’objets dans les images ou le positionnement visuel (VPS), déployé dans plus de 40 gares SNCF. Wemap Vision est utilisé notamment par la SNCF, ADP, Vinci Airports, Unibail-Rodamco-Westfield, la RATP, la SNCB et les Galeries Lafayette.\nPour accompagner le passage à l’échelle de ces déploiements, l’équipe R&D recrute un(e) ingénieur(e) chargé(e) d’industrialiser ses algorithmes de vision : les faire passer du laboratoire à des services fiables, mesurés et performants, qui tournent sur des centaines de lieux.\nMission\nAu sein de l’équipe R&D, vous êtes responsable de la chaîne de traitement Wemap Vision en production, de la vidéo captée sur le terrain jusqu’aux services livrés aux clients. Vous travaillez avec les chercheurs, qui conçoivent les algorithmes, et avec l’équipe back-end, qui opère la plateforme. Vos missions :\n• Opérer la chaîne de traitement. Suivre les traitements, diagnostiquer les cas difficiles et faire remonter aux chercheurs ce qui doit évoluer dans les algorithmes.\n\n• Mettre les algorithmes en production. Avec les chercheurs, transformer un algorithme validé en un traitement fiable : packaging, tests, déploiement, suivi.\n\n• Mesurer la qualité. Bancs d’évaluation automatisés et métriques suivies dans le temps, pour savoir à chaque version ce qui progresse et ce qui régresse.\n\n• Optimiser les performances. Temps de calcul, utilisation des GPU, coût des traitements.\n\n• Fiabiliser les données. Traçabilité et reproductibilité des traitements, gestion du cycle de vie des données.\n\n• Outiller l’équipe. Gabarits de traitements, outils et documentation qui permettent aux chercheurs de mettre eux-mêmes leurs algorithmes en production.\n\nEnvironnement technique\nPython et Django ; traitements par lots sur AWS (CPU et GPU), stockage S3, infrastructure décrite en code avec Terraform, conteneurs Docker. Briques de vision : structure from motion et SLAM, apprentissage profond (détection, segmentation, profondeur), positionnement visuel.\nLocalisation\nLe poste est basé de préférence à Montpellier, où se trouve notre siège, ou à Grenoble, où travaille déjà une partie de l’équipe R&D. Paris et Toulouse sont aussi envisageables. Le télétravail complet ailleurs en France reste possible et se discute.",
-    "description_excerpt": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap…",
-    "profile_excerpt": "• Ingénieur(e) ou docteur(e) en vision par ordinateur, en photogrammétrie ou en informatique, vous avez déjà mis en production et fait vivre une chaîne de traitement d’images ou de vidéos.\n\n• Vous êtes autonome sur des traitements en production : orchestration, conteneurs,…",
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/5QH_cpw8a1oorSmgnyP66pLYu-qpeaYXmk5LLwX-8Wg/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MTgxLzE2NDU0NS8yMjE4Y2M4OC1jZmEzLTQ5NDEtOTNjMi04ZTU3ZjJjYzZlMzQuanBn",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
-  },
-  {
     "id": "wttj:3878400",
     "title": "Ingénieur(e) IA - Freelance",
     "company": "Galadrim",
@@ -157,7 +19,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2026-12-22T10:00:00.000+01:00",
+    "published_at": "2026-12-23T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -192,7 +54,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3878399",
@@ -214,7 +76,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2026-12-22T10:00:00.000+01:00",
+    "published_at": "2026-12-23T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -249,7 +111,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3849070",
@@ -274,7 +136,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2026-12-22T10:00:00.000+01:00",
+    "published_at": "2026-12-23T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -314,7 +176,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3849069",
@@ -339,7 +201,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2026-12-22T10:00:00.000+01:00",
+    "published_at": "2026-12-23T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -379,7 +241,418 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4443682",
+    "title": "Stage développement et suivi clients",
+    "company": "Solfy",
+    "company_slug": "solfy",
+    "city": "Lille",
+    "cities": [
+      "Lille"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Stage",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-23T08:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/solfy/jobs/stage-de-fin-d-etudes-charge-de-developpement-et-suivi-clients_tourcoing?o=SOLFY_kR3LMez",
+    "source": "wttj"
+  },
+  {
+    "id": "wttj:4443681",
+    "title": "Stage développement et suivi clients",
+    "company": "Solfy",
+    "company_slug": "solfy",
+    "city": "Lille",
+    "cities": [
+      "Lille"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Stage",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-23T08:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/solfy/jobs/stage-de-fin-d-etudes-charge-de-developpement-et-suivi-clients_tourcoing?o=SOLFY_kR3LMez",
+    "source": "wttj"
+  },
+  {
+    "id": "wttj:4443679",
+    "title": "Stage développement et suivi clients",
+    "company": "Solfy",
+    "company_slug": "solfy",
+    "city": "Lille",
+    "cities": [
+      "Lille"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Stage",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-23T08:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/solfy/jobs/stage-de-fin-d-etudes-charge-de-developpement-et-suivi-clients_tourcoing?o=SOLFY_kR3LMez",
+    "source": "wttj"
+  },
+  {
+    "id": "wttj:4442902",
+    "title": "Consultant.e Senior SEA - Full remote ou Paris H/F",
+    "company": "Ad's up Consulting",
+    "company_slug": "ad-s-up",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": "42000–47000 EUR",
+    "experience_min_years": null,
+    "published_at": "2026-12-23T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/ad-s-up/jobs/consultant-e-senior-sea-full-remote-ou-paris-h-f_paris?o=AUC_jKwRbyJ",
+    "source": "wttj",
+    "stack": [
+      "Google Ads",
+      "Gemini",
+      "Claude"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Stratégies de vente",
+      "Search Engine Marketing",
+      "Communication"
+    ],
+    "description": "Consultant.e Senior SEA\nFull remote ou Paris 2e avec télétravail | 42 - 47 K€ + Participation\n🌐 Contexte & Ambition\nAd’s up Consulting (Groupe EDG) poursuit sa croissance. Pour soutenir nos nouveaux projets entrants, nous intégrons un.e Consultant.e Senior SEA au sein de notre pôle Paid Media. Tu rejoins une organisation pensée pour l’expertise : ici, on privilégie la qualité de l’accompagnement avec un portefeuille volontairement limité, et on compte sur ton expertise SEA pour tirer l’équipe vers le haut.\n💡 Pourquoi nous rejoindre ?\n• Une expertise SEA pointue : Tu pilotes des dispositifs search exigeants sur Google Ads et Microsoft Ads (Search, Shopping, Performance Max, YouTube), en lien avec les autres leviers Paid Media.\n\n• La culture de la donnée : Tu t’appuies sur des outils de pointe (GA4, Data Studio, GTM) pour piloter tes performances et valider tes choix stratégiques par la donnée.\n\n• L’innovation par l’IA : L’intelligence artificielle est au cœur de notre feuille de route technique. Tu es moteur dans le déploiement de ces solutions (Claude, Gemini…) sur tes comptes et auprès de l’équipe.\n\n• Un rôle de référent : Tu as la main sur des comptes à forts enjeux et tu partages ton expertise SEA avec les consultant.e.s de l’équipe.\n\n• Un cadre de travail flexible : Poste ouvert en full remote, ou basé dans nos bureaux de Paris 2e (rue du Louvre) avec du télétravail.\n\n🎯 Tes missions & Enjeux\nTon temps est réparti pour garantir une performance chirurgicale et un conseil à haute valeur ajoutée :\n• 35% Pilotage & Optimisation : Audit, setup et gestion de comptes SEA à forts budgets et à fort enjeu, avec un focus permanent sur la rentabilité (ROI, CPA, CA).\n\n• 30% Conseil Stratégique : Tu es le partenaire business de tes clients. Tu définis des stratégies d’acquisition search et full-funnel, tu portes les recommandations en comité et tu participes aux avant-ventes et au développement des comptes.\n\n• 15% Analyse & Reporting : Tu transformes les résultats en enseignements clairs via des dashboards Data Studio ou Artefacts Claude pour faciliter la prise de décision.\n\n• 10% Accompagnement de l’équipe : Relecture, partage de bonnes pratiques et appui des consultant.e.s plus juniors au quotidien.\n\n• 10% Veille & Innovation : Exploration des nouvelles fonctionnalités IA et automatisation pour maintenir l’avance technologique de tes comptes.\n\n👤 Ton profil\n• Expérience : 3 à 5 ans d’expérience en agence (ou expérience mixte agence/annonceur) sur des enjeux de performance, avec la gestion de comptes SEA à budgets significatifs.\n\n• Expertise technique : Maîtrise avancée de Google Ads et Microsoft Ads, compréhension fine du tracking, des modèles d’attribution et des flux (Merchant Center, Channable/Lengow).\n\n• Posture conseil : À l’aise face aux décideurs, tu sais défendre une stratégie, vulgariser des concepts complexes et faire grandir la relation client.\n\n• Appétence pour l’IA : Tu testes de nouvelles façons de travailler et tu as envie de les diffuser autour de toi.\n\n• Soft Skills : Esprit d’analyse, rigueur, envie de transmettre et capacité à porter tes convictions.\n\n💼 Ton Package & Ton cadre\n• Rémunération : 42 - 47 K€ (selon profil et expérience) + Prime de participation.\n\n• Flexibilité : Full remote, ou bureaux à Paris 2e avec 2 jours de télétravail par semaine.\n\n• Avantages : 25 jours de congés + 8 jours supplémentaires (RCR), Mutuelle Generation, tickets restaurant Edenred+, pass Wellpass, forfait mobilité durable (Betterway), bureaux modernes.\n\n⚙️ Ton processus de recrutement\n• Test Assessfirst : Pour comprendre tes leviers de motivation.\n\n• Entretien RH (20 à 30 min) : Premier échange avec Marie, notre Responsable Expérience Collaborateurs, pour valider ton parcours.\n\n• Entretien métier (30 à 45 min) : Discussion technique sur ton expertise et ta vision du métier.\n\n• Cas pratique : Mise en situation réelle pour évaluer tes capacités d’analyse et de stratégie.\n\nRejoindre Ad’s up Consulting\nDans un écosystème digital en constant",
+    "description_excerpt": "Consultant.e Senior SEA\nFull remote ou Paris 2e avec télétravail | 42 - 47 K€ + Participation\n🌐 Contexte & Ambition\nAd’s up Consulting (Groupe EDG) poursuit sa croissance. Pour soutenir nos nouveaux projets entrants, nous intégrons un.e Consultant.e Senior SEA au sein de notre pôle Paid Media. Tu rejoins une organisation pensée pour…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ads-up.fr/jobs/8889611-consultant-e-senior-sea-full-remote-ou-paris-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/TH2yGq0HxeCbr0dN7Mjed9mAtOlF_0eOEDGNumxNqaM/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgwLzE1NzQ5My9lOGY0MWYzMC1iNDJkLTQ4MjUtOGE2YS1kYTRhN2I1YzBlZDMucG5n",
+    "benefits_preview": [
+      "Congés payés supplémentaires",
+      "Ouvert au télétravail total",
+      "Team building",
+      "Plan de développement professionnel"
+    ],
+    "benefits_count": 18,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4442901",
+    "title": "Consultant.e Senior SEA - Full remote ou Paris H/F",
+    "company": "Ad's up Consulting",
+    "company_slug": "ad-s-up",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": "42000–47000 EUR",
+    "experience_min_years": null,
+    "published_at": "2026-12-23T00:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/ad-s-up/jobs/consultant-e-senior-sea-full-remote-ou-paris-h-f_paris?o=AUC_jKwRbyJ",
+    "source": "wttj",
+    "stack": [
+      "Google Ads",
+      "Gemini",
+      "Claude"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Stratégies de vente",
+      "Search Engine Marketing",
+      "Communication"
+    ],
+    "description": "Consultant.e Senior SEA\nFull remote ou Paris 2e avec télétravail | 42 - 47 K€ + Participation\n🌐 Contexte & Ambition\nAd’s up Consulting (Groupe EDG) poursuit sa croissance. Pour soutenir nos nouveaux projets entrants, nous intégrons un.e Consultant.e Senior SEA au sein de notre pôle Paid Media. Tu rejoins une organisation pensée pour l’expertise : ici, on privilégie la qualité de l’accompagnement avec un portefeuille volontairement limité, et on compte sur ton expertise SEA pour tirer l’équipe vers le haut.\n💡 Pourquoi nous rejoindre ?\n• Une expertise SEA pointue : Tu pilotes des dispositifs search exigeants sur Google Ads et Microsoft Ads (Search, Shopping, Performance Max, YouTube), en lien avec les autres leviers Paid Media.\n\n• La culture de la donnée : Tu t’appuies sur des outils de pointe (GA4, Data Studio, GTM) pour piloter tes performances et valider tes choix stratégiques par la donnée.\n\n• L’innovation par l’IA : L’intelligence artificielle est au cœur de notre feuille de route technique. Tu es moteur dans le déploiement de ces solutions (Claude, Gemini…) sur tes comptes et auprès de l’équipe.\n\n• Un rôle de référent : Tu as la main sur des comptes à forts enjeux et tu partages ton expertise SEA avec les consultant.e.s de l’équipe.\n\n• Un cadre de travail flexible : Poste ouvert en full remote, ou basé dans nos bureaux de Paris 2e (rue du Louvre) avec du télétravail.\n\n🎯 Tes missions & Enjeux\nTon temps est réparti pour garantir une performance chirurgicale et un conseil à haute valeur ajoutée :\n• 35% Pilotage & Optimisation : Audit, setup et gestion de comptes SEA à forts budgets et à fort enjeu, avec un focus permanent sur la rentabilité (ROI, CPA, CA).\n\n• 30% Conseil Stratégique : Tu es le partenaire business de tes clients. Tu définis des stratégies d’acquisition search et full-funnel, tu portes les recommandations en comité et tu participes aux avant-ventes et au développement des comptes.\n\n• 15% Analyse & Reporting : Tu transformes les résultats en enseignements clairs via des dashboards Data Studio ou Artefacts Claude pour faciliter la prise de décision.\n\n• 10% Accompagnement de l’équipe : Relecture, partage de bonnes pratiques et appui des consultant.e.s plus juniors au quotidien.\n\n• 10% Veille & Innovation : Exploration des nouvelles fonctionnalités IA et automatisation pour maintenir l’avance technologique de tes comptes.\n\n👤 Ton profil\n• Expérience : 3 à 5 ans d’expérience en agence (ou expérience mixte agence/annonceur) sur des enjeux de performance, avec la gestion de comptes SEA à budgets significatifs.\n\n• Expertise technique : Maîtrise avancée de Google Ads et Microsoft Ads, compréhension fine du tracking, des modèles d’attribution et des flux (Merchant Center, Channable/Lengow).\n\n• Posture conseil : À l’aise face aux décideurs, tu sais défendre une stratégie, vulgariser des concepts complexes et faire grandir la relation client.\n\n• Appétence pour l’IA : Tu testes de nouvelles façons de travailler et tu as envie de les diffuser autour de toi.\n\n• Soft Skills : Esprit d’analyse, rigueur, envie de transmettre et capacité à porter tes convictions.\n\n💼 Ton Package & Ton cadre\n• Rémunération : 42 - 47 K€ (selon profil et expérience) + Prime de participation.\n\n• Flexibilité : Full remote, ou bureaux à Paris 2e avec 2 jours de télétravail par semaine.\n\n• Avantages : 25 jours de congés + 8 jours supplémentaires (RCR), Mutuelle Generation, tickets restaurant Edenred+, pass Wellpass, forfait mobilité durable (Betterway), bureaux modernes.\n\n⚙️ Ton processus de recrutement\n• Test Assessfirst : Pour comprendre tes leviers de motivation.\n\n• Entretien RH (20 à 30 min) : Premier échange avec Marie, notre Responsable Expérience Collaborateurs, pour valider ton parcours.\n\n• Entretien métier (30 à 45 min) : Discussion technique sur ton expertise et ta vision du métier.\n\n• Cas pratique : Mise en situation réelle pour évaluer tes capacités d’analyse et de stratégie.\n\nRejoindre Ad’s up Consulting\nDans un écosystème digital en constant",
+    "description_excerpt": "Consultant.e Senior SEA\nFull remote ou Paris 2e avec télétravail | 42 - 47 K€ + Participation\n🌐 Contexte & Ambition\nAd’s up Consulting (Groupe EDG) poursuit sa croissance. Pour soutenir nos nouveaux projets entrants, nous intégrons un.e Consultant.e Senior SEA au sein de notre pôle Paid Media. Tu rejoins une organisation pensée pour…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ads-up.fr/jobs/8889611-consultant-e-senior-sea-full-remote-ou-paris-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/TH2yGq0HxeCbr0dN7Mjed9mAtOlF_0eOEDGNumxNqaM/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgwLzE1NzQ5My9lOGY0MWYzMC1iNDJkLTQ4MjUtOGE2YS1kYTRhN2I1YzBlZDMucG5n",
+    "benefits_preview": [
+      "Congés payés supplémentaires",
+      "Ouvert au télétravail total",
+      "Team building",
+      "Plan de développement professionnel"
+    ],
+    "benefits_count": 18,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4405215",
+    "title": "Growth Marketer - SaaS B2B",
+    "company": "N2jsoft",
+    "company_slug": "n2jsoft-fr",
+    "city": "Lyon",
+    "cities": [
+      "Lyon"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": "70000–90000 EUR",
+    "experience_min_years": 2,
+    "published_at": "2026-12-22T22:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/n2jsoft-fr/jobs/growth-marketer-saas-b2b_lyon?o=N2JSO_ZWlzMxJ",
+    "source": "wttj",
+    "stack": [
+      "Zapier",
+      "Pipedrive",
+      "semrush",
+      "WordPress",
+      "Google Ads",
+      "Google Analytics",
+      "N8n",
+      "Claude",
+      "Lever",
+      "HubSpot",
+      "SQL",
+      "Linkedin Ads"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Aisance à l'oral",
+      "Stratégie marketing",
+      "Outils d'automatisation",
+      "Stratégies SEO/SEM"
+    ],
+    "description": "N2JSoft est une fintech B2B SaaS qui édite N2F, une solution de gestion des dépenses professionnelles : notes de frais, cartes de paiement et factures fournisseurs, sur le web et en app mobile. N2F compte 22 000 clients et plus d'1 million d'utilisateurs dans 98 pays. Nous sommes rentables et en croissance.\n\nTon rôle :\nFaire venir des entreprises intéressées jusqu'à nos commerciaux, et mesurer ce qui marche pour investir au bon endroit.\nTu travailles en binôme avec notre Growth Marketer France. Pas de répartition par canal : chaque projet est porté par celui des deux dont les forces collent le mieux, et vous avancez main dans la main.\nOn cherche un profil en T : une vraie expertise d'un côté, création de demande ou capture de demande et lead gen, et de bonnes bases de l'autre. \n\nCe que tu feras :\nConnaître nos acheteurs\n• Connaître nos acheteurs par cœur : qui sont les DAF et les équipes comptables, ce qui leur complique la clôture du mois, ce qui leur fait lever les yeux de leur écran.\n\n• Savoir à quoi sert chaque action : notoriété, lead, rendez-vous ou argument pour un commercial.\n\n• Challenger notre stratégie à partir de ce que tu vois marcher, ou pas, auprès de notre audience.\n\nCréer la demande\n• Faire grandir notre audience auprès des DAF et des responsables comptables : abonnés, engagement, inscrits aux webinars.\n\n• Imaginer des idées de campagne avec notre équipe Content.\n\n• Animer des webinars et des témoignages avec nos clients ou des intervenants extérieurs.\n\n• Construire notre stratégie de marketing d'influence.\n\n• Développer des partenariats avec des cabinets d'expertise comptable ou des DAF à temps partagé.\n\nCapter la demande\n• Piloter Google Ads, Microsoft Ads et LinkedIn Ads, et déplacer le budget selon le coût par SQL.\n\n• Travailler le SEO sur les requêtes d'achat (pages produit, comparatifs).\n\n• Améliorer nos landing pages avec nos outils internes, et tester de nouveaux canaux.\n\nTransformer l'intérêt en rendez-vous\n• Créer les contenus à télécharger, les formulaires et les séquences de nurturing dans HubSpot.\n\n• Améliorer la passation des leads à la Welcome Team et aux SDR.\n\nMesurer et automatiser\n• Tenir un backlog de tests et suivre le pipeline généré et le coût par SQL.\n\n• Construire des workflows IA qui transforment une idée en posts, annonces, emails, landing page ou campagne complète, avec un minimum de travail manuel.\n\nRequirements:\nCe qu'il te faut\n• 5 ans d'expérience en marketing B2B, growth ou acquisition, dans le SaaS B2B.\n\n• De l'aisance avec les chiffres : tu sais construire un funnel et repérer ce qui cloche dans un dashboard.\n\n• De l'IA et de l'automatisation déjà utilisées dans ton travail (Make, n8n, Clay, Zapier ou autre), pas seulement en formation.\n\n• Une pratique opérationnelle de HubSpot ou d'un CRM équivalent : tu exécutes toi-même dans les outils.\n\n• De la vitesse : tu livres vite, tu itères et tu tiens plusieurs chantiers en même temps.\n\n• Humilité : ton meilleur travail sortira souvent au nom de l'équipe, et chaque projet te fait progresser.\n\n• Un français écrit irréprochable et un anglais courant.\n\nC'est un plus si tu connais les acheteurs finance, si tu as déjà utilisé Semrush, Search Console et Google Analytics, ou si tu as travaillé avec des SDR sur l'outbound.\n\nCe que tu y gagnes :\nDe la responsabilité, pas que de l'exécution. À deux, vous fixez la stratégie, construisez le plan et portez le résultat. Personne ne vous enverra de brief.\nLes moyens de tester. Un vrai budget média et une stack moderne : HubSpot, Google Ads, Microsoft Ads, LinkedIn Ads, Google Analytics, WordPress, Pipedrive, N.Rich et Claude.\nUne équipe qui s'entraide, dans une entreprise rentable qui veut compter en Europe.\n\nProcessus de recrutement : \n• Entretien RH (30 min).\n\n• Entretien avec le VP Growth Marketing (45 min).\n\n• Étude de cas en live, en questions-réponses, sans préparation (1 h).\n\n• Rencontre avec ton futur binôme (30 min).\n\n• Dernier entretien avec notre CMO et notre CEO.\n\nTélétravail : notre s",
+    "description_excerpt": "N2JSoft est une fintech B2B SaaS qui édite N2F, une solution de gestion des dépenses professionnelles : notes de frais, cartes de paiement et factures fournisseurs, sur le web et en app mobile. N2F compte 22 000 clients et plus d'1 million d'utilisateurs dans 98 pays. Nous sommes rentables et en croissance.\n\nTon rôle :\nFaire venir des…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://n2jsoft.recruitee.com/o/growth-marketer-saas-b2b?source=wttj",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/0Db0KAVnmoISg0xIlfDDM92WC0RRtAbXINoYDQdkkr0/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83NTIxLzE2NzU3OC9lZjQ0MjUyNC0xZGQyLTQ2M2YtYjliNC0zNDkyOWRjMDg2MTkucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4405214",
+    "title": "Growth Marketer - SaaS B2B",
+    "company": "N2jsoft",
+    "company_slug": "n2jsoft-fr",
+    "city": "Lyon",
+    "cities": [
+      "Lyon"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": "70000–90000 EUR",
+    "experience_min_years": 2,
+    "published_at": "2026-12-22T22:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/n2jsoft-fr/jobs/growth-marketer-saas-b2b_lyon?o=N2JSO_ZWlzMxJ",
+    "source": "wttj",
+    "stack": [
+      "Zapier",
+      "Pipedrive",
+      "semrush",
+      "WordPress",
+      "Google Ads",
+      "Google Analytics",
+      "N8n",
+      "Claude",
+      "Lever",
+      "HubSpot",
+      "SQL",
+      "Linkedin Ads"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Aisance à l'oral",
+      "Stratégie marketing",
+      "Outils d'automatisation",
+      "Stratégies SEO/SEM"
+    ],
+    "description": "N2JSoft est une fintech B2B SaaS qui édite N2F, une solution de gestion des dépenses professionnelles : notes de frais, cartes de paiement et factures fournisseurs, sur le web et en app mobile. N2F compte 22 000 clients et plus d'1 million d'utilisateurs dans 98 pays. Nous sommes rentables et en croissance.\n\nTon rôle :\nFaire venir des entreprises intéressées jusqu'à nos commerciaux, et mesurer ce qui marche pour investir au bon endroit.\nTu travailles en binôme avec notre Growth Marketer France. Pas de répartition par canal : chaque projet est porté par celui des deux dont les forces collent le mieux, et vous avancez main dans la main.\nOn cherche un profil en T : une vraie expertise d'un côté, création de demande ou capture de demande et lead gen, et de bonnes bases de l'autre. \n\nCe que tu feras :\nConnaître nos acheteurs\n• Connaître nos acheteurs par cœur : qui sont les DAF et les équipes comptables, ce qui leur complique la clôture du mois, ce qui leur fait lever les yeux de leur écran.\n\n• Savoir à quoi sert chaque action : notoriété, lead, rendez-vous ou argument pour un commercial.\n\n• Challenger notre stratégie à partir de ce que tu vois marcher, ou pas, auprès de notre audience.\n\nCréer la demande\n• Faire grandir notre audience auprès des DAF et des responsables comptables : abonnés, engagement, inscrits aux webinars.\n\n• Imaginer des idées de campagne avec notre équipe Content.\n\n• Animer des webinars et des témoignages avec nos clients ou des intervenants extérieurs.\n\n• Construire notre stratégie de marketing d'influence.\n\n• Développer des partenariats avec des cabinets d'expertise comptable ou des DAF à temps partagé.\n\nCapter la demande\n• Piloter Google Ads, Microsoft Ads et LinkedIn Ads, et déplacer le budget selon le coût par SQL.\n\n• Travailler le SEO sur les requêtes d'achat (pages produit, comparatifs).\n\n• Améliorer nos landing pages avec nos outils internes, et tester de nouveaux canaux.\n\nTransformer l'intérêt en rendez-vous\n• Créer les contenus à télécharger, les formulaires et les séquences de nurturing dans HubSpot.\n\n• Améliorer la passation des leads à la Welcome Team et aux SDR.\n\nMesurer et automatiser\n• Tenir un backlog de tests et suivre le pipeline généré et le coût par SQL.\n\n• Construire des workflows IA qui transforment une idée en posts, annonces, emails, landing page ou campagne complète, avec un minimum de travail manuel.\n\nRequirements:\nCe qu'il te faut\n• 5 ans d'expérience en marketing B2B, growth ou acquisition, dans le SaaS B2B.\n\n• De l'aisance avec les chiffres : tu sais construire un funnel et repérer ce qui cloche dans un dashboard.\n\n• De l'IA et de l'automatisation déjà utilisées dans ton travail (Make, n8n, Clay, Zapier ou autre), pas seulement en formation.\n\n• Une pratique opérationnelle de HubSpot ou d'un CRM équivalent : tu exécutes toi-même dans les outils.\n\n• De la vitesse : tu livres vite, tu itères et tu tiens plusieurs chantiers en même temps.\n\n• Humilité : ton meilleur travail sortira souvent au nom de l'équipe, et chaque projet te fait progresser.\n\n• Un français écrit irréprochable et un anglais courant.\n\nC'est un plus si tu connais les acheteurs finance, si tu as déjà utilisé Semrush, Search Console et Google Analytics, ou si tu as travaillé avec des SDR sur l'outbound.\n\nCe que tu y gagnes :\nDe la responsabilité, pas que de l'exécution. À deux, vous fixez la stratégie, construisez le plan et portez le résultat. Personne ne vous enverra de brief.\nLes moyens de tester. Un vrai budget média et une stack moderne : HubSpot, Google Ads, Microsoft Ads, LinkedIn Ads, Google Analytics, WordPress, Pipedrive, N.Rich et Claude.\nUne équipe qui s'entraide, dans une entreprise rentable qui veut compter en Europe.\n\nProcessus de recrutement : \n• Entretien RH (30 min).\n\n• Entretien avec le VP Growth Marketing (45 min).\n\n• Étude de cas en live, en questions-réponses, sans préparation (1 h).\n\n• Rencontre avec ton futur binôme (30 min).\n\n• Dernier entretien avec notre CMO et notre CEO.\n\nTélétravail : notre s",
+    "description_excerpt": "N2JSoft est une fintech B2B SaaS qui édite N2F, une solution de gestion des dépenses professionnelles : notes de frais, cartes de paiement et factures fournisseurs, sur le web et en app mobile. N2F compte 22 000 clients et plus d'1 million d'utilisateurs dans 98 pays. Nous sommes rentables et en croissance.\n\nTon rôle :\nFaire venir des…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://n2jsoft.recruitee.com/o/growth-marketer-saas-b2b?source=wttj",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/0Db0KAVnmoISg0xIlfDDM92WC0RRtAbXINoYDQdkkr0/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83NTIxLzE2NzU3OC9lZjQ0MjUyNC0xZGQyLTQ2M2YtYjliNC0zNDkyOWRjMDg2MTkucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4442142",
+    "title": "Ingénieur(e) R&D Vision",
+    "company": "Wemap",
+    "company_slug": "wemap",
+    "city": "Montpellier",
+    "cities": [
+      "Montpellier"
+    ],
+    "department": "Hérault",
+    "region": "Occitanie",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-22T11:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/wemap/jobs/ingenieur-r-d-vision-industrialisation_montpellier?o=WEMAP_6DOONk9",
+    "source": "wttj",
+    "stack": [
+      "Terraform",
+      "Django",
+      "AWS",
+      "Docker",
+      "Python"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Gestion des données",
+      "Gestion des performances"
+    ],
+    "description": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap Vision transforme une simple captation vidéo 360° en une carte exploitable : reconstruction 3D, géoréférencement, puis des services qui s’appuient sur cette carte, comme la visionneuse 360°, la recherche d’objets dans les images ou le positionnement visuel (VPS), déployé dans plus de 40 gares SNCF. Wemap Vision est utilisé notamment par la SNCF, ADP, Vinci Airports, Unibail-Rodamco-Westfield, la RATP, la SNCB et les Galeries Lafayette.\nPour accompagner le passage à l’échelle de ces déploiements, l’équipe R&D recrute un(e) ingénieur(e) chargé(e) d’industrialiser ses algorithmes de vision : les faire passer du laboratoire à des services fiables, mesurés et performants, qui tournent sur des centaines de lieux.\nMission\nAu sein de l’équipe R&D, vous êtes responsable de la chaîne de traitement Wemap Vision en production, de la vidéo captée sur le terrain jusqu’aux services livrés aux clients. Vous travaillez avec les chercheurs, qui conçoivent les algorithmes, et avec l’équipe back-end, qui opère la plateforme. Vos missions :\n• Opérer la chaîne de traitement. Suivre les traitements, diagnostiquer les cas difficiles et faire remonter aux chercheurs ce qui doit évoluer dans les algorithmes.\n\n• Mettre les algorithmes en production. Avec les chercheurs, transformer un algorithme validé en un traitement fiable : packaging, tests, déploiement, suivi.\n\n• Mesurer la qualité. Bancs d’évaluation automatisés et métriques suivies dans le temps, pour savoir à chaque version ce qui progresse et ce qui régresse.\n\n• Optimiser les performances. Temps de calcul, utilisation des GPU, coût des traitements.\n\n• Fiabiliser les données. Traçabilité et reproductibilité des traitements, gestion du cycle de vie des données.\n\n• Outiller l’équipe. Gabarits de traitements, outils et documentation qui permettent aux chercheurs de mettre eux-mêmes leurs algorithmes en production.\n\nEnvironnement technique\nPython et Django ; traitements par lots sur AWS (CPU et GPU), stockage S3, infrastructure décrite en code avec Terraform, conteneurs Docker. Briques de vision : structure from motion et SLAM, apprentissage profond (détection, segmentation, profondeur), positionnement visuel.\nLocalisation\nLe poste est basé de préférence à Montpellier, où se trouve notre siège, ou à Grenoble, où travaille déjà une partie de l’équipe R&D. Paris et Toulouse sont aussi envisageables. Le télétravail complet ailleurs en France reste possible et se discute.",
+    "description_excerpt": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap…",
+    "profile_excerpt": "• Ingénieur(e) ou docteur(e) en vision par ordinateur, en photogrammétrie ou en informatique, vous avez déjà mis en production et fait vivre une chaîne de traitement d’images ou de vidéos.\n\n• Vous êtes autonome sur des traitements en production : orchestration, conteneurs,…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/5QH_cpw8a1oorSmgnyP66pLYu-qpeaYXmk5LLwX-8Wg/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MTgxLzE2NDU0NS8yMjE4Y2M4OC1jZmEzLTQ5NDEtOTNjMi04ZTU3ZjJjYzZlMzQuanBn",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4442141",
+    "title": "Ingénieur(e) R&D Vision",
+    "company": "Wemap",
+    "company_slug": "wemap",
+    "city": "Montpellier",
+    "cities": [
+      "Montpellier"
+    ],
+    "department": "Hérault",
+    "region": "Occitanie",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-22T11:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/wemap/jobs/ingenieur-r-d-vision-industrialisation_montpellier?o=WEMAP_6DOONk9",
+    "source": "wttj",
+    "stack": [
+      "Terraform",
+      "Django",
+      "AWS",
+      "Docker",
+      "Python"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Gestion des données",
+      "Gestion des performances"
+    ],
+    "description": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap Vision transforme une simple captation vidéo 360° en une carte exploitable : reconstruction 3D, géoréférencement, puis des services qui s’appuient sur cette carte, comme la visionneuse 360°, la recherche d’objets dans les images ou le positionnement visuel (VPS), déployé dans plus de 40 gares SNCF. Wemap Vision est utilisé notamment par la SNCF, ADP, Vinci Airports, Unibail-Rodamco-Westfield, la RATP, la SNCB et les Galeries Lafayette.\nPour accompagner le passage à l’échelle de ces déploiements, l’équipe R&D recrute un(e) ingénieur(e) chargé(e) d’industrialiser ses algorithmes de vision : les faire passer du laboratoire à des services fiables, mesurés et performants, qui tournent sur des centaines de lieux.\nMission\nAu sein de l’équipe R&D, vous êtes responsable de la chaîne de traitement Wemap Vision en production, de la vidéo captée sur le terrain jusqu’aux services livrés aux clients. Vous travaillez avec les chercheurs, qui conçoivent les algorithmes, et avec l’équipe back-end, qui opère la plateforme. Vos missions :\n• Opérer la chaîne de traitement. Suivre les traitements, diagnostiquer les cas difficiles et faire remonter aux chercheurs ce qui doit évoluer dans les algorithmes.\n\n• Mettre les algorithmes en production. Avec les chercheurs, transformer un algorithme validé en un traitement fiable : packaging, tests, déploiement, suivi.\n\n• Mesurer la qualité. Bancs d’évaluation automatisés et métriques suivies dans le temps, pour savoir à chaque version ce qui progresse et ce qui régresse.\n\n• Optimiser les performances. Temps de calcul, utilisation des GPU, coût des traitements.\n\n• Fiabiliser les données. Traçabilité et reproductibilité des traitements, gestion du cycle de vie des données.\n\n• Outiller l’équipe. Gabarits de traitements, outils et documentation qui permettent aux chercheurs de mettre eux-mêmes leurs algorithmes en production.\n\nEnvironnement technique\nPython et Django ; traitements par lots sur AWS (CPU et GPU), stockage S3, infrastructure décrite en code avec Terraform, conteneurs Docker. Briques de vision : structure from motion et SLAM, apprentissage profond (détection, segmentation, profondeur), positionnement visuel.\nLocalisation\nLe poste est basé de préférence à Montpellier, où se trouve notre siège, ou à Grenoble, où travaille déjà une partie de l’équipe R&D. Paris et Toulouse sont aussi envisageables. Le télétravail complet ailleurs en France reste possible et se discute.",
+    "description_excerpt": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap…",
+    "profile_excerpt": "• Ingénieur(e) ou docteur(e) en vision par ordinateur, en photogrammétrie ou en informatique, vous avez déjà mis en production et fait vivre une chaîne de traitement d’images ou de vidéos.\n\n• Vous êtes autonome sur des traitements en production : orchestration, conteneurs,…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/5QH_cpw8a1oorSmgnyP66pLYu-qpeaYXmk5LLwX-8Wg/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MTgxLzE2NDU0NS8yMjE4Y2M4OC1jZmEzLTQ5NDEtOTNjMi04ZTU3ZjJjYzZlMzQuanBn",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
+  },
+  {
+    "id": "wttj:4442140",
+    "title": "Ingénieur(e) R&D Vision",
+    "company": "Wemap",
+    "company_slug": "wemap",
+    "city": "Montpellier",
+    "cities": [
+      "Montpellier"
+    ],
+    "department": "Hérault",
+    "region": "Occitanie",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2026-12-22T11:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/wemap/jobs/ingenieur-r-d-vision-industrialisation_montpellier?o=WEMAP_6DOONk9",
+    "source": "wttj",
+    "stack": [
+      "Terraform",
+      "Django",
+      "AWS",
+      "Docker",
+      "Python"
+    ],
+    "soft_skills": [
+      "Travail d'équipe",
+      "Gestion des données",
+      "Gestion des performances"
+    ],
+    "description": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap Vision transforme une simple captation vidéo 360° en une carte exploitable : reconstruction 3D, géoréférencement, puis des services qui s’appuient sur cette carte, comme la visionneuse 360°, la recherche d’objets dans les images ou le positionnement visuel (VPS), déployé dans plus de 40 gares SNCF. Wemap Vision est utilisé notamment par la SNCF, ADP, Vinci Airports, Unibail-Rodamco-Westfield, la RATP, la SNCB et les Galeries Lafayette.\nPour accompagner le passage à l’échelle de ces déploiements, l’équipe R&D recrute un(e) ingénieur(e) chargé(e) d’industrialiser ses algorithmes de vision : les faire passer du laboratoire à des services fiables, mesurés et performants, qui tournent sur des centaines de lieux.\nMission\nAu sein de l’équipe R&D, vous êtes responsable de la chaîne de traitement Wemap Vision en production, de la vidéo captée sur le terrain jusqu’aux services livrés aux clients. Vous travaillez avec les chercheurs, qui conçoivent les algorithmes, et avec l’équipe back-end, qui opère la plateforme. Vos missions :\n• Opérer la chaîne de traitement. Suivre les traitements, diagnostiquer les cas difficiles et faire remonter aux chercheurs ce qui doit évoluer dans les algorithmes.\n\n• Mettre les algorithmes en production. Avec les chercheurs, transformer un algorithme validé en un traitement fiable : packaging, tests, déploiement, suivi.\n\n• Mesurer la qualité. Bancs d’évaluation automatisés et métriques suivies dans le temps, pour savoir à chaque version ce qui progresse et ce qui régresse.\n\n• Optimiser les performances. Temps de calcul, utilisation des GPU, coût des traitements.\n\n• Fiabiliser les données. Traçabilité et reproductibilité des traitements, gestion du cycle de vie des données.\n\n• Outiller l’équipe. Gabarits de traitements, outils et documentation qui permettent aux chercheurs de mettre eux-mêmes leurs algorithmes en production.\n\nEnvironnement technique\nPython et Django ; traitements par lots sur AWS (CPU et GPU), stockage S3, infrastructure décrite en code avec Terraform, conteneurs Docker. Briques de vision : structure from motion et SLAM, apprentissage profond (détection, segmentation, profondeur), positionnement visuel.\nLocalisation\nLe poste est basé de préférence à Montpellier, où se trouve notre siège, ou à Grenoble, où travaille déjà une partie de l’équipe R&D. Paris et Toulouse sont aussi envisageables. Le télétravail complet ailleurs en France reste possible et se discute.",
+    "description_excerpt": "Wemap est une scale-up française fondée en 2015, qui met le spatial computing au service de l’expérience utilisateur : cartes et plans interactifs, localisation en intérieur, réalité augmentée, visites 360°. Wemap compte plus de 200 clients et traite 500 millions de requêtes par mois, avec des bureaux à Paris et à Montpellier.\nWemap…",
+    "profile_excerpt": "• Ingénieur(e) ou docteur(e) en vision par ordinateur, en photogrammétrie ou en informatique, vous avez déjà mis en production et fait vivre une chaîne de traitement d’images ou de vidéos.\n\n• Vous êtes autonome sur des traitements en production : orchestration, conteneurs,…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/5QH_cpw8a1oorSmgnyP66pLYu-qpeaYXmk5LLwX-8Wg/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82MTgxLzE2NDU0NS8yMjE4Y2M4OC1jZmEzLTQ5NDEtOTNjMi04ZTU3ZjJjYzZlMzQuanBn",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3442533",
@@ -430,7 +703,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4440999",
@@ -484,7 +757,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4440953",
@@ -536,7 +809,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4440952",
@@ -588,7 +861,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4440951",
@@ -640,7 +913,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4255388",
@@ -695,7 +968,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4255387",
@@ -750,7 +1023,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4255386",
@@ -805,7 +1078,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -858,7 +1131,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-21T21:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4228991",
@@ -907,7 +1180,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4228990",
@@ -956,7 +1229,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4117102",
@@ -1006,7 +1279,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4117101",
@@ -1056,7 +1329,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4117100",
@@ -1106,7 +1379,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4438686",
@@ -1155,7 +1428,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437568",
@@ -1203,7 +1476,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437567",
@@ -1251,7 +1524,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437566",
@@ -1299,7 +1572,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437565",
@@ -1347,7 +1620,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437564",
@@ -1395,7 +1668,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437563",
@@ -1440,7 +1713,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437562",
@@ -1485,7 +1758,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437561",
@@ -1530,7 +1803,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437560",
@@ -1575,7 +1848,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437559",
@@ -1620,7 +1893,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -1676,7 +1949,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437181",
@@ -1723,7 +1996,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4437180",
@@ -1770,7 +2043,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -1823,7 +2096,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4255301",
@@ -1872,7 +2145,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-07T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4436696",
@@ -1920,7 +2193,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4436254",
@@ -1956,7 +2229,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4436253",
@@ -1992,7 +2265,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4435735",
@@ -2038,7 +2311,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4435600",
@@ -2082,7 +2355,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4337860",
@@ -2127,7 +2400,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4337859",
@@ -2172,7 +2445,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4337858",
@@ -2217,7 +2490,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4337857",
@@ -2262,7 +2535,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4337856",
@@ -2307,7 +2580,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3973553",
@@ -2347,7 +2620,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3981027",
@@ -2390,7 +2663,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3980939",
@@ -2432,7 +2705,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4432138",
@@ -2479,7 +2752,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4432137",
@@ -2526,7 +2799,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4432059",
@@ -2584,7 +2857,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4432058",
@@ -2642,7 +2915,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4432057",
@@ -2700,7 +2973,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4226553",
@@ -2749,7 +3022,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:4226552",
@@ -2798,7 +3071,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:10+00:00"
   },
   {
     "id": "wttj:3675172",
@@ -2844,7 +3117,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3675171",
@@ -2890,7 +3163,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4431370",
@@ -2940,7 +3213,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4431369",
@@ -2990,7 +3263,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4431368",
@@ -3040,7 +3313,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4431367",
@@ -3090,7 +3363,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4431366",
@@ -3140,7 +3413,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4431365",
@@ -3190,7 +3463,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430843",
@@ -3253,7 +3526,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430842",
@@ -3316,7 +3589,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430841",
@@ -3379,7 +3652,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430840",
@@ -3442,7 +3715,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430839",
@@ -3505,7 +3778,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430833",
@@ -3560,7 +3833,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430832",
@@ -3615,7 +3888,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430831",
@@ -3670,7 +3943,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430830",
@@ -3725,7 +3998,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4430829",
@@ -3780,7 +4053,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4377516",
@@ -3828,7 +4101,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4377515",
@@ -3876,7 +4149,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4377514",
@@ -3924,7 +4197,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4323455",
@@ -3975,7 +4248,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4318449",
@@ -4025,7 +4298,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4318448",
@@ -4075,7 +4348,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4318447",
@@ -4125,7 +4398,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4427150",
@@ -4174,7 +4447,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4427149",
@@ -4223,7 +4496,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4427148",
@@ -4272,7 +4545,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4427147",
@@ -4321,7 +4594,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4427146",
@@ -4370,7 +4643,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426610",
@@ -4417,7 +4690,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426609",
@@ -4464,7 +4737,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4317266",
@@ -4515,7 +4788,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4317265",
@@ -4566,7 +4839,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4317264",
@@ -4617,7 +4890,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4317263",
@@ -4668,7 +4941,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4317262",
@@ -4719,7 +4992,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4317261",
@@ -4770,7 +5043,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426448",
@@ -4806,7 +5079,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426447",
@@ -4842,7 +5115,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426446",
@@ -4878,7 +5151,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426439",
@@ -4914,7 +5187,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426438",
@@ -4950,7 +5223,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4426437",
@@ -4986,7 +5259,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425951",
@@ -5037,7 +5310,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425950",
@@ -5088,7 +5361,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425949",
@@ -5139,7 +5412,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425948",
@@ -5190,7 +5463,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425947",
@@ -5241,7 +5514,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425760",
@@ -5288,7 +5561,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4425759",
@@ -5335,7 +5608,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322353",
@@ -5378,7 +5651,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322352",
@@ -5421,7 +5694,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322351",
@@ -5464,7 +5737,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4293992",
@@ -5514,7 +5787,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4293991",
@@ -5564,7 +5837,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4319517",
@@ -5613,7 +5886,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4319516",
@@ -5662,7 +5935,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4319515",
@@ -5711,7 +5984,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370728",
@@ -5758,7 +6031,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370727",
@@ -5805,7 +6078,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370726",
@@ -5852,7 +6125,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370725",
@@ -5899,7 +6172,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370724",
@@ -5946,7 +6219,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322287",
@@ -5994,7 +6267,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322286",
@@ -6042,7 +6315,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322285",
@@ -6090,7 +6363,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322284",
@@ -6138,7 +6411,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4322283",
@@ -6186,7 +6459,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4422939",
@@ -6235,7 +6508,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4422938",
@@ -6284,7 +6557,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4421437",
@@ -6326,7 +6599,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4219101",
@@ -6430,7 +6703,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4207050",
@@ -6492,7 +6765,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3560356",
@@ -6537,7 +6810,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3560355",
@@ -6582,7 +6855,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3560354",
@@ -6627,7 +6900,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4416958",
@@ -6676,7 +6949,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4416079",
@@ -6725,7 +6998,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4416078",
@@ -6774,7 +7047,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4414742",
@@ -6814,7 +7087,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4412910",
@@ -6865,7 +7138,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4303661",
@@ -6922,7 +7195,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4303660",
@@ -6979,7 +7252,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4304429",
@@ -7088,55 +7361,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
-  },
-  {
-    "id": "wttj:4411518",
-    "title": "Directeur Projet / Prod (Agence & Conseil) – Customer Success Manager",
-    "company": "Furious Squad",
-    "company_slug": "furious-squad",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 5,
-    "published_at": "2026-12-02T13:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/furious-squad/jobs/directeur-projet-prod-agence-conseil-customer-success-manager_FS_rjm1WDZ?o=FS_rjm1WDZ",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [
-      "Gestion de projets",
-      "Communication",
-      "Efficacité opérationnelle",
-      "Aptitude à résoudre les problèmes"
-    ],
-    "description": "Et si ton expérience en agence ou en cabinet de conseil devenait ton meilleur atout pour la suite de ta carrière ?\nEt si ton expertise du pilotage d’une agence ou d’un cabinet de conseil devenait ton meilleur atout pour la suite de ta carrière ?\nTu es directeur d’agence, directeur conseil, directeur de clientèle, directeur de production, responsable des opérations ou manager au sein d’un cabinet de conseil ?\nAu-delà de la gestion des projets et de la relation client, tu connais les problématiques auxquelles sont confrontés les dirigeants de sociétés de services : croissance, rentabilité, staffing, prévisions de chiffre d’affaires, dimensionnement des équipes et optimisation des ressources.\nTu as déjà participé à des décisions opérationnelles et économiques structurantes et tu souhaites aujourd’hui mettre cette expertise au service d’autres entreprises ?\nChez Furious, nous te proposons de passer de l’autre côté de la table.\nFurious est un Team Operating System qui aide les agences, cabinets de conseil, ESN et sociétés de services à mieux piloter leur activité, améliorer leur rentabilité et gagner en efficacité.\nPour accompagner notre croissance et notre développement international, nous recherchons un profil expérimenté, bilingue espagnol, pour rejoindre notre équipe Customer Success.\nTon rôle : devenir un véritable partenaire de la performance de tes clients.\nUn jour, tu accompagnes une agence dans la refonte de ses processus de gestion de projet. Le lendemain, tu échanges avec la direction d’un cabinet de conseil sur ses enjeux de staffing et de rentabilité, tu identifies des pistes d’optimisation chez un client ou tu animes un atelier.\nChacun de nos clients a ses particularités, ses enjeux et ses ambitions. C’est cette diversité qui fait la richesse du métier.\nTes missions\nConseiller les dirigeants dans le pilotage de leur entreprise\n• Comprendre le modèle économique, l’organisation et les ambitions de croissance de tes clients.\n\n• Accompagner les dirigeants dans l’analyse de leur performance : chiffre d’affaires, marges, rentabilité, staffing et prévisions d’activité.\n\n• Identifier les dysfonctionnements opérationnels et économiques et recommander des actions concrètes.\n\n• Challenger les méthodes de pilotage et aider les dirigeants à prendre des décisions éclairées grâce à leurs données.\n\n• Transformer ton expertise métier en bonnes pratiques directement applicables dans Furious.\n\nAccompagner la transformation de nos clients\n• Comprendre leur organisation, leurs enjeux économiques et leurs méthodes de travail.\n\n• Piloter le déploiement de Furious, du cadrage initial à la mise en production.\n\n• Challenger les processus existants, recommander les bonnes pratiques et accompagner les équipes vers l’autonomie.\n\nConstruire une relation durable avec tes clients\n• Devenir un interlocuteur de confiance auprès des dirigeants et des équipes opérationnelles.\n\n• Identifier de nouveaux leviers de performance et aider tes clients à exploiter tout le potentiel de Furious.\n\n• Piloter ton portefeuille grâce à la donnée, anticiper les difficultés et contribuer à la fidélisation et au développement de nos clients.\n\nParticiper à la transformation de notre métier par l’IA\n• Utiliser l’intelligence artificielle pour analyser les données, préparer tes recommandations et automatiser les tâches répétitives.\n\n• Accompagner tes clients dans l’adoption de nouveaux usages liés à l’IA.\n\n• Contribuer à l’évolution de Furious et de nos méthodes d’accompagnement, en collaboration avec les équipes Produit, Sales et Support.\n\nPourquoi nous rejoindre ?\n• Capitaliser sur ton expertise métier sans repartir de zéro.\n\n• Découvrir une grande diversité d’entreprises, d’organisations et de problématiques business.\n\n• Évoluer vers un métier qui combine conseil, relation humaine, analyse et technologie.\n\n• Participer concrètement à la transformation des entreprises par l’intelligence artificielle.\n\n• Prendre part à la croissance internationale d’un éditeur de logiciels",
-    "description_excerpt": "Et si ton expérience en agence ou en cabinet de conseil devenait ton meilleur atout pour la suite de ta carrière ?\nEt si ton expertise du pilotage d’une agence ou d’un cabinet de conseil devenait ton meilleur atout pour la suite de ta carrière ?\nTu es directeur d’agence, directeur conseil, directeur de clientèle, directeur de production,…",
-    "profile_excerpt": "Nous recherchons une expertise métier, une personnalité et une envie d’évoluer. Pas nécessairement un Customer Success Manager.\nLes indispensables\n• Tu disposes d’une expérience confirmée au sein d’une agence de communication, d’une agence digitale, d’un cabinet de conseil ou…",
-    "experience": "5–7 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/VrRzW-N1BDuhoNU9LHd1wvvtv8pxLhQ1tFcnpIqx5Bk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8zODIzLzE2ODYyNC9hZTFmNmZmOC0wY2UwLTQwZGUtOGJiZi0yN2JkODZmZDZiYWIucG5n",
-    "benefits_preview": [
-      "Télétravail de n’importe où",
-      "Ouvert au télétravail total",
-      "Plan de développement professionnel",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Prime de cooptation",
-      "RTT / Jour de repos"
-    ],
-    "benefits_count": 6,
-    "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4303880",
@@ -7188,7 +7413,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4302366",
@@ -7245,7 +7470,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -7298,7 +7523,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3460868",
@@ -7344,7 +7569,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3460867",
@@ -7390,7 +7615,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3460866",
@@ -7436,7 +7661,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4409810",
@@ -7477,7 +7702,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370740",
@@ -7524,7 +7749,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370739",
@@ -7571,7 +7796,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370738",
@@ -7618,7 +7843,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370737",
@@ -7665,7 +7890,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370736",
@@ -7712,7 +7937,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:2612768",
@@ -7763,7 +7988,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:2612767",
@@ -7814,7 +8039,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:2612766",
@@ -7865,7 +8090,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:2612765",
@@ -7916,7 +8141,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4316022",
@@ -8048,7 +8273,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:2921987",
@@ -8114,7 +8339,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4186102",
@@ -8164,7 +8389,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4186101",
@@ -8214,7 +8439,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:45+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4186100",
@@ -8264,7 +8489,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4186099",
@@ -8314,7 +8539,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4186098",
@@ -8364,7 +8589,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4186097",
@@ -8414,7 +8639,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4073284",
@@ -8472,7 +8697,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4073283",
@@ -8530,7 +8755,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4073282",
@@ -8588,7 +8813,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4073281",
@@ -8646,7 +8871,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4073280",
@@ -8704,7 +8929,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4403154",
@@ -8754,7 +8979,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4403025",
@@ -8805,7 +9030,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4166461",
@@ -8868,7 +9093,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4166460",
@@ -8931,7 +9156,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4166459",
@@ -8994,7 +9219,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4166458",
@@ -9057,7 +9282,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4166457",
@@ -9120,7 +9345,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4166456",
@@ -9183,7 +9408,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3268652",
@@ -9229,7 +9454,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3268651",
@@ -9275,7 +9500,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3268650",
@@ -9321,7 +9546,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4296899",
@@ -9360,7 +9585,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4400746",
@@ -9414,7 +9639,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4399058",
@@ -9467,7 +9692,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4399057",
@@ -9520,7 +9745,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4398653",
@@ -9580,7 +9805,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4398652",
@@ -9640,7 +9865,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4398651",
@@ -9700,7 +9925,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4398650",
@@ -9760,7 +9985,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4179046",
@@ -9804,7 +10029,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4179045",
@@ -9848,7 +10073,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4179044",
@@ -9892,7 +10117,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4396522",
@@ -9941,7 +10166,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -9987,7 +10212,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -10033,7 +10258,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4319514",
@@ -10080,7 +10305,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4319513",
@@ -10127,7 +10352,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4319512",
@@ -10174,7 +10399,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4280490",
@@ -10227,7 +10452,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4280489",
@@ -10280,7 +10505,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4288809",
@@ -10338,7 +10563,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3039617",
@@ -10390,7 +10615,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3039616",
@@ -10442,7 +10667,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3039615",
@@ -10494,7 +10719,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3039614",
@@ -10546,7 +10771,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3039613",
@@ -10598,7 +10823,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3039612",
@@ -10650,7 +10875,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4179201",
@@ -10701,7 +10926,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4391100",
@@ -10747,7 +10972,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4390898",
@@ -10846,7 +11071,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4386215",
@@ -10937,7 +11162,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4385277",
@@ -10986,7 +11211,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4385276",
@@ -11035,7 +11260,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4385275",
@@ -11084,7 +11309,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4384769",
@@ -11129,7 +11354,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4384768",
@@ -11174,7 +11399,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4384767",
@@ -11219,7 +11444,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:495541",
@@ -11270,7 +11495,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:495540",
@@ -11321,7 +11546,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4169849",
@@ -11368,7 +11593,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4169848",
@@ -11415,7 +11640,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -11459,7 +11684,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4379399",
@@ -11512,7 +11737,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4379398",
@@ -11565,7 +11790,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4379397",
@@ -11615,7 +11840,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4379396",
@@ -11665,7 +11890,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3905049",
@@ -11706,7 +11931,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3905048",
@@ -11747,7 +11972,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3905047",
@@ -11788,7 +12013,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4378958",
@@ -11837,7 +12062,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4378957",
@@ -11886,7 +12111,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043162",
@@ -11937,7 +12162,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043161",
@@ -11988,7 +12213,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043160",
@@ -12039,7 +12264,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043159",
@@ -12090,7 +12315,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043158",
@@ -12141,7 +12366,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:1143849",
@@ -12188,7 +12413,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4378330",
@@ -12238,7 +12463,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266831",
@@ -12289,7 +12514,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266830",
@@ -12340,7 +12565,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266829",
@@ -12391,7 +12616,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266828",
@@ -12442,7 +12667,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266827",
@@ -12493,7 +12718,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266813",
@@ -12546,7 +12771,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266812",
@@ -12599,7 +12824,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266811",
@@ -12652,7 +12877,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266810",
@@ -12705,7 +12930,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4266809",
@@ -12758,7 +12983,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043321",
@@ -12818,7 +13043,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043320",
@@ -12878,7 +13103,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043319",
@@ -12938,7 +13163,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043318",
@@ -12998,7 +13223,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4043317",
@@ -13058,7 +13283,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4375879",
@@ -13117,7 +13342,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4375878",
@@ -13176,7 +13401,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4375877",
@@ -13235,7 +13460,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4375876",
@@ -13294,7 +13519,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3436463",
@@ -13342,7 +13567,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3436462",
@@ -13390,7 +13615,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3268631",
@@ -13437,7 +13662,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3268630",
@@ -13484,7 +13709,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:3268629",
@@ -13531,7 +13756,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4371264",
@@ -13580,7 +13805,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4371263",
@@ -13629,7 +13854,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370016",
@@ -13685,7 +13910,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:11+00:00"
   },
   {
     "id": "wttj:4370015",
@@ -13741,7 +13966,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4370014",
@@ -13797,7 +14022,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4370013",
@@ -13853,7 +14078,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4370012",
@@ -13909,7 +14134,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4370011",
@@ -13965,7 +14190,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4257387",
@@ -14017,7 +14242,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4257386",
@@ -14069,7 +14294,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4364248",
@@ -14114,7 +14339,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4364247",
@@ -14163,7 +14388,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4364246",
@@ -14212,7 +14437,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4364032",
@@ -14274,7 +14499,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4363744",
@@ -14320,7 +14545,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4363743",
@@ -14366,7 +14591,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4246562",
@@ -14421,7 +14646,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4246561",
@@ -14476,7 +14701,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4246560",
@@ -14531,7 +14756,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3067550",
@@ -14570,7 +14795,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3067549",
@@ -14609,7 +14834,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3067548",
@@ -14648,7 +14873,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3067547",
@@ -14687,7 +14912,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3067546",
@@ -14726,7 +14951,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3067545",
@@ -14765,7 +14990,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3588428",
@@ -14811,7 +15036,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3588427",
@@ -14857,7 +15082,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3588426",
@@ -14903,7 +15128,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3882426",
@@ -14950,7 +15175,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4352486",
@@ -15025,7 +15250,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4342537",
@@ -15079,7 +15304,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4342536",
@@ -15133,7 +15358,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4350141",
@@ -15178,7 +15403,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4350140",
@@ -15223,7 +15448,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4350139",
@@ -15268,7 +15493,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4350138",
@@ -15314,7 +15539,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4350137",
@@ -15360,7 +15585,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4350136",
@@ -15406,7 +15631,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4347391",
@@ -15454,7 +15679,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4347390",
@@ -15502,7 +15727,7 @@
     ],
     "benefits_count": 17,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4347148",
@@ -15561,7 +15786,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4347147",
@@ -15620,7 +15845,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4331105",
@@ -15666,7 +15891,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4331104",
@@ -15727,7 +15952,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4331099",
@@ -15773,7 +15998,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4029006",
@@ -15818,7 +16043,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4028989",
@@ -15861,7 +16086,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4029004",
@@ -15904,7 +16129,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4249842",
@@ -15943,7 +16168,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4249841",
@@ -15982,7 +16207,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4249840",
@@ -16021,7 +16246,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4249839",
@@ -16060,7 +16285,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4249838",
@@ -16099,7 +16324,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:4249837",
@@ -16138,7 +16363,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   },
   {
     "id": "wttj:3800828",
@@ -16191,6 +16416,6 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-22T12:44:46+00:00"
+    "enriched_at": "2026-12-23T12:22:12+00:00"
   }
 ]
