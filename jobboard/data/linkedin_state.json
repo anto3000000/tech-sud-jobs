@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-23",
+  "last_generated_date": "2026-12-24",
   "bucket_last_used": {
     "eng-13": "2026-12-21",
     "eng-06": "2026-12-20",
@@ -14,17 +14,12 @@
     "product-13": "2026-12-13",
     "tech-adjacent-13": "2026-12-16",
     "tech-adjacent-06": "2026-12-17",
-    "product-paca": "2026-11-29",
+    "product-paca": "2026-12-24",
     "tech-adjacent-paca": "2026-12-02",
     "tech-adjacent-83": "2026-12-03",
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "naval-group-fr-developpeur-logiciel-digital-academie-h-f-9db7e0": "2026-12-09",
-    "cs-ingenieur-e-developpement-logiciel-cpp-defense-securite-toulon-f57227": "2026-12-09",
-    "naval-group-fr-concepteur-developpeur-logiciel-java-h-f-75814d": "2026-12-09",
-    "thales-ingenieur-developpeur-java-h-f-d76b17": "2026-12-09",
-    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-09",
     "capgemini-business-analyst-aeronautique-stage-7fe72c": "2026-12-10",
     "capgemini-data-product-owner-business-data-analyst-132789": "2026-12-10",
     "cma-cgm-dts-data-manager-52a434": "2026-12-10",
@@ -98,7 +93,12 @@
     "naval-group-fr-concepteur-logiciel-embarque-ssi-h-f-9dbf13": "2026-12-23",
     "naval-group-fr-ingenieur-integration-logiciel-embarque-sirehna-f-h-a3d04a": "2026-12-23",
     "b-hive-ingenieur-developpement-logiciel-embarque-fpga-6850c2": "2026-12-23",
-    "sopra-steria-developpeur-se-logiciel-embarque-cpp-aeroline-toulon-841d76": "2026-12-23"
+    "sopra-steria-developpeur-se-logiciel-embarque-cpp-aeroline-toulon-841d76": "2026-12-23",
+    "nexton-product-owner-h-f-50a143": "2026-12-24",
+    "thales-senior-soc-design-leader-f-h-a6eafe": "2026-12-24",
+    "the-adecco-group-product-owner-h-f-ac7501": "2026-12-24",
+    "aon-france-product-owner-en-assurance-sante-et-prevoyance-h-f-5fc69c": "2026-12-24",
+    "magora-ex-groupe-odalys-product-owner-f-h-cdi-1ce715": "2026-12-24"
   },
   "last_published_date": "2026-12-23"
 }
