@@ -1,11 +1,11 @@
 {
-  "last_generated_date": "2026-12-24",
+  "last_generated_date": "2026-12-25",
   "bucket_last_used": {
     "eng-13": "2026-12-21",
     "eng-06": "2026-12-20",
     "eng-83": "2026-12-23",
     "eng-84": "2026-11-17",
-    "eng-paca": "2026-12-18",
+    "eng-paca": "2026-12-25",
     "data-13": "2026-12-10",
     "data-06": "2026-12-14",
     "data-83": "2026-12-22",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "capgemini-business-analyst-aeronautique-stage-7fe72c": "2026-12-10",
-    "capgemini-data-product-owner-business-data-analyst-132789": "2026-12-10",
-    "cma-cgm-dts-data-manager-52a434": "2026-12-10",
-    "exalt-data-scientist-engineer-ia-exalt-provence-330451": "2026-12-10",
-    "thales-ai-cybersecurity-engineer-f-h-e172b3": "2026-12-10",
     "atos-ingenieur-en-developpement-radio-logicielle-h-f-2ba6f9": "2026-12-11",
     "sopra-steria-reconversion-ingenieur-e-developpement-java-services-publ-7b4f3c": "2026-12-11",
     "thales-chef-de-projets-modules-developpement-f-h-28b254": "2026-12-11",
@@ -98,7 +93,12 @@
     "thales-senior-soc-design-leader-f-h-a6eafe": "2026-12-24",
     "the-adecco-group-product-owner-h-f-ac7501": "2026-12-24",
     "aon-france-product-owner-en-assurance-sante-et-prevoyance-h-f-5fc69c": "2026-12-24",
-    "magora-ex-groupe-odalys-product-owner-f-h-cdi-1ce715": "2026-12-24"
+    "magora-ex-groupe-odalys-product-owner-f-h-cdi-1ce715": "2026-12-24",
+    "scalian-lead-tech-logiciel-embarque-h-f-4904d3": "2026-12-25",
+    "thales-ingenieur-integration-verification-validation-logiciel-f-h-86b7a2": "2026-12-25",
+    "alten-developpeur-back-end-java-h-f-db9de5": "2026-12-25",
+    "schneider-electric-assistant-ingenieur-scrum-master-f-h-1def72": "2026-12-25",
+    "sopra-steria-lead-tech-java-angular-aix-en-provence-9c1244": "2026-12-25"
   },
   "last_published_date": "2026-12-24"
 }

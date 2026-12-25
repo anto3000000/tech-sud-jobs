@@ -1,5 +1,307 @@
 [
   {
+    "id": "wttj:3878400",
+    "title": "Ingénieur(e) IA - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Lille",
+    "cities": [
+      "Lille",
+      "Lyon",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "data",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 1,
+    "published_at": "2026-12-25T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "MySQL",
+      "TypeScript",
+      "Pytorch",
+      "PostgreSQL",
+      "OpenAI",
+      "Python"
+    ],
+    "soft_skills": [
+      "Amélioration continue",
+      "Communication écrite et orale"
+    ],
+    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
+    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
+    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
+    "experience": "1–2 ans",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-25T12:17:00+00:00"
+  },
+  {
+    "id": "wttj:3878399",
+    "title": "Ingénieur(e) IA - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Lille",
+    "cities": [
+      "Lille",
+      "Lyon",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Nord",
+    "region": "Hauts-de-France",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "data",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 1,
+    "published_at": "2026-12-25T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "MySQL",
+      "TypeScript",
+      "Pytorch",
+      "PostgreSQL",
+      "OpenAI",
+      "Python"
+    ],
+    "soft_skills": [
+      "Amélioration continue",
+      "Communication écrite et orale"
+    ],
+    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
+    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
+    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
+    "experience": "1–2 ans",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-25T12:17:00+00:00"
+  },
+  {
+    "id": "wttj:3849070",
+    "title": "Software Engineer - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Barcelone",
+    "cities": [
+      "Barcelone",
+      "Genève",
+      "Lille",
+      "Lyon",
+      "Madrid",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Barcelona",
+    "region": "Catalonia",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 0.5,
+    "published_at": "2026-12-25T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL",
+      "Claude",
+      "AWS",
+      "JavaScript"
+    ],
+    "soft_skills": [
+      "Confidentialité des données",
+      "Amélioration continue",
+      "Design produit",
+      "Outils d'automatisation",
+      "Collaboration et travail d'équipe",
+      "Aptitude à résoudre les problèmes",
+      "Communication écrite et orale"
+    ],
+    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
+    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
+    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
+    "experience": "< 1 an",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-25T12:17:00+00:00"
+  },
+  {
+    "id": "wttj:3849069",
+    "title": "Software Engineer - Freelance",
+    "company": "Galadrim",
+    "company_slug": "galadrim",
+    "city": "Barcelone",
+    "cities": [
+      "Barcelone",
+      "Genève",
+      "Lille",
+      "Lyon",
+      "Madrid",
+      "Nantes",
+      "Paris"
+    ],
+    "department": "Barcelona",
+    "region": "Catalonia",
+    "contract": "Freelance",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "300 EUR",
+    "experience_min_years": 0.5,
+    "published_at": "2026-12-25T10:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
+    "source": "wttj",
+    "stack": [
+      "React",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL",
+      "Claude",
+      "AWS",
+      "JavaScript"
+    ],
+    "soft_skills": [
+      "Confidentialité des données",
+      "Amélioration continue",
+      "Design produit",
+      "Outils d'automatisation",
+      "Collaboration et travail d'équipe",
+      "Aptitude à résoudre les problèmes",
+      "Communication écrite et orale"
+    ],
+    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
+    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
+    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
+    "experience": "< 1 an",
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Entre 1-2 jours de télétravail",
+      "Restaurant d’entreprise / Cuisine pour les employés",
+      "Salle de jeux",
+      "RTT / Jour de repos",
+      "Prime de cooptation"
+    ],
+    "benefits_count": 15,
+    "start_date": null,
+    "enriched_at": "2026-12-25T12:17:00+00:00"
+  },
+  {
+    "id": "wttj:4110678",
+    "title": "Consultant.e Python / IA – CDI",
+    "company": "Web-atrio",
+    "company_slug": "web-atrio",
+    "city": "Lyon",
+    "cities": [
+      "Lyon"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "44000–48000 EUR",
+    "experience_min_years": 5,
+    "published_at": "2026-12-24T16:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/web-atrio/jobs/consultant-e-python-flask-cdi-ou-freelance-full-remote?o=WEBAT_eqyX4mV",
+    "source": "wttj",
+    "stack": [
+      "Azure Blob Storage",
+      "Azure Data Factory",
+      "PostgreSQL",
+      "Azure",
+      "Flask",
+      "API REST",
+      "SqlAlchemy",
+      "Python"
+    ],
+    "soft_skills": [
+      "Intégration de technologies",
+      "Intégration continue",
+      "Gestion des performances",
+      "Collaboration et travail d'équipe",
+      "Conformité en matière de sécurité"
+    ],
+    "description": "Dans le cadre de son développement, Web-Atrio recherche un.e Consultant.e Python / Flask pour intervenir auprès de l’un de ses clients du secteur E-commerce\nVous rejoindrez une équipe produit en forte croissance qui développe une plateforme de suggestion basée sur l’IA .\nL’objectif est de renforcer la construction et la fiabilisation des pipelines de données alimentant la plateforme.\nVos missions\nVous interviendrez principalement sur la couche d’ingestion et de transformation des données :\n• Développement et évolution des pipelines ETL\n\n• Conception et maintenance des connecteurs CRM\n\n• Structuration, modélisation et stockage des données\n\n• Participation aux choix d’architecture backend\n\n• Optimisation des performances des traitements\n\n• Mise en œuvre des bonnes pratiques de sécurité\n\n• Collaboration étroite avec le CTO et la Tech Lead\n\nEnvironnement technique\nBackend\n• Python\n\n• Flask\n\n• SQLAlchemy\n\nData\n• PostgreSQL\n\n• ETL\n\n• Data Modeling\n\nCloud\n• Azure\n\n• Azure Data Factory\n\n• Azure Blob Storage\n\nIntégration\n• API REST\n\n• Salesforce\n\n• Veeva CRM\n\nArchitecture\n• Monolithe applicatif\n\n• Ingestion multi-sources\n\n• Données structurées et non structurées",
+    "description_excerpt": "Dans le cadre de son développement, Web-Atrio recherche un.e Consultant.e Python / Flask pour intervenir auprès de l’un de ses clients du secteur E-commerce\nVous rejoindrez une équipe produit en forte croissance qui développe une plateforme de suggestion basée sur l’IA .\nL’objectif est de renforcer la construction et la fiabilisation des…",
+    "profile_excerpt": "• Minimum 5 ans d’expérience professionnelle en développement Python.\n\n• Expérience significative avec PostgreSQL.\n\n• À l’aise avec les problématiques d’intégration de données et d’API.\n\n• Sensibilité aux sujets d’architecture, de qualité logicielle et de sécurité.\n\n• Une…",
+    "experience": "5–7 ans",
+    "education_level": "bac_5",
+    "remote_detail": "full remote",
+    "apply_url": null,
+    "ats": "wkit",
+    "logo": "https://cdn-images.welcometothejungle.com/U72fgQaiDDV-l-MVFndm1oEMjAYJIOvh3tEXONOBuY8/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8wMDUwLzE2OTUxMi8zYzgwNjI4My1kYmU3LTQ5ODctOTY2My03MTU2MGQ2MzViZTUucG5n",
+    "benefits_preview": [
+      "Horaires de travail flexibles",
+      "Salle de jeux",
+      "Salle d’allaitement",
+      "Prime de cooptation",
+      "Entre 1-2 jours de télétravail",
+      "Financement des certifications"
+    ],
+    "benefits_count": 18,
+    "start_date": "2027-01-03T23:00:00Z",
+    "enriched_at": "2026-12-25T12:17:01+00:00"
+  },
+  {
     "id": "wttj:4445299",
     "title": "Chef de projet Delivery / Intégration ERP SaaS",
     "company": "ENSO",
@@ -38,7 +340,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4445298",
@@ -79,251 +381,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
-  },
-  {
-    "id": "wttj:3878400",
-    "title": "Ingénieur(e) IA - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Lille",
-    "cities": [
-      "Lille",
-      "Lyon",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Nord",
-    "region": "Hauts-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 1,
-    "published_at": "2026-12-24T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "MySQL",
-      "TypeScript",
-      "Pytorch",
-      "PostgreSQL",
-      "OpenAI",
-      "Python"
-    ],
-    "soft_skills": [
-      "Amélioration continue",
-      "Communication écrite et orale"
-    ],
-    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
-    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
-    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
-    "experience": "1–2 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
-  },
-  {
-    "id": "wttj:3878399",
-    "title": "Ingénieur(e) IA - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Lille",
-    "cities": [
-      "Lille",
-      "Lyon",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Nord",
-    "region": "Hauts-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 1,
-    "published_at": "2026-12-24T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "MySQL",
-      "TypeScript",
-      "Pytorch",
-      "PostgreSQL",
-      "OpenAI",
-      "Python"
-    ],
-    "soft_skills": [
-      "Amélioration continue",
-      "Communication écrite et orale"
-    ],
-    "description": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou sur des services dédiés ;\n\n• Développer des fonctionnalités en mode full-stack pour intégrer l’IA dans les produits et services du client, en privilégiant l’amélioration continue ;\n\n• Collecter, nettoyer et préparer les données pour l’entraînement des modèles, en adoptant une approche pragmatique pour maximiser l’efficacité ;\n\n• Évaluer et améliorer les performances des modèles d’IA en utilisant des techniques d’évaluation adaptées, dans le but d’obtenir des résultats significatifs ;\n\n• Contribuer aux choix structurants du projet du point de vue des modèles et de l’infrastructure technique.\n\nExemples de projets\nTu seras impliqué(e) dans une variété de projets passionnants et diversifiés, couvrant de nombreux secteurs d’activité :\n• Développement d’assistants vocaux dans le secteur médical\n\n• Entraînement et déploiement de modèles de vision sur systèmes embarqués\n\n• Industrialisation et automatisation de retouches photographiques\n\n• Utilisation de LLM pour la génération automatique de fiches produits\n\n• Modélisation de la prévision de la demande dans l’industrie\n\nNos technos\nNous explorons continuellement les nouvelles technologies et les dernières approches en IA (modèles de diffusion, LLM, etc.). Pour le développement IA, nos technologies de prédilection sont Python, Pytorch, Hugging Face et les API d’OpenAI ou équivalent. Pour la programmation fullstack, nous utilisons Typescript, Node.js, React et les bases de donnée MySQL/PostgreSQL.",
-    "description_excerpt": "En tant qu’Ingénieur(e) IA freelance, ta mission sera de développer des solutions d’intelligence artificielle qui apportent le plus de valeur possible à tes clients et à leurs utilisateurs.\nTes missions\n• Mettre en œuvre des modèles d’IA avec une approche pragmatique et itérative, en s’appuyant au besoin sur des modèles pré-entraînés ou…",
-    "profile_excerpt": "Nous recherchons une personne qui a développé de bonnes connaissances dans le domaine de l’intelligence artificielle et qui s’intéresse à la programmation.\nNous valorisons surtout la curiosité intellectuelle et le sens des responsabilités.\nEn plus du développement, le poste…",
-    "experience": "1–2 ans",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
-  },
-  {
-    "id": "wttj:3849070",
-    "title": "Software Engineer - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Barcelone",
-    "cities": [
-      "Barcelone",
-      "Genève",
-      "Lille",
-      "Lyon",
-      "Madrid",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Barcelona",
-    "region": "Catalonia",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 0.5,
-    "published_at": "2026-12-24T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "React Native",
-      "TypeScript",
-      "PostgreSQL",
-      "Claude",
-      "AWS",
-      "JavaScript"
-    ],
-    "soft_skills": [
-      "Confidentialité des données",
-      "Amélioration continue",
-      "Design produit",
-      "Outils d'automatisation",
-      "Collaboration et travail d'équipe",
-      "Aptitude à résoudre les problèmes",
-      "Communication écrite et orale"
-    ],
-    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
-    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
-    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
-    "experience": "< 1 an",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
-  },
-  {
-    "id": "wttj:3849069",
-    "title": "Software Engineer - Freelance",
-    "company": "Galadrim",
-    "company_slug": "galadrim",
-    "city": "Barcelone",
-    "cities": [
-      "Barcelone",
-      "Genève",
-      "Lille",
-      "Lyon",
-      "Madrid",
-      "Nantes",
-      "Paris"
-    ],
-    "department": "Barcelona",
-    "region": "Catalonia",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "eng",
-    "profession": null,
-    "salary": "300 EUR",
-    "experience_min_years": 0.5,
-    "published_at": "2026-12-24T10:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
-    "source": "wttj",
-    "stack": [
-      "React",
-      "React Native",
-      "TypeScript",
-      "PostgreSQL",
-      "Claude",
-      "AWS",
-      "JavaScript"
-    ],
-    "soft_skills": [
-      "Confidentialité des données",
-      "Amélioration continue",
-      "Design produit",
-      "Outils d'automatisation",
-      "Collaboration et travail d'équipe",
-      "Aptitude à résoudre les problèmes",
-      "Communication écrite et orale"
-    ],
-    "description": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son pool de freelances pour accompagner ses clients sur des projets variés.\nTon rôle\nIl ne s’agit pas d’une mission unique : l’objectif est de rejoindre notre pool de freelances afin de te proposer régulièrement des missions adaptées à ton profil. Les missions durent en moyenne 4 mois, majoritairement à temps plein (5j/5).\nTu interviendras en autonomie, intégré(e) à une équipe projet (engineers, PM, designer), en contact direct avec le client, avec un haut niveau de responsabilité.\nConcrètement, tu seras amené(e) à :\n• Développer des fonctionnalités en construisant un code de qualité, maintenable et scalable\n\n• Comprendre les enjeux métiers de nos clients et les challenger pour construire les solutions les plus pertinentes\n\n• Participer aux choix techniques et aux réflexions d’architecture pour concevoir des produits sur-mesure et évolutifs\n\n• Collaborer étroitement avec les Product Managers, designers et autres développeurs pour livrer rapidement de la valeur\n\n• Intervenir sur des projets ambitieux, en t’adaptant aux standards de chaque codebase et en contribuant à leur amélioration continue\n\n• Utiliser l’IA au quotidien (génération de code, debugging, automatisation de tâches, exploration technique) pour accélérer les développements et améliorer la qualité des produits\n\n• Garantir la qualité du code via les bonnes pratiques d’ingénierie : revues de code, tests automatisés, refactoring et amélioration continue\n\nExemples de projets\n• Nous avons eu l’occasion de travailler à plusieurs reprises avec le CEA (Commissariat à l’Énergie Atomique), l’un des principaux organismes de recherche scientifique en France. Notre dernier projet a porté sur l’amélioration d’un outil open-source d’annotation de données, dont les outputs ont vocation à entraîner des modèles d’IA. Le projet a adressé des problématiques de visualisation de données multi-modales (2D, 3D, séries temporelles). Techniquement, les travaux ont couvert la refonte d’architecture UI, l’intégration de modèles NLP et de nuages de points 3D, un pipeline backend de pré-traitement de données, ainsi qu’une dimension agentique pour automatiser le processus d’annotation.\n\n• La FFTir (Fédération Française de Tir) a fait appel à nous pour moderniser et remplacer leur outil d’administration interne : THOT, une plateforme centralisant la gestion de leur structure organisationnelle (fédération, régions, ligues, départements, associations) ainsi que leurs référentiels sportifs. L’application gérant un volume significatif de données personnelles (licenciés, coordonnées, parcours sportifs), les enjeux de sécurité et de conformité ont été au cœur du projet. Sur le plan technique, le projet repose sur une architecture monorepo fullstack TypeScript avec un système de permissions granulaire par fonctionnalité et par entité, une conformité RGPD stricte, une authentification 2FA, un contrôle d’accès basé sur les rôles et une traçabilité des actions sensibles; le tout dimensionné pour absorber jusqu’à 200 000 utilisateurs simultanés lors des grands événements.\n\n• Project X Paris est une marque de mode française. Depuis 2018, nous accompagnons PXP dans le développement et l’évolution d’un écosystème applicatif complet, structuré au service de ses enjeux métier. De l’encaissement web aux outils internes, en passant par les flux B2B et la logistique, nous avons accompagné la croissance du produit en portant des choix techniques et architecturaux durables. Le projet s’est appuyé sur des décisions structurantes pour accompagner sa montée en complexité : centralisation dans un monorepo, rationalisation des briques applicatives, migration vers AWS et renforcement de la qual",
-    "description_excerpt": "Notre équipe\nPlus de 90 ingénieurs issus des meilleures écoles composent notre équipe technique. Leur mission : concevoir, développer et faire évoluer des produits digitaux sur mesure : applications web/mobiles, plateformes métiers, solutions IA.\nDans un contexte de forte croissance (+50% par an depuis sa création), Galadrim renforce son…",
-    "profile_excerpt": "La maîtrise de React est un prérequis\nNous recherchons des personnes curieuses et prêtes à relever de nouveaux défis. nous valorisons une bonne compréhension des enjeux techniques et une capacité à s’adapter.\nEn plus du développement, le poste consiste à conseiller les clients…",
-    "experience": "< 1 an",
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": null,
-    "ats": "wkit",
-    "logo": "https://cdn-images.welcometothejungle.com/Szvo-C4OV_h59lX7ZJAWWfzDFO4HOT4RLiXWXhAeIuc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82NDUwLzE1MTk2My8wODU2N2Y5MC0zNjkwLTRmN2YtYTkzZC1mNjI4ODhkNWRlYTcuanBn",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "Entre 1-2 jours de télétravail",
-      "Restaurant d’entreprise / Cuisine pour les employés",
-      "Salle de jeux",
-      "RTT / Jour de repos",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 15,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3554984",
@@ -375,7 +433,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3442523",
@@ -427,7 +485,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -473,7 +531,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:26+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -519,7 +577,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:26+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4444880",
@@ -563,7 +621,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4444879",
@@ -607,7 +665,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4043241",
@@ -667,7 +725,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4043240",
@@ -727,7 +785,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4043239",
@@ -787,7 +845,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4043238",
@@ -847,7 +905,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4043237",
@@ -907,7 +965,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4444132",
@@ -954,7 +1012,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4443991",
@@ -1006,7 +1064,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2025-04-30T22:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4443682",
@@ -1119,7 +1177,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4442901",
@@ -1169,7 +1227,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4405215",
@@ -1224,7 +1282,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4405214",
@@ -1279,7 +1337,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4442142",
@@ -1325,7 +1383,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4442141",
@@ -1371,7 +1429,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4442140",
@@ -1417,7 +1475,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3442533",
@@ -1468,7 +1526,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4440999",
@@ -1522,7 +1580,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4440953",
@@ -1574,7 +1632,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4440952",
@@ -1626,7 +1684,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4440951",
@@ -1678,7 +1736,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4255388",
@@ -1733,7 +1791,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4255387",
@@ -1788,7 +1846,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4255386",
@@ -1843,7 +1901,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -1896,7 +1954,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-21T21:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4228991",
@@ -1945,7 +2003,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4228990",
@@ -1994,7 +2052,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4117102",
@@ -2044,7 +2102,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4117101",
@@ -2094,7 +2152,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4117100",
@@ -2144,7 +2202,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4438686",
@@ -2193,7 +2251,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4437563",
@@ -2238,7 +2296,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4437562",
@@ -2283,7 +2341,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4437561",
@@ -2328,7 +2386,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4437560",
@@ -2373,7 +2431,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4437559",
@@ -2418,7 +2476,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -2474,7 +2532,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4437181",
@@ -2521,7 +2579,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4437180",
@@ -2568,7 +2626,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -2622,7 +2680,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4255301",
@@ -2671,7 +2729,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-07T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4436696",
@@ -2719,7 +2777,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4436254",
@@ -2755,7 +2813,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4436253",
@@ -2791,7 +2849,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4435735",
@@ -2837,7 +2895,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4435600",
@@ -2881,7 +2939,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4337860",
@@ -2926,7 +2984,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4337859",
@@ -2971,7 +3029,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4337858",
@@ -3016,7 +3074,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4337857",
@@ -3061,7 +3119,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4337856",
@@ -3106,7 +3164,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3973553",
@@ -3146,7 +3204,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3981027",
@@ -3189,7 +3247,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3980939",
@@ -3231,7 +3289,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4432138",
@@ -3278,7 +3336,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4432137",
@@ -3325,7 +3383,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4432059",
@@ -3383,7 +3441,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4432058",
@@ -3441,7 +3499,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4432057",
@@ -3499,7 +3557,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4226553",
@@ -3548,7 +3606,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4226552",
@@ -3597,7 +3655,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3675172",
@@ -3643,7 +3701,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:3675171",
@@ -3689,7 +3747,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4431370",
@@ -3739,7 +3797,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4431369",
@@ -3789,7 +3847,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4431368",
@@ -3839,7 +3897,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4431367",
@@ -3889,7 +3947,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4431366",
@@ -3939,7 +3997,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4431365",
@@ -3989,7 +4047,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430843",
@@ -4052,7 +4110,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430842",
@@ -4115,7 +4173,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430841",
@@ -4178,7 +4236,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430840",
@@ -4241,7 +4299,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430839",
@@ -4304,7 +4362,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430833",
@@ -4359,7 +4417,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430832",
@@ -4414,7 +4472,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430831",
@@ -4469,7 +4527,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430830",
@@ -4524,7 +4582,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4430829",
@@ -4579,7 +4637,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4377516",
@@ -4627,7 +4685,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4377515",
@@ -4675,7 +4733,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4377514",
@@ -4723,7 +4781,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4323455",
@@ -4774,7 +4832,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4318449",
@@ -4824,7 +4882,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4318448",
@@ -4874,7 +4932,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4318447",
@@ -4924,7 +4982,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4427150",
@@ -4973,7 +5031,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4427149",
@@ -5022,7 +5080,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4427148",
@@ -5071,7 +5129,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:27+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4427147",
@@ -5120,7 +5178,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4427146",
@@ -5169,7 +5227,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426610",
@@ -5216,7 +5274,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426609",
@@ -5263,7 +5321,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4317266",
@@ -5314,7 +5372,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4317265",
@@ -5365,7 +5423,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4317264",
@@ -5416,7 +5474,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4317263",
@@ -5467,7 +5525,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4317262",
@@ -5518,7 +5576,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4317261",
@@ -5569,7 +5627,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426448",
@@ -5605,7 +5663,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426447",
@@ -5641,7 +5699,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426446",
@@ -5677,7 +5735,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426439",
@@ -5713,7 +5771,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426438",
@@ -5749,7 +5807,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4426437",
@@ -5785,262 +5843,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
-  },
-  {
-    "id": "wttj:4425951",
-    "title": "Talent Acquisition - Engineering (RPO, freelance)",
-    "company": "Joko",
-    "company_slug": "joko-1",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": "500–750 EUR",
-    "experience_min_years": null,
-    "published_at": "2026-12-11T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/joko-1/jobs/talent-acquisition-engineering-rpo-freelance_paris?o=JOKO_La5gLw5",
-    "source": "wttj",
-    "stack": [
-      "Blueprint",
-      "Claude",
-      "Few",
-      "Notion"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Gestion des entretiens"
-    ],
-    "description": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.\n\nHaving reached profitability in our core market, we’re now scaling globally, with a strong focus on the US. \n\nIt’s still day 1, come build the future of shopping with us!\n\nFully remote, from any country. English is our working language, French is not required.\n\n🛍️ The context\nAI assistants are becoming the default way people shop. Searching, comparing and even buying are now things an agent does for you. With Juno, our AI shopping assistant, Joko wants to be the reference in this space.\nThe ambition is huge, and our biggest challenges for 2027 are on the Product and Engineering side. We need to scale an international Engineering team of an exceptional level, and we are looking for a freelance recruiter to do it with us.\n\n🧲 Our Talent Team\nAt Joko, hiring has been a founding obsession since day one. Our founders have always been convinced that you crack a market with a small team of exceptional people. That bet has worked: Joko became one of France's most recognized shopping apps with just 30 people in the early years, and we have kept the same bar as we scaled past 100.\nRecruiting is treated here as a craft worth investing in seriously. Everyone is involved, from engineers to founders, and hiring managers care about the bar as much as you do.\n\n✨ Why this mission is special\n• You will recruit with an AI stack built in-house. We have built our own recruiting stack on top of Ashby, Claude and Claap, with internal agents that help us identify the best talent faster, personalise outreach and prepare debriefs and closings. We believe these methods are state of the art, and you will use them every day and help decide what comes next.\n\n• The bar is very high, and that is the fun part. We hire generalist engineers with a top-tier track record, who own projects from the first blueprint to production. Every engineer we hire has something exceptional. Finding them is hard, and convincing them is harder.\n\n• Engineers who actually show up. Our CTO, VP Engineering and Engineering Managers run interviews, give sharp feedback fast and treat hiring as a first-class responsibility. Your debriefs will be real conversations.\n\n• The timing. You join at the moment Joko is building the team behind Juno, with at least 30 engineering hires planned in 2027.\n\n🎯 What you will do\n• Own engineering hiring end to end. From the first call with a candidate to the closing, the desk is yours. You own the quality, the pace and the outcome.\n\n• Hunt. At our bar, the best engineers don't apply on their own. You go and get them, open conversations that earn a reply, tell the Joko story and make them want to join.\n\n• Hold an exceptional bar. You understand what exceptional looks like for an engineer at Joko, and you apply it from the first call. Only the candidates who truly stand out move forward to our engineers.\n\n• Close. You stay close to candidates through the whole process, understand what matters to them and help us win the ones we want.\n\n• Be a partner to Engineering leadership. You challenge briefs, share what the market is telling you and propose new approaches when a search is stuck.\n\n• Make the system better. You work directly with Antoine, who leads Product & Engineering hiring, and you contribute to how we use AI across the funnel.\n\n👀 Who we're looking for\n• A real track record in engineering hiring. You have 4+ years of expe",
-    "description_excerpt": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f?source=welcome-to-the-jungle",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/f_N5WXQ81Vn6bBcKUb9e9GYk7EaypdH6Ab-Mb6Fncrk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgyLzE1NTYyOS9kMzEwMTk5ZS1hNjJlLTRmZDMtODk5Yy0wMDZkNTcyZWFjNjcucG5n",
-    "benefits_preview": [
-      "Ouvert au télétravail total",
-      "Plan d’achat d’actions / BSPCE / Stock options",
-      "Allocation sportive",
-      "Formations scolaires financées",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Subvention télétravail"
-    ],
-    "benefits_count": 14,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
-  },
-  {
-    "id": "wttj:4425950",
-    "title": "Talent Acquisition - Engineering (RPO, freelance)",
-    "company": "Joko",
-    "company_slug": "joko-1",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": "500–750 EUR",
-    "experience_min_years": null,
-    "published_at": "2026-12-11T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/joko-1/jobs/talent-acquisition-engineering-rpo-freelance_paris?o=JOKO_La5gLw5",
-    "source": "wttj",
-    "stack": [
-      "Blueprint",
-      "Claude",
-      "Few",
-      "Notion"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Gestion des entretiens"
-    ],
-    "description": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.\n\nHaving reached profitability in our core market, we’re now scaling globally, with a strong focus on the US. \n\nIt’s still day 1, come build the future of shopping with us!\n\nFully remote, from any country. English is our working language, French is not required.\n\n🛍️ The context\nAI assistants are becoming the default way people shop. Searching, comparing and even buying are now things an agent does for you. With Juno, our AI shopping assistant, Joko wants to be the reference in this space.\nThe ambition is huge, and our biggest challenges for 2027 are on the Product and Engineering side. We need to scale an international Engineering team of an exceptional level, and we are looking for a freelance recruiter to do it with us.\n\n🧲 Our Talent Team\nAt Joko, hiring has been a founding obsession since day one. Our founders have always been convinced that you crack a market with a small team of exceptional people. That bet has worked: Joko became one of France's most recognized shopping apps with just 30 people in the early years, and we have kept the same bar as we scaled past 100.\nRecruiting is treated here as a craft worth investing in seriously. Everyone is involved, from engineers to founders, and hiring managers care about the bar as much as you do.\n\n✨ Why this mission is special\n• You will recruit with an AI stack built in-house. We have built our own recruiting stack on top of Ashby, Claude and Claap, with internal agents that help us identify the best talent faster, personalise outreach and prepare debriefs and closings. We believe these methods are state of the art, and you will use them every day and help decide what comes next.\n\n• The bar is very high, and that is the fun part. We hire generalist engineers with a top-tier track record, who own projects from the first blueprint to production. Every engineer we hire has something exceptional. Finding them is hard, and convincing them is harder.\n\n• Engineers who actually show up. Our CTO, VP Engineering and Engineering Managers run interviews, give sharp feedback fast and treat hiring as a first-class responsibility. Your debriefs will be real conversations.\n\n• The timing. You join at the moment Joko is building the team behind Juno, with at least 30 engineering hires planned in 2027.\n\n🎯 What you will do\n• Own engineering hiring end to end. From the first call with a candidate to the closing, the desk is yours. You own the quality, the pace and the outcome.\n\n• Hunt. At our bar, the best engineers don't apply on their own. You go and get them, open conversations that earn a reply, tell the Joko story and make them want to join.\n\n• Hold an exceptional bar. You understand what exceptional looks like for an engineer at Joko, and you apply it from the first call. Only the candidates who truly stand out move forward to our engineers.\n\n• Close. You stay close to candidates through the whole process, understand what matters to them and help us win the ones we want.\n\n• Be a partner to Engineering leadership. You challenge briefs, share what the market is telling you and propose new approaches when a search is stuck.\n\n• Make the system better. You work directly with Antoine, who leads Product & Engineering hiring, and you contribute to how we use AI across the funnel.\n\n👀 Who we're looking for\n• A real track record in engineering hiring. You have 4+ years of expe",
-    "description_excerpt": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f?source=welcome-to-the-jungle",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/f_N5WXQ81Vn6bBcKUb9e9GYk7EaypdH6Ab-Mb6Fncrk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgyLzE1NTYyOS9kMzEwMTk5ZS1hNjJlLTRmZDMtODk5Yy0wMDZkNTcyZWFjNjcucG5n",
-    "benefits_preview": [
-      "Ouvert au télétravail total",
-      "Plan d’achat d’actions / BSPCE / Stock options",
-      "Allocation sportive",
-      "Formations scolaires financées",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Subvention télétravail"
-    ],
-    "benefits_count": 14,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
-  },
-  {
-    "id": "wttj:4425949",
-    "title": "Talent Acquisition - Engineering (RPO, freelance)",
-    "company": "Joko",
-    "company_slug": "joko-1",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": "500–750 EUR",
-    "experience_min_years": null,
-    "published_at": "2026-12-11T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/joko-1/jobs/talent-acquisition-engineering-rpo-freelance_paris?o=JOKO_La5gLw5",
-    "source": "wttj",
-    "stack": [
-      "Blueprint",
-      "Claude",
-      "Few",
-      "Notion"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Gestion des entretiens"
-    ],
-    "description": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.\n\nHaving reached profitability in our core market, we’re now scaling globally, with a strong focus on the US. \n\nIt’s still day 1, come build the future of shopping with us!\n\nFully remote, from any country. English is our working language, French is not required.\n\n🛍️ The context\nAI assistants are becoming the default way people shop. Searching, comparing and even buying are now things an agent does for you. With Juno, our AI shopping assistant, Joko wants to be the reference in this space.\nThe ambition is huge, and our biggest challenges for 2027 are on the Product and Engineering side. We need to scale an international Engineering team of an exceptional level, and we are looking for a freelance recruiter to do it with us.\n\n🧲 Our Talent Team\nAt Joko, hiring has been a founding obsession since day one. Our founders have always been convinced that you crack a market with a small team of exceptional people. That bet has worked: Joko became one of France's most recognized shopping apps with just 30 people in the early years, and we have kept the same bar as we scaled past 100.\nRecruiting is treated here as a craft worth investing in seriously. Everyone is involved, from engineers to founders, and hiring managers care about the bar as much as you do.\n\n✨ Why this mission is special\n• You will recruit with an AI stack built in-house. We have built our own recruiting stack on top of Ashby, Claude and Claap, with internal agents that help us identify the best talent faster, personalise outreach and prepare debriefs and closings. We believe these methods are state of the art, and you will use them every day and help decide what comes next.\n\n• The bar is very high, and that is the fun part. We hire generalist engineers with a top-tier track record, who own projects from the first blueprint to production. Every engineer we hire has something exceptional. Finding them is hard, and convincing them is harder.\n\n• Engineers who actually show up. Our CTO, VP Engineering and Engineering Managers run interviews, give sharp feedback fast and treat hiring as a first-class responsibility. Your debriefs will be real conversations.\n\n• The timing. You join at the moment Joko is building the team behind Juno, with at least 30 engineering hires planned in 2027.\n\n🎯 What you will do\n• Own engineering hiring end to end. From the first call with a candidate to the closing, the desk is yours. You own the quality, the pace and the outcome.\n\n• Hunt. At our bar, the best engineers don't apply on their own. You go and get them, open conversations that earn a reply, tell the Joko story and make them want to join.\n\n• Hold an exceptional bar. You understand what exceptional looks like for an engineer at Joko, and you apply it from the first call. Only the candidates who truly stand out move forward to our engineers.\n\n• Close. You stay close to candidates through the whole process, understand what matters to them and help us win the ones we want.\n\n• Be a partner to Engineering leadership. You challenge briefs, share what the market is telling you and propose new approaches when a search is stuck.\n\n• Make the system better. You work directly with Antoine, who leads Product & Engineering hiring, and you contribute to how we use AI across the funnel.\n\n👀 Who we're looking for\n• A real track record in engineering hiring. You have 4+ years of expe",
-    "description_excerpt": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f?source=welcome-to-the-jungle",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/f_N5WXQ81Vn6bBcKUb9e9GYk7EaypdH6Ab-Mb6Fncrk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgyLzE1NTYyOS9kMzEwMTk5ZS1hNjJlLTRmZDMtODk5Yy0wMDZkNTcyZWFjNjcucG5n",
-    "benefits_preview": [
-      "Ouvert au télétravail total",
-      "Plan d’achat d’actions / BSPCE / Stock options",
-      "Allocation sportive",
-      "Formations scolaires financées",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Subvention télétravail"
-    ],
-    "benefits_count": 14,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
-  },
-  {
-    "id": "wttj:4425948",
-    "title": "Talent Acquisition - Engineering (RPO, freelance)",
-    "company": "Joko",
-    "company_slug": "joko-1",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": "500–750 EUR",
-    "experience_min_years": null,
-    "published_at": "2026-12-11T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/joko-1/jobs/talent-acquisition-engineering-rpo-freelance_paris?o=JOKO_La5gLw5",
-    "source": "wttj",
-    "stack": [
-      "Blueprint",
-      "Claude",
-      "Few",
-      "Notion"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Gestion des entretiens"
-    ],
-    "description": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.\n\nHaving reached profitability in our core market, we’re now scaling globally, with a strong focus on the US. \n\nIt’s still day 1, come build the future of shopping with us!\n\nFully remote, from any country. English is our working language, French is not required.\n\n🛍️ The context\nAI assistants are becoming the default way people shop. Searching, comparing and even buying are now things an agent does for you. With Juno, our AI shopping assistant, Joko wants to be the reference in this space.\nThe ambition is huge, and our biggest challenges for 2027 are on the Product and Engineering side. We need to scale an international Engineering team of an exceptional level, and we are looking for a freelance recruiter to do it with us.\n\n🧲 Our Talent Team\nAt Joko, hiring has been a founding obsession since day one. Our founders have always been convinced that you crack a market with a small team of exceptional people. That bet has worked: Joko became one of France's most recognized shopping apps with just 30 people in the early years, and we have kept the same bar as we scaled past 100.\nRecruiting is treated here as a craft worth investing in seriously. Everyone is involved, from engineers to founders, and hiring managers care about the bar as much as you do.\n\n✨ Why this mission is special\n• You will recruit with an AI stack built in-house. We have built our own recruiting stack on top of Ashby, Claude and Claap, with internal agents that help us identify the best talent faster, personalise outreach and prepare debriefs and closings. We believe these methods are state of the art, and you will use them every day and help decide what comes next.\n\n• The bar is very high, and that is the fun part. We hire generalist engineers with a top-tier track record, who own projects from the first blueprint to production. Every engineer we hire has something exceptional. Finding them is hard, and convincing them is harder.\n\n• Engineers who actually show up. Our CTO, VP Engineering and Engineering Managers run interviews, give sharp feedback fast and treat hiring as a first-class responsibility. Your debriefs will be real conversations.\n\n• The timing. You join at the moment Joko is building the team behind Juno, with at least 30 engineering hires planned in 2027.\n\n🎯 What you will do\n• Own engineering hiring end to end. From the first call with a candidate to the closing, the desk is yours. You own the quality, the pace and the outcome.\n\n• Hunt. At our bar, the best engineers don't apply on their own. You go and get them, open conversations that earn a reply, tell the Joko story and make them want to join.\n\n• Hold an exceptional bar. You understand what exceptional looks like for an engineer at Joko, and you apply it from the first call. Only the candidates who truly stand out move forward to our engineers.\n\n• Close. You stay close to candidates through the whole process, understand what matters to them and help us win the ones we want.\n\n• Be a partner to Engineering leadership. You challenge briefs, share what the market is telling you and propose new approaches when a search is stuck.\n\n• Make the system better. You work directly with Antoine, who leads Product & Engineering hiring, and you contribute to how we use AI across the funnel.\n\n👀 Who we're looking for\n• A real track record in engineering hiring. You have 4+ years of expe",
-    "description_excerpt": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f?source=welcome-to-the-jungle",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/f_N5WXQ81Vn6bBcKUb9e9GYk7EaypdH6Ab-Mb6Fncrk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgyLzE1NTYyOS9kMzEwMTk5ZS1hNjJlLTRmZDMtODk5Yy0wMDZkNTcyZWFjNjcucG5n",
-    "benefits_preview": [
-      "Ouvert au télétravail total",
-      "Plan d’achat d’actions / BSPCE / Stock options",
-      "Allocation sportive",
-      "Formations scolaires financées",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Subvention télétravail"
-    ],
-    "benefits_count": 14,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
-  },
-  {
-    "id": "wttj:4425947",
-    "title": "Talent Acquisition - Engineering (RPO, freelance)",
-    "company": "Joko",
-    "company_slug": "joko-1",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Freelance",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": "500–750 EUR",
-    "experience_min_years": null,
-    "published_at": "2026-12-11T00:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/joko-1/jobs/talent-acquisition-engineering-rpo-freelance_paris?o=JOKO_La5gLw5",
-    "source": "wttj",
-    "stack": [
-      "Blueprint",
-      "Claude",
-      "Few",
-      "Notion"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Gestion des entretiens"
-    ],
-    "description": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.\n\nHaving reached profitability in our core market, we’re now scaling globally, with a strong focus on the US. \n\nIt’s still day 1, come build the future of shopping with us!\n\nFully remote, from any country. English is our working language, French is not required.\n\n🛍️ The context\nAI assistants are becoming the default way people shop. Searching, comparing and even buying are now things an agent does for you. With Juno, our AI shopping assistant, Joko wants to be the reference in this space.\nThe ambition is huge, and our biggest challenges for 2027 are on the Product and Engineering side. We need to scale an international Engineering team of an exceptional level, and we are looking for a freelance recruiter to do it with us.\n\n🧲 Our Talent Team\nAt Joko, hiring has been a founding obsession since day one. Our founders have always been convinced that you crack a market with a small team of exceptional people. That bet has worked: Joko became one of France's most recognized shopping apps with just 30 people in the early years, and we have kept the same bar as we scaled past 100.\nRecruiting is treated here as a craft worth investing in seriously. Everyone is involved, from engineers to founders, and hiring managers care about the bar as much as you do.\n\n✨ Why this mission is special\n• You will recruit with an AI stack built in-house. We have built our own recruiting stack on top of Ashby, Claude and Claap, with internal agents that help us identify the best talent faster, personalise outreach and prepare debriefs and closings. We believe these methods are state of the art, and you will use them every day and help decide what comes next.\n\n• The bar is very high, and that is the fun part. We hire generalist engineers with a top-tier track record, who own projects from the first blueprint to production. Every engineer we hire has something exceptional. Finding them is hard, and convincing them is harder.\n\n• Engineers who actually show up. Our CTO, VP Engineering and Engineering Managers run interviews, give sharp feedback fast and treat hiring as a first-class responsibility. Your debriefs will be real conversations.\n\n• The timing. You join at the moment Joko is building the team behind Juno, with at least 30 engineering hires planned in 2027.\n\n🎯 What you will do\n• Own engineering hiring end to end. From the first call with a candidate to the closing, the desk is yours. You own the quality, the pace and the outcome.\n\n• Hunt. At our bar, the best engineers don't apply on their own. You go and get them, open conversations that earn a reply, tell the Joko story and make them want to join.\n\n• Hold an exceptional bar. You understand what exceptional looks like for an engineer at Joko, and you apply it from the first call. Only the candidates who truly stand out move forward to our engineers.\n\n• Close. You stay close to candidates through the whole process, understand what matters to them and help us win the ones we want.\n\n• Be a partner to Engineering leadership. You challenge briefs, share what the market is telling you and propose new approaches when a search is stuck.\n\n• Make the system better. You work directly with Antoine, who leads Product & Engineering hiring, and you contribute to how we use AI across the funnel.\n\n👀 Who we're looking for\n• A real track record in engineering hiring. You have 4+ years of expe",
-    "description_excerpt": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f?source=welcome-to-the-jungle",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/f_N5WXQ81Vn6bBcKUb9e9GYk7EaypdH6Ab-Mb6Fncrk/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81OTgyLzE1NTYyOS9kMzEwMTk5ZS1hNjJlLTRmZDMtODk5Yy0wMDZkNTcyZWFjNjcucG5n",
-    "benefits_preview": [
-      "Ouvert au télétravail total",
-      "Plan d’achat d’actions / BSPCE / Stock options",
-      "Allocation sportive",
-      "Formations scolaires financées",
-      "Afterworks, Déjeuners d'équipe, etc.",
-      "Subvention télétravail"
-    ],
-    "benefits_count": 14,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4425760",
@@ -6087,7 +5890,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4425759",
@@ -6134,7 +5937,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4322353",
@@ -6177,7 +5980,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4322352",
@@ -6220,7 +6023,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4322351",
@@ -6263,7 +6066,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4293992",
@@ -6313,7 +6116,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4293991",
@@ -6363,7 +6166,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4319517",
@@ -6412,7 +6215,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4319516",
@@ -6461,7 +6264,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4319515",
@@ -6510,7 +6313,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4370728",
@@ -6557,7 +6360,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4370727",
@@ -6604,7 +6407,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4370726",
@@ -6651,7 +6454,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4370725",
@@ -6698,7 +6501,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4370724",
@@ -6745,7 +6548,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4422939",
@@ -6794,7 +6597,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4422938",
@@ -6843,7 +6646,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4421437",
@@ -6885,7 +6688,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:00+00:00"
   },
   {
     "id": "wttj:4219101",
@@ -6989,7 +6792,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4207050",
@@ -7051,7 +6854,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3560356",
@@ -7096,7 +6899,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3560355",
@@ -7141,7 +6944,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3560354",
@@ -7186,7 +6989,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4416958",
@@ -7235,7 +7038,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4416079",
@@ -7284,7 +7087,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4416078",
@@ -7333,7 +7136,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4414742",
@@ -7373,7 +7176,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4412910",
@@ -7424,7 +7227,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4303661",
@@ -7481,7 +7284,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4303660",
@@ -7538,7 +7341,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4304429",
@@ -7647,7 +7450,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4303880",
@@ -7699,7 +7502,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4302366",
@@ -7756,7 +7559,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -7809,7 +7612,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:28+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3460868",
@@ -7855,7 +7658,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3460867",
@@ -7901,7 +7704,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3460866",
@@ -7947,7 +7750,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4409810",
@@ -7988,7 +7791,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370740",
@@ -8035,7 +7838,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370739",
@@ -8082,7 +7885,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370738",
@@ -8129,7 +7932,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370737",
@@ -8176,7 +7979,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370736",
@@ -8223,7 +8026,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:2612768",
@@ -8274,7 +8077,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:2612767",
@@ -8325,7 +8128,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:2612766",
@@ -8376,7 +8179,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:2612765",
@@ -8427,7 +8230,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4316022",
@@ -8559,7 +8362,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:2921987",
@@ -8625,7 +8428,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4186102",
@@ -8675,7 +8478,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4186101",
@@ -8725,7 +8528,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4186100",
@@ -8775,7 +8578,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4186099",
@@ -8825,7 +8628,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4186098",
@@ -8875,7 +8678,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4186097",
@@ -8925,7 +8728,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4073284",
@@ -8983,7 +8786,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4073283",
@@ -9041,7 +8844,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4073282",
@@ -9099,7 +8902,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4073281",
@@ -9157,7 +8960,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4073280",
@@ -9215,7 +9018,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4403154",
@@ -9265,7 +9068,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4403025",
@@ -9316,7 +9119,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:29+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4166461",
@@ -9379,7 +9182,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4166460",
@@ -9442,7 +9245,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4166459",
@@ -9505,7 +9308,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4166458",
@@ -9568,7 +9371,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4166457",
@@ -9631,7 +9434,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4166456",
@@ -9694,7 +9497,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3268652",
@@ -9740,7 +9543,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3268651",
@@ -9786,7 +9589,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3268650",
@@ -9832,7 +9635,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4296899",
@@ -9871,7 +9674,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4400746",
@@ -9925,7 +9728,64 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
+  },
+  {
+    "id": "wttj:4399982",
+    "title": "Ingénieur Cybersécurité GRC (H/F)",
+    "company": "Link Consulting",
+    "company_slug": "link-consulting",
+    "city": "Blagnac",
+    "cities": [
+      "Blagnac"
+    ],
+    "department": "Gironde",
+    "region": "Nouvelle-Aquitaine",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "cybersecurite",
+    "profession": null,
+    "salary": "55000–60000 EUR",
+    "experience_min_years": null,
+    "published_at": "2026-11-25T02:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/link-consulting/jobs/ingenieur-cybersecurite-grc-h-f_blagnac_LC_Dqk1ryG?o=LC_Dqk1ryG",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [
+      "Rédaction technique",
+      "Connaissances en cybersécurité",
+      "Gestion des risques",
+      "Autonomie",
+      "Amélioration continue",
+      "Aptitudes à motiver les autres",
+      "Procédures de sécurité",
+      "Communication",
+      "Réseaux et sécurité",
+      "Gestion de la sécurité",
+      "Mécanique",
+      "Gestion de la conformité",
+      "Conformité en matière de sécurité"
+    ],
+    "description": "Notre client, acteur reconnu de son secteur industriel, recherche son futur Ingénieur Cybersécurité GRC (H/F) pour son site de Blagnac, dans le cadre du renforcement de son pôle Cybersécurité et de la structuration de sa démarche de gouvernance sécurité.\n Vos missions \n Intégré à l'équipe Cybersécurité, vous aurez un rôle central dans le pilotage de la sécurité de l'organisation et l'amélioration continue de sa maturité cyber.\n À ce titre, vous devrez : \n Participer au déploiement et à l'amélioration du dispositif de gouvernance cybersécurité. \n Réaliser des analyses de risques et contribuer à la gestion des risques cyber. \n Rédiger et maintenir les politiques, procédures et standards de sécurité. \n Piloter les actions de remédiation issues des audits, contrôles et analyses de vulnérabilités. \n Assurer le suivi des indicateurs de sécurité et produire les reportings associés. \n Participer aux audits internes et au suivi des exigences de conformité. \n Coordonner et suivre les relations avec les différents acteurs de la sécurité (SOC, équipes IT, métiers, partenaires). \n Contribuer à la gestion des incidents de sécurité et au suivi des plans d'actions. \n Accompagner les équipes techniques dans la définition et la mise en œuvre des mesures de sécurité adaptées. \n Participer à l'amélioration continue des pratiques cybersécurité de l'entreprise.\n Compétences techniques attendues \n Gouvernance Cybersécurité (GRC). \n Gestion des risques et analyse de risques. \n Audit et contrôle de sécurité. \n Conformité et référentiels de sécurité. \n Gestion des vulnérabilités et suivi des plans de remédiation. \n Suivi d'indicateurs et reporting cybersécurité. \n Politiques de sécurité, procédures et documentation SSI. \n Bonne compréhension des infrastructures systèmes, réseaux et sécurité. \n Gestion des incidents de sécurité. \n Connaissance des référentiels ISO 27001, SMSI, PSSI ou équivalents appréciée.",
+    "description_excerpt": "Notre client, acteur reconnu de son secteur industriel, recherche son futur Ingénieur Cybersécurité GRC (H/F) pour son site de Blagnac, dans le cadre du renforcement de son pôle Cybersécurité et de la structuration de sa démarche de gouvernance sécurité.\n Vos missions \n Intégré à l'équipe Cybersécurité, vous aurez un rôle central dans le…",
+    "profile_excerpt": "De formation supérieure en informatique, cybersécurité ou gestion des risques, vous justifiez d'une expérience réussie d'au moins 3 à 8 ans dans des fonctions cybersécurité orientées gouvernance, risque et conformité.\n Vous êtes capable d'échanger avec les équipes techniques…",
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobaffinity.fr/apply/qo93dorqkzkqwgs9yp?src=WelcometotheJungle",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/XAUdg4UO41L87WbKarolT5b2pqvtZpghQT31Y6-UaJs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby8xNTM4LzE2ODMwMy9mZTVkM2Y3Ni1hNjAxLTQ4MWItOTZhNS1jODUwOGY0MjRiZWUucG5n",
+    "benefits_preview": [
+      "Ouvert au télétravail total",
+      "Partenariat avec des associations",
+      "Prime de cooptation",
+      "Congés payés supplémentaires",
+      "Subventions CSE (Sport, Culture,...)",
+      "Mentorat"
+    ],
+    "benefits_count": 14,
+    "start_date": null,
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4399058",
@@ -9978,7 +9838,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4399057",
@@ -10031,7 +9891,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4398653",
@@ -10091,7 +9951,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4398652",
@@ -10151,7 +10011,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4398651",
@@ -10211,7 +10071,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4398650",
@@ -10271,7 +10131,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4179046",
@@ -10315,7 +10175,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4179045",
@@ -10359,7 +10219,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4179044",
@@ -10403,7 +10263,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4319514",
@@ -10450,7 +10310,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4319513",
@@ -10497,7 +10357,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4319512",
@@ -10544,7 +10404,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4280490",
@@ -10599,7 +10459,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4280489",
@@ -10654,7 +10514,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4288809",
@@ -10712,7 +10572,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3039617",
@@ -10764,7 +10624,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3039616",
@@ -10816,7 +10676,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3039615",
@@ -10868,7 +10728,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3039614",
@@ -10920,7 +10780,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3039613",
@@ -10972,7 +10832,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3039612",
@@ -11024,7 +10884,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:30+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4179201",
@@ -11075,7 +10935,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4391100",
@@ -11121,7 +10981,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4390898",
@@ -11220,7 +11080,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4386215",
@@ -11311,7 +11171,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4385277",
@@ -11360,7 +11220,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4385276",
@@ -11409,7 +11269,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4385275",
@@ -11458,7 +11318,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4384769",
@@ -11503,7 +11363,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4384768",
@@ -11548,7 +11408,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4384767",
@@ -11593,7 +11453,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:495541",
@@ -11644,7 +11504,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:495540",
@@ -11695,7 +11555,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4169849",
@@ -11742,7 +11602,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4169848",
@@ -11789,7 +11649,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -11833,7 +11693,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4379399",
@@ -11888,7 +11748,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4379398",
@@ -11943,7 +11803,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3905049",
@@ -11984,7 +11844,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3905048",
@@ -12025,7 +11885,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3905047",
@@ -12066,7 +11926,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4378958",
@@ -12115,7 +11975,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4378957",
@@ -12164,7 +12024,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:1143849",
@@ -12211,7 +12071,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4378330",
@@ -12261,7 +12121,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4043321",
@@ -12321,7 +12181,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4043320",
@@ -12381,7 +12241,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4043319",
@@ -12441,7 +12301,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4043318",
@@ -12501,7 +12361,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4043317",
@@ -12561,7 +12421,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3436463",
@@ -12609,7 +12469,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3436462",
@@ -12657,7 +12517,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3268631",
@@ -12704,7 +12564,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3268630",
@@ -12751,7 +12611,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3268629",
@@ -12798,7 +12658,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4371264",
@@ -12847,7 +12707,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4371263",
@@ -12896,7 +12756,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370016",
@@ -12952,7 +12812,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370015",
@@ -13008,7 +12868,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370014",
@@ -13064,7 +12924,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370013",
@@ -13120,7 +12980,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370012",
@@ -13176,7 +13036,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4370011",
@@ -13232,7 +13092,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4257387",
@@ -13284,7 +13144,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4257386",
@@ -13336,7 +13196,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4364248",
@@ -13381,7 +13241,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4364247",
@@ -13430,7 +13290,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4364246",
@@ -13479,7 +13339,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:31+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4364032",
@@ -13541,7 +13401,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4363744",
@@ -13587,7 +13447,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4363743",
@@ -13633,172 +13493,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
-  },
-  {
-    "id": "wttj:4246562",
-    "title": "Software & Analytics Engineer",
-    "company": "Resilience Care",
-    "company_slug": "resilience",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-11-01T08:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/resilience/jobs/analytics-software-engineer_paris?o=RC_pZ69lWN",
-    "source": "wttj",
-    "stack": [
-      "FastAPI",
-      "Git",
-      "PostgreSQL",
-      "DBT",
-      "Flask",
-      "Django",
-      "SQL",
-      "Jupyter",
-      "Python"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Communication",
-      "Gitflow",
-      "Collaboration et travail d'équipe"
-    ],
-    "description": "🏨 The company\nResilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care.\nWe build remote monitoring solutions in oncology, gastroenterology and psychiatry, powered by ePRO collection and AI techniques. Our platform helps care teams detect side effects early for continuous and proactive care, while our patient app helps people track and manage symptoms with tailored resources.\nOur solutions optimize care pathways, enrich continuous patient understanding, and accelerate clinical research through the collection, structuring and detailed analysis of real‑world data. Today, our solutions are deployed in routine care for 35,000 patients across 200+ healthcare institutions, and also support around twenty academic and industry clinical studies.\nWe put data at the service of care and therapeutic innovation, with the ambition to enable every patient to benefit from personalized medicine.\n\n📝 Your role\nIn a nutshell: You join the Data & Analytics team to build and scale key technical foundations (backend + modern data stack) so data is reliable, usable and accessible for clinical, research and business teams.\nYour impact: Increase delivery speed and trust in insights by improving automation, quality and documentation—and by ensuring metrics are consistently defined and reused.\nYour day-to-day:\n• Build backend features for our Research Data Platform (Python/FastAPI, PostgreSQL).\n\n• Build & maintain dbt models (business logic, tests, docs, repo standards) to keep the data model robust for Self-Service analytics.\n\n• Work closely with internal users (Research/Clinical/Business) to iterate fast and deliver value.\n\n• Participate in code reviews, technical design, and continuous improvement of engineering standards.\n\n• Support the team to deliver BI solutions such as dashboards and/or business analysis\n\n• Contribute to metrics governance via a semantic layer (e.g., Cube.js) to align KPIs.\n\n• Turn recurring manual work (reporting, quality triage, source onboarding) into reliable tooling, leveraging AI responsibly.\n\n✨ Your team\n• Your future teammates: Anna - Analytics Engineer\n\nShe recently joined the team and is already growing fast on our stack and data model. She'll be your closest day-to-day teammate, and part of the deal is that the three of us level each other up.\n• Your manager: Jean-Baptiste - Analytics Lead\n\n“We'll work together closely: my role is to find technical solutions with the Product and Platform engineering teams to answer data-related business problems, and I stay a hands-on contributor — you won't be alone in the code. I value relationships built on honesty and trust, and I really enjoy working with curious people who are always eager to learn and to help. I'm based in Biarritz and have a lot of fun doing triathlon”\n• Team’s extra: A small team of three, with direct exposure to product, research and clinical questions. Regular team time in Biarritz — seminars, team meetings, surfing, hiking and every possible Basque country cliché.\n\n👤 What we are looking for\n• ⚙️ You are the right person if you can:\n• Ship production-grade Python (tests, code quality, reviews, CI).\n\n• Build and maintain backend APIs (FastAPI/Flask/Django or equivalent).\n\n• Data modeling with advanced SQL to deliver production dbt models.\n\n• Use AI tools as a multiplier while keeping strong engineering ownership.\n\n• Deploy and operate what you build (containers, environments, CI/CD).\n\n• Implement data tests/alerting and troubleshoot data quality issues.\n\n• 🙂 You are the right person if you have:\n• A structured, detail-oriented approach and a bias for automation.\n\n• Strong collaboration skills across technical and non-technical partners.\n\n• Pragmatism: prioritizing impact and maintainability.\n\n• Ownership, autonomy and accountability.\n\n• Curiosity and a continuous-learning mindset.\n\n• Clear communication and a solution-oriented attitude.\n\n• 📃 You are the ",
-    "description_excerpt": "🏨 The company\nResilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care.\nWe build remote monitoring solutions in oncology, gastroenterology and psychiatry, powered by ePRO collection and AI techniques. Our platform helps care teams…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/10f93d16-2bdb-4ffb-bc60-fb44102924c3?utm_source=ZeqyWX1ye9 ",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "RTT / Jour de repos",
-      "Plan d’achat d’actions / BSPCE / Stock options"
-    ],
-    "benefits_count": 10,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
-  },
-  {
-    "id": "wttj:4246561",
-    "title": "Software & Analytics Engineer",
-    "company": "Resilience Care",
-    "company_slug": "resilience",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-11-01T08:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/resilience/jobs/analytics-software-engineer_paris?o=RC_pZ69lWN",
-    "source": "wttj",
-    "stack": [
-      "FastAPI",
-      "Git",
-      "PostgreSQL",
-      "DBT",
-      "Flask",
-      "Django",
-      "SQL",
-      "Jupyter",
-      "Python"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Communication",
-      "Gitflow",
-      "Collaboration et travail d'équipe"
-    ],
-    "description": "🏨 The company\nResilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care.\nWe build remote monitoring solutions in oncology, gastroenterology and psychiatry, powered by ePRO collection and AI techniques. Our platform helps care teams detect side effects early for continuous and proactive care, while our patient app helps people track and manage symptoms with tailored resources.\nOur solutions optimize care pathways, enrich continuous patient understanding, and accelerate clinical research through the collection, structuring and detailed analysis of real‑world data. Today, our solutions are deployed in routine care for 35,000 patients across 200+ healthcare institutions, and also support around twenty academic and industry clinical studies.\nWe put data at the service of care and therapeutic innovation, with the ambition to enable every patient to benefit from personalized medicine.\n\n📝 Your role\nIn a nutshell: You join the Data & Analytics team to build and scale key technical foundations (backend + modern data stack) so data is reliable, usable and accessible for clinical, research and business teams.\nYour impact: Increase delivery speed and trust in insights by improving automation, quality and documentation—and by ensuring metrics are consistently defined and reused.\nYour day-to-day:\n• Build backend features for our Research Data Platform (Python/FastAPI, PostgreSQL).\n\n• Build & maintain dbt models (business logic, tests, docs, repo standards) to keep the data model robust for Self-Service analytics.\n\n• Work closely with internal users (Research/Clinical/Business) to iterate fast and deliver value.\n\n• Participate in code reviews, technical design, and continuous improvement of engineering standards.\n\n• Support the team to deliver BI solutions such as dashboards and/or business analysis\n\n• Contribute to metrics governance via a semantic layer (e.g., Cube.js) to align KPIs.\n\n• Turn recurring manual work (reporting, quality triage, source onboarding) into reliable tooling, leveraging AI responsibly.\n\n✨ Your team\n• Your future teammates: Anna - Analytics Engineer\n\nShe recently joined the team and is already growing fast on our stack and data model. She'll be your closest day-to-day teammate, and part of the deal is that the three of us level each other up.\n• Your manager: Jean-Baptiste - Analytics Lead\n\n“We'll work together closely: my role is to find technical solutions with the Product and Platform engineering teams to answer data-related business problems, and I stay a hands-on contributor — you won't be alone in the code. I value relationships built on honesty and trust, and I really enjoy working with curious people who are always eager to learn and to help. I'm based in Biarritz and have a lot of fun doing triathlon”\n• Team’s extra: A small team of three, with direct exposure to product, research and clinical questions. Regular team time in Biarritz — seminars, team meetings, surfing, hiking and every possible Basque country cliché.\n\n👤 What we are looking for\n• ⚙️ You are the right person if you can:\n• Ship production-grade Python (tests, code quality, reviews, CI).\n\n• Build and maintain backend APIs (FastAPI/Flask/Django or equivalent).\n\n• Data modeling with advanced SQL to deliver production dbt models.\n\n• Use AI tools as a multiplier while keeping strong engineering ownership.\n\n• Deploy and operate what you build (containers, environments, CI/CD).\n\n• Implement data tests/alerting and troubleshoot data quality issues.\n\n• 🙂 You are the right person if you have:\n• A structured, detail-oriented approach and a bias for automation.\n\n• Strong collaboration skills across technical and non-technical partners.\n\n• Pragmatism: prioritizing impact and maintainability.\n\n• Ownership, autonomy and accountability.\n\n• Curiosity and a continuous-learning mindset.\n\n• Clear communication and a solution-oriented attitude.\n\n• 📃 You are the ",
-    "description_excerpt": "🏨 The company\nResilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care.\nWe build remote monitoring solutions in oncology, gastroenterology and psychiatry, powered by ePRO collection and AI techniques. Our platform helps care teams…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/10f93d16-2bdb-4ffb-bc60-fb44102924c3?utm_source=ZeqyWX1ye9 ",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "RTT / Jour de repos",
-      "Plan d’achat d’actions / BSPCE / Stock options"
-    ],
-    "benefits_count": 10,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
-  },
-  {
-    "id": "wttj:4246560",
-    "title": "Software & Analytics Engineer",
-    "company": "Resilience Care",
-    "company_slug": "resilience",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-11-01T08:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/resilience/jobs/analytics-software-engineer_paris?o=RC_pZ69lWN",
-    "source": "wttj",
-    "stack": [
-      "FastAPI",
-      "Git",
-      "PostgreSQL",
-      "DBT",
-      "Flask",
-      "Django",
-      "SQL",
-      "Jupyter",
-      "Python"
-    ],
-    "soft_skills": [
-      "Autonomie",
-      "Communication",
-      "Gitflow",
-      "Collaboration et travail d'équipe"
-    ],
-    "description": "🏨 The company\nResilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care.\nWe build remote monitoring solutions in oncology, gastroenterology and psychiatry, powered by ePRO collection and AI techniques. Our platform helps care teams detect side effects early for continuous and proactive care, while our patient app helps people track and manage symptoms with tailored resources.\nOur solutions optimize care pathways, enrich continuous patient understanding, and accelerate clinical research through the collection, structuring and detailed analysis of real‑world data. Today, our solutions are deployed in routine care for 35,000 patients across 200+ healthcare institutions, and also support around twenty academic and industry clinical studies.\nWe put data at the service of care and therapeutic innovation, with the ambition to enable every patient to benefit from personalized medicine.\n\n📝 Your role\nIn a nutshell: You join the Data & Analytics team to build and scale key technical foundations (backend + modern data stack) so data is reliable, usable and accessible for clinical, research and business teams.\nYour impact: Increase delivery speed and trust in insights by improving automation, quality and documentation—and by ensuring metrics are consistently defined and reused.\nYour day-to-day:\n• Build backend features for our Research Data Platform (Python/FastAPI, PostgreSQL).\n\n• Build & maintain dbt models (business logic, tests, docs, repo standards) to keep the data model robust for Self-Service analytics.\n\n• Work closely with internal users (Research/Clinical/Business) to iterate fast and deliver value.\n\n• Participate in code reviews, technical design, and continuous improvement of engineering standards.\n\n• Support the team to deliver BI solutions such as dashboards and/or business analysis\n\n• Contribute to metrics governance via a semantic layer (e.g., Cube.js) to align KPIs.\n\n• Turn recurring manual work (reporting, quality triage, source onboarding) into reliable tooling, leveraging AI responsibly.\n\n✨ Your team\n• Your future teammates: Anna - Analytics Engineer\n\nShe recently joined the team and is already growing fast on our stack and data model. She'll be your closest day-to-day teammate, and part of the deal is that the three of us level each other up.\n• Your manager: Jean-Baptiste - Analytics Lead\n\n“We'll work together closely: my role is to find technical solutions with the Product and Platform engineering teams to answer data-related business problems, and I stay a hands-on contributor — you won't be alone in the code. I value relationships built on honesty and trust, and I really enjoy working with curious people who are always eager to learn and to help. I'm based in Biarritz and have a lot of fun doing triathlon”\n• Team’s extra: A small team of three, with direct exposure to product, research and clinical questions. Regular team time in Biarritz — seminars, team meetings, surfing, hiking and every possible Basque country cliché.\n\n👤 What we are looking for\n• ⚙️ You are the right person if you can:\n• Ship production-grade Python (tests, code quality, reviews, CI).\n\n• Build and maintain backend APIs (FastAPI/Flask/Django or equivalent).\n\n• Data modeling with advanced SQL to deliver production dbt models.\n\n• Use AI tools as a multiplier while keeping strong engineering ownership.\n\n• Deploy and operate what you build (containers, environments, CI/CD).\n\n• Implement data tests/alerting and troubleshoot data quality issues.\n\n• 🙂 You are the right person if you have:\n• A structured, detail-oriented approach and a bias for automation.\n\n• Strong collaboration skills across technical and non-technical partners.\n\n• Pragmatism: prioritizing impact and maintainability.\n\n• Ownership, autonomy and accountability.\n\n• Curiosity and a continuous-learning mindset.\n\n• Clear communication and a solution-oriented attitude.\n\n• 📃 You are the ",
-    "description_excerpt": "🏨 The company\nResilience Care is a leading medical remote monitoring player and a clinical research partner. Founded in France in 2021, our mission is simple: improve patient care.\nWe build remote monitoring solutions in oncology, gastroenterology and psychiatry, powered by ePRO collection and AI techniques. Our platform helps care teams…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/Resilience%20Care/10f93d16-2bdb-4ffb-bc60-fb44102924c3?utm_source=ZeqyWX1ye9 ",
-    "ats": "kombo",
-    "logo": "https://cdn-images.welcometothejungle.com/Rc54Awdke3Iz1p-XsknzmWoRBt_uQzdBKBcam3TiN2A/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MzMzLzE2MTM2NS9hYjVjYjI1Ni0zZGVmLTQyZWMtYTFiZi0wMzNhZTViNzFhZmYucG5n",
-    "benefits_preview": [
-      "Horaires de travail flexibles",
-      "RTT / Jour de repos",
-      "Plan d’achat d’actions / BSPCE / Stock options"
-    ],
-    "benefits_count": 10,
-    "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3067550",
@@ -13837,7 +13532,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3067549",
@@ -13876,7 +13571,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3067548",
@@ -13915,7 +13610,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3067547",
@@ -13954,7 +13649,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3067546",
@@ -13993,7 +13688,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3067545",
@@ -14032,7 +13727,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3588428",
@@ -14078,7 +13773,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3588427",
@@ -14124,7 +13819,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3588426",
@@ -14170,7 +13865,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3882426",
@@ -14217,7 +13912,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4352486",
@@ -14292,7 +13987,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4342537",
@@ -14346,7 +14041,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4342536",
@@ -14400,7 +14095,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4350141",
@@ -14445,7 +14140,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4350140",
@@ -14490,7 +14185,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4350139",
@@ -14535,7 +14230,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4350138",
@@ -14581,7 +14276,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4350137",
@@ -14627,7 +14322,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4350136",
@@ -14673,7 +14368,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4331105",
@@ -14719,7 +14414,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4331104",
@@ -14780,7 +14475,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4331099",
@@ -14826,7 +14521,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4029006",
@@ -14871,7 +14566,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4028989",
@@ -14914,7 +14609,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4029004",
@@ -14957,7 +14652,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4249842",
@@ -14996,7 +14691,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4249841",
@@ -15035,7 +14730,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4249840",
@@ -15074,7 +14769,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4249839",
@@ -15113,7 +14808,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4249838",
@@ -15152,7 +14847,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:4249837",
@@ -15191,7 +14886,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   },
   {
     "id": "wttj:3800828",
@@ -15244,6 +14939,6 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-24T12:31:32+00:00"
+    "enriched_at": "2026-12-25T12:17:01+00:00"
   }
 ]
