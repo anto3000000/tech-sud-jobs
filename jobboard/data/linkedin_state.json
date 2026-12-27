@@ -1,5 +1,5 @@
 {
-  "last_generated_date": "2026-12-26",
+  "last_generated_date": "2026-12-27",
   "bucket_last_used": {
     "eng-13": "2026-12-21",
     "eng-06": "2026-12-20",
@@ -9,7 +9,7 @@
     "data-13": "2026-12-10",
     "data-06": "2026-12-14",
     "data-83": "2026-12-22",
-    "data-paca": "2026-12-07",
+    "data-paca": "2026-12-27",
     "data-84": "2026-12-08",
     "product-13": "2026-12-13",
     "tech-adjacent-13": "2026-12-16",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "schneider-electric-ingenieur-full-stack-f-h-5475e8": "2026-12-12",
-    "thales-ingenieur-developpement-logiciel-f-h-696e5f": "2026-12-12",
-    "thales-ingenieur-etudes-developpement-hardware-f-h-a583ed": "2026-12-12",
-    "schneider-electric-technicien-tests-et-reparation-en-electronique-h-f-827be5": "2026-12-12",
-    "sopra-steria-developpeur-euse-experimente-e-java-angular-sophia-antipo-fa8644": "2026-12-12",
     "thales-senior-software-engineer-ingenieur-senior-en-developpement-de-l-cffbd6": "2026-12-13",
     "capgemini-developpeuse-developpeur-aveva-nucleaire-a89e6d": "2026-12-13",
     "scalian-developpeur-full-stack-h-f-dce985": "2026-12-13",
@@ -98,7 +93,12 @@
     "scalian-chef-de-projet-it-f-h-341c46": "2026-12-26",
     "scalian-consultant-amoa-conduite-du-changement-erp-h-f-0868f0": "2026-12-26",
     "la-securite-sociale-technicien-infrastructures-materiel-logiciel-h-f-f9e3e1": "2026-12-26",
-    "mc2i-consultant-e-transformation-digitale-naval-defense-toulon-h-f-746e57": "2026-12-26"
+    "mc2i-consultant-e-transformation-digitale-naval-defense-toulon-h-f-746e57": "2026-12-26",
+    "sopra-steria-business-analyst-aix-en-provence-5018f0": "2026-12-27",
+    "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-523d58": "2026-12-27",
+    "groupe-sii-data-analyst-f-h-14024a": "2026-12-27",
+    "bpce-solutions-informatiques-data-engineer-f-h-c8575d": "2026-12-27",
+    "nexton-data-analyst-gcp-power-bi-h-f-d039bb": "2026-12-27"
   },
   "last_published_date": "2026-12-26"
 }
