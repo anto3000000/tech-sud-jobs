@@ -1,8 +1,8 @@
 {
-  "last_generated_date": "2026-12-27",
+  "last_generated_date": "2026-12-28",
   "bucket_last_used": {
     "eng-13": "2026-12-21",
-    "eng-06": "2026-12-20",
+    "eng-06": "2026-12-28",
     "eng-83": "2026-12-23",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-25",
@@ -20,16 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "thales-senior-software-engineer-ingenieur-senior-en-developpement-de-l-cffbd6": "2026-12-13",
-    "capgemini-developpeuse-developpeur-aveva-nucleaire-a89e6d": "2026-12-13",
-    "scalian-developpeur-full-stack-h-f-dce985": "2026-12-13",
-    "thales-ingenieur-developpement-logiciel-embarque-pour-l-iot-f-h-144edb": "2026-12-13",
-    "technicatome-ingenieur-developpement-et-integration-de-protocoles-de-c-926ddc": "2026-12-13",
-    "ponant-explorations-destination-product-operations-officer-h-f-cb34db": "2026-12-13",
-    "amazon-station-process-excellence-manager-process-excellence-75b27b": "2026-12-13",
-    "thales-product-manager-dae105": "2026-12-13",
-    "thales-product-owner-krypton-f-h-060bc2": "2026-12-13",
-    "meritis-product-owner-cro-h-f-81bb6e": "2026-12-13",
     "meritis-developpeur-backend-ia-generative-h-f-0626cd": "2026-12-14",
     "schneider-electric-data-analyst-pilotage-des-activites-services-f-h-4fea8c": "2026-12-14",
     "meritis-ingenieur-business-analyst-h-f-becb64": "2026-12-14",
@@ -98,7 +88,12 @@
     "sopra-steria-data-ingenieur-e-snowflake-experimente-e-developpement-re-523d58": "2026-12-27",
     "groupe-sii-data-analyst-f-h-14024a": "2026-12-27",
     "bpce-solutions-informatiques-data-engineer-f-h-c8575d": "2026-12-27",
-    "nexton-data-analyst-gcp-power-bi-h-f-d039bb": "2026-12-27"
+    "nexton-data-analyst-gcp-power-bi-h-f-d039bb": "2026-12-27",
+    "atos-developpeur-full-stack-java-h-f-9d41c5": "2026-12-28",
+    "smile-ingenieur-developpement-logiciel-embarque-c-yocto-h-f-cannes-30f581": "2026-12-28",
+    "schneider-electric-ingenieur-full-stack-f-h-5475e8": "2026-12-28",
+    "capgemini-developpeuse-developpeur-cpp-475b7e": "2026-12-28",
+    "thales-ingenieur-developpement-logiciel-f-h-696e5f": "2026-12-28"
   },
   "last_published_date": "2026-12-27"
 }
