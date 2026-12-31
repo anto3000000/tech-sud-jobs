@@ -1,9 +1,9 @@
 {
-  "last_generated_date": "2026-12-30",
+  "last_generated_date": "2026-12-31",
   "bucket_last_used": {
     "eng-13": "2026-12-29",
     "eng-06": "2026-12-28",
-    "eng-83": "2026-12-23",
+    "eng-83": "2026-12-31",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-25",
     "data-13": "2026-12-10",
@@ -20,16 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "phenix-customer-success-manager-marseille-43ca14": "2026-12-16",
-    "sopra-steria-consultant-e-fonctionnel-le-oracle-aix-en-provence-a832c3": "2026-12-16",
-    "the-product-crew-tech-recruiter-engineering-ai-product-71bc14": "2026-12-16",
-    "media-start-growth-marketer-c3a4e4": "2026-12-16",
-    "sopra-steria-chef-fe-de-projet-technique-infrastructure-cloud-aix-en-p-6e8672": "2026-12-16",
-    "naval-group-fr-developpeur-cpp-et-csharp-simulateurs-h-f-930fb4": "2026-12-16",
-    "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-cb2ece": "2026-12-16",
-    "naval-group-fr-developpeur-logiciel-h-f-32eccc": "2026-12-16",
-    "capgemini-developpeuse-developpeur-java-6be6aa": "2026-12-16",
-    "la-bellenergie-backend-developer-h-f-fdebce": "2026-12-16",
     "groupe-sii-chef-de-projet-it-senior-delivery-manager-f-h-f2a2e1": "2026-12-17",
     "phenix-customer-success-manager-nice-e24456": "2026-12-17",
     "nalios-france-consultant-e-fonctionnel-odoo-69a267": "2026-12-17",
@@ -98,7 +88,12 @@
     "meritis-chef-de-projet-infrastructure-h-f-11c620": "2026-12-30",
     "artelia-chef-cheffe-de-projet-ferroviaire-moe-signalisation-argos-e3eb42": "2026-12-30",
     "scalian-consultant-it-airtable-low-code-automatisation-f-h-ca116b": "2026-12-30",
-    "scalian-consultant-it-architecture-solutions-cloud-ia-f-h-6b2238": "2026-12-30"
+    "scalian-consultant-it-architecture-solutions-cloud-ia-f-h-6b2238": "2026-12-30",
+    "naval-group-fr-developpeur-logiciel-digital-academie-h-f-9db7e0": "2026-12-31",
+    "cs-ingenieur-e-developpement-logiciel-cpp-defense-securite-toulon-f57227": "2026-12-31",
+    "thales-ingenieur-developpeur-java-h-f-d76b17": "2026-12-31",
+    "naval-group-fr-tech-lead-developpeur-logiciel-h-f-5d27c1": "2026-12-31",
+    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-31"
   },
   "last_published_date": "2026-12-30"
 }
