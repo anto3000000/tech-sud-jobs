@@ -19,7 +19,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2026-12-31T10:00:00.000+01:00",
+    "published_at": "2027-01-01T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -54,7 +54,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3878399",
@@ -76,7 +76,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2026-12-31T10:00:00.000+01:00",
+    "published_at": "2027-01-01T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -111,7 +111,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3849070",
@@ -136,7 +136,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2026-12-31T10:00:00.000+01:00",
+    "published_at": "2027-01-01T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -176,7 +176,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3849069",
@@ -201,7 +201,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2026-12-31T10:00:00.000+01:00",
+    "published_at": "2027-01-01T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -241,7 +241,361 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4451655",
+    "title": "Software Engineer Fullstack - Cross-functional Team H/F",
+    "company": "Dougs",
+    "company_slug": "dougs",
+    "city": "Bron",
+    "cities": [
+      "Bron"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "45000–55000 EUR",
+    "experience_min_years": null,
+    "published_at": "2027-01-01T04:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/software-engineer-fullstack-cross-functional-team-h-f_bron_DOUGS_z4xoDbO?o=DOUGS_z4xoDbO",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française. Aujourd’hui, nous sommes plus de 900 à accompagner plus de 50 000 entrepreneurs, avec notre propre outil et des équipes qui les conseillent en comptabilité, en paie, en droit et en fiscalité.\n\nEt ça se construit ensemble. Quand une tâche fait perdre du temps à l’équipe compta, une comptable s’assoit avec l’équipe tech et lui montre où ça coince. Chaque saisie supprimée, c’est du temps retrouvé pour appeler une cliente qui hésite à embaucher.\n\nEt dans l’équipe que tu rejoindras, sur quoi vas-tu travailler ?\n\nDescriptif du poste\n🚀 Ton futur poste \nNous travaillons sur une stack moderne et flexible (comme notre solution, nos équipes, notre travail …) aujourd’hui constituée d’Angular et Node.js (TypeScript). Nous hébergeons tous ces services sur GCP.\nTu feras partie d’une équipe de développeurs étroitement liée à l’équipe d’Operation Specialist dont le job est d’optimiser les processus métiers (comptabilité, juridique, social, …). Concrètement, tu amélioreras la vie de nos collaborateurs en développant les processus imaginés par les Opération specialist.\nTu es curieux, force de proposition et la qualité est au cœur de tes valeurs. Tout cela sur la partie technique mais aussi sur la partie métier, alors rejoins-nous !\nDevenir ultra efficaces de ouf grâce à l'IA\nChez Dougs, on a une ambition claire : devenir ultra efficaces de ouf grâce à l'IA — à juste dose, intelligemment. Pas de buzzword, pas de gadget : on explore et on outille (agents, assistants de code, automatisation des tâches chiantes) pour se concentrer sur ce qui compte vraiment — la logique métier, l'architecture, la qualité du code. Tu seras accompagné·e pour monter en compétence là-dessus, sans être lâché·e seul·e face à un outil, et sans qu'on te pousse à tout déléguer sans réfléchir. Si tu es curieux·se de ces sujets et que tu as envie de participer à définir le juste dosage plutôt que de suivre une doctrine imposée, tu vas kiffer.\nTu seras responsable de :\n• Développer en respectant les pratiques de qualité, résilience, performance et scalabilité\n\n• Être force de proposition pour challenger et apporter des axes d’amélioration sur le produit et les process imaginés par l’équipe d’Operation specialist.\n\n• Contribuer à l’amélioration de notre stack technique et à l’organisation de l’équipe\n\n• Participer au recrutement de tes futurs collègues lors des reviews de tests et des échanges.\n\n• Faire de la veille technologique et prendre des initiatives d’amélioration de la stack\n\nProfil recherché\n🚀 Et toi dans tout ça ? \n• Tu es software Engineer depuis 2 ans avec une bonne expérience de NODE JS (Typescript)\n\n• Tu connais Angular\n\n• Tu maîtrises le langage SQL\n\n• Tu penses que le relationnel, le travail d’équipe et le management positif sont les clés de la réussite ?\n\n• Tu as envie d’avoir un impact important dans l’aventure Dougs ?\n\n• Connaissance et pratique des méthodes Agile.\n\n• Aptitude à travailler en équipe.\n\n• Tu souhaites pratiquer le DDD et le Clean Code ainsi que les pratiques de code contemporaines ?\n\nRejoins-nous !\n\nPrécisions du poste : \nDans nos locaux, en télétravail partiel ou à 100 %, tout est possible !\nLes locaux se situent à Bron collé à Lyon. Facilement accessible en transport en commun, arrêt de tram T5 Parc du Chêne, Bus 52, Bus ZI7… Bref de quoi faire…\nAdresse : 32 Rue du 35ème Régiment d’Aviation 69500 Bron\nPoste ouvert aux personnes en situation d’handicap\nType d'emploi : Temps plein, CDI\nRémunération : 45 000,00€ à 55 000,00€ par an\n\nDéroulement des entretiens\n• 1er entretien visio avec Emilie, Head Of Talent\n\n• 2ème entretien visio avec Amandine ou Yohann, Engineering manager et un de tes futur Lead Dev\n\n• Un tes",
+    "description_excerpt": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française.…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://careers.dougs.fr/jobs/8957212-software-engineer-fullstack-cross-functional-team-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/mCgq5xoGK5ca7MIZdr38SZpWWZK0gzaIqRbRlrtWqRc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83MzQ5LzE1NzE5Mi9mMWVhMDg5Ni1mODRhLTQ2OTEtYWZjMi02YjdiMzcwYzUyODAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4451654",
+    "title": "Software Engineer Fullstack - Cross-functional Team H/F",
+    "company": "Dougs",
+    "company_slug": "dougs",
+    "city": "Bron",
+    "cities": [
+      "Bron"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "45000–55000 EUR",
+    "experience_min_years": null,
+    "published_at": "2027-01-01T04:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/software-engineer-fullstack-cross-functional-team-h-f_bron_DOUGS_z4xoDbO?o=DOUGS_z4xoDbO",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française. Aujourd’hui, nous sommes plus de 900 à accompagner plus de 50 000 entrepreneurs, avec notre propre outil et des équipes qui les conseillent en comptabilité, en paie, en droit et en fiscalité.\n\nEt ça se construit ensemble. Quand une tâche fait perdre du temps à l’équipe compta, une comptable s’assoit avec l’équipe tech et lui montre où ça coince. Chaque saisie supprimée, c’est du temps retrouvé pour appeler une cliente qui hésite à embaucher.\n\nEt dans l’équipe que tu rejoindras, sur quoi vas-tu travailler ?\n\nDescriptif du poste\n🚀 Ton futur poste \nNous travaillons sur une stack moderne et flexible (comme notre solution, nos équipes, notre travail …) aujourd’hui constituée d’Angular et Node.js (TypeScript). Nous hébergeons tous ces services sur GCP.\nTu feras partie d’une équipe de développeurs étroitement liée à l’équipe d’Operation Specialist dont le job est d’optimiser les processus métiers (comptabilité, juridique, social, …). Concrètement, tu amélioreras la vie de nos collaborateurs en développant les processus imaginés par les Opération specialist.\nTu es curieux, force de proposition et la qualité est au cœur de tes valeurs. Tout cela sur la partie technique mais aussi sur la partie métier, alors rejoins-nous !\nDevenir ultra efficaces de ouf grâce à l'IA\nChez Dougs, on a une ambition claire : devenir ultra efficaces de ouf grâce à l'IA — à juste dose, intelligemment. Pas de buzzword, pas de gadget : on explore et on outille (agents, assistants de code, automatisation des tâches chiantes) pour se concentrer sur ce qui compte vraiment — la logique métier, l'architecture, la qualité du code. Tu seras accompagné·e pour monter en compétence là-dessus, sans être lâché·e seul·e face à un outil, et sans qu'on te pousse à tout déléguer sans réfléchir. Si tu es curieux·se de ces sujets et que tu as envie de participer à définir le juste dosage plutôt que de suivre une doctrine imposée, tu vas kiffer.\nTu seras responsable de :\n• Développer en respectant les pratiques de qualité, résilience, performance et scalabilité\n\n• Être force de proposition pour challenger et apporter des axes d’amélioration sur le produit et les process imaginés par l’équipe d’Operation specialist.\n\n• Contribuer à l’amélioration de notre stack technique et à l’organisation de l’équipe\n\n• Participer au recrutement de tes futurs collègues lors des reviews de tests et des échanges.\n\n• Faire de la veille technologique et prendre des initiatives d’amélioration de la stack\n\nProfil recherché\n🚀 Et toi dans tout ça ? \n• Tu es software Engineer depuis 2 ans avec une bonne expérience de NODE JS (Typescript)\n\n• Tu connais Angular\n\n• Tu maîtrises le langage SQL\n\n• Tu penses que le relationnel, le travail d’équipe et le management positif sont les clés de la réussite ?\n\n• Tu as envie d’avoir un impact important dans l’aventure Dougs ?\n\n• Connaissance et pratique des méthodes Agile.\n\n• Aptitude à travailler en équipe.\n\n• Tu souhaites pratiquer le DDD et le Clean Code ainsi que les pratiques de code contemporaines ?\n\nRejoins-nous !\n\nPrécisions du poste : \nDans nos locaux, en télétravail partiel ou à 100 %, tout est possible !\nLes locaux se situent à Bron collé à Lyon. Facilement accessible en transport en commun, arrêt de tram T5 Parc du Chêne, Bus 52, Bus ZI7… Bref de quoi faire…\nAdresse : 32 Rue du 35ème Régiment d’Aviation 69500 Bron\nPoste ouvert aux personnes en situation d’handicap\nType d'emploi : Temps plein, CDI\nRémunération : 45 000,00€ à 55 000,00€ par an\n\nDéroulement des entretiens\n• 1er entretien visio avec Emilie, Head Of Talent\n\n• 2ème entretien visio avec Amandine ou Yohann, Engineering manager et un de tes futur Lead Dev\n\n• Un tes",
+    "description_excerpt": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française.…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://careers.dougs.fr/jobs/8957212-software-engineer-fullstack-cross-functional-team-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/mCgq5xoGK5ca7MIZdr38SZpWWZK0gzaIqRbRlrtWqRc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83MzQ5LzE1NzE5Mi9mMWVhMDg5Ni1mODRhLTQ2OTEtYWZjMi02YjdiMzcwYzUyODAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4451653",
+    "title": "Software Engineer Fullstack - Cross-functional Team H/F",
+    "company": "Dougs",
+    "company_slug": "dougs",
+    "city": "Bron",
+    "cities": [
+      "Bron"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "45000–55000 EUR",
+    "experience_min_years": null,
+    "published_at": "2027-01-01T04:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/software-engineer-fullstack-cross-functional-team-h-f_bron_DOUGS_z4xoDbO?o=DOUGS_z4xoDbO",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française. Aujourd’hui, nous sommes plus de 900 à accompagner plus de 50 000 entrepreneurs, avec notre propre outil et des équipes qui les conseillent en comptabilité, en paie, en droit et en fiscalité.\n\nEt ça se construit ensemble. Quand une tâche fait perdre du temps à l’équipe compta, une comptable s’assoit avec l’équipe tech et lui montre où ça coince. Chaque saisie supprimée, c’est du temps retrouvé pour appeler une cliente qui hésite à embaucher.\n\nEt dans l’équipe que tu rejoindras, sur quoi vas-tu travailler ?\n\nDescriptif du poste\n🚀 Ton futur poste \nNous travaillons sur une stack moderne et flexible (comme notre solution, nos équipes, notre travail …) aujourd’hui constituée d’Angular et Node.js (TypeScript). Nous hébergeons tous ces services sur GCP.\nTu feras partie d’une équipe de développeurs étroitement liée à l’équipe d’Operation Specialist dont le job est d’optimiser les processus métiers (comptabilité, juridique, social, …). Concrètement, tu amélioreras la vie de nos collaborateurs en développant les processus imaginés par les Opération specialist.\nTu es curieux, force de proposition et la qualité est au cœur de tes valeurs. Tout cela sur la partie technique mais aussi sur la partie métier, alors rejoins-nous !\nDevenir ultra efficaces de ouf grâce à l'IA\nChez Dougs, on a une ambition claire : devenir ultra efficaces de ouf grâce à l'IA — à juste dose, intelligemment. Pas de buzzword, pas de gadget : on explore et on outille (agents, assistants de code, automatisation des tâches chiantes) pour se concentrer sur ce qui compte vraiment — la logique métier, l'architecture, la qualité du code. Tu seras accompagné·e pour monter en compétence là-dessus, sans être lâché·e seul·e face à un outil, et sans qu'on te pousse à tout déléguer sans réfléchir. Si tu es curieux·se de ces sujets et que tu as envie de participer à définir le juste dosage plutôt que de suivre une doctrine imposée, tu vas kiffer.\nTu seras responsable de :\n• Développer en respectant les pratiques de qualité, résilience, performance et scalabilité\n\n• Être force de proposition pour challenger et apporter des axes d’amélioration sur le produit et les process imaginés par l’équipe d’Operation specialist.\n\n• Contribuer à l’amélioration de notre stack technique et à l’organisation de l’équipe\n\n• Participer au recrutement de tes futurs collègues lors des reviews de tests et des échanges.\n\n• Faire de la veille technologique et prendre des initiatives d’amélioration de la stack\n\nProfil recherché\n🚀 Et toi dans tout ça ? \n• Tu es software Engineer depuis 2 ans avec une bonne expérience de NODE JS (Typescript)\n\n• Tu connais Angular\n\n• Tu maîtrises le langage SQL\n\n• Tu penses que le relationnel, le travail d’équipe et le management positif sont les clés de la réussite ?\n\n• Tu as envie d’avoir un impact important dans l’aventure Dougs ?\n\n• Connaissance et pratique des méthodes Agile.\n\n• Aptitude à travailler en équipe.\n\n• Tu souhaites pratiquer le DDD et le Clean Code ainsi que les pratiques de code contemporaines ?\n\nRejoins-nous !\n\nPrécisions du poste : \nDans nos locaux, en télétravail partiel ou à 100 %, tout est possible !\nLes locaux se situent à Bron collé à Lyon. Facilement accessible en transport en commun, arrêt de tram T5 Parc du Chêne, Bus 52, Bus ZI7… Bref de quoi faire…\nAdresse : 32 Rue du 35ème Régiment d’Aviation 69500 Bron\nPoste ouvert aux personnes en situation d’handicap\nType d'emploi : Temps plein, CDI\nRémunération : 45 000,00€ à 55 000,00€ par an\n\nDéroulement des entretiens\n• 1er entretien visio avec Emilie, Head Of Talent\n\n• 2ème entretien visio avec Amandine ou Yohann, Engineering manager et un de tes futur Lead Dev\n\n• Un tes",
+    "description_excerpt": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française.…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://careers.dougs.fr/jobs/8957212-software-engineer-fullstack-cross-functional-team-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/mCgq5xoGK5ca7MIZdr38SZpWWZK0gzaIqRbRlrtWqRc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83MzQ5LzE1NzE5Mi9mMWVhMDg5Ni1mODRhLTQ2OTEtYWZjMi02YjdiMzcwYzUyODAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4451652",
+    "title": "Software Engineer - Squad Compta Engagement H/F",
+    "company": "Dougs",
+    "company_slug": "dougs",
+    "city": "Bron",
+    "cities": [
+      "Bron"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "50000–55000 EUR",
+    "experience_min_years": null,
+    "published_at": "2027-01-01T04:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/software-engineer-squad-compta-engagement-h-f_bron?o=DOUGS_3D0XxLb",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française. Aujourd’hui, nous sommes plus de 900 à accompagner plus de 50 000 entrepreneurs, avec notre propre outil et des équipes qui les conseillent en comptabilité, en paie, en droit et en fiscalité.\n\nEt ça se construit ensemble. Quand une tâche fait perdre du temps à l’équipe compta, une comptable s’assoit avec l’équipe tech et lui montre où ça coince. Chaque saisie supprimée, c’est du temps retrouvé pour appeler une cliente qui hésite à embaucher.\n\nEt dans l’équipe que tu rejoindras, sur quoi vas-tu travailler ?\n\nDescriptif du poste\n🚀 Rejoins la Squad Compta Engagement chez Dougs\nTu es passionné·e par le clean code, le travail en équipe et les produits à fort impact ? Tu veux contribuer à moderniser la comptabilité pour la rendre plus simple et plus humaine ? Le mantra simplifier la vie des entrepreneurs pour qu’ils réussissent résonne en toi ?\n👉 Ce poste est pour toi !\nChez Compta Engagement, on révolutionne la comptabilité avec une solution pensée pour simplifier la vie des entrepreneurs, mais aussi de nos collaborateurs comptables !\nNotre stack technique est moderne et en constante évolution :\n• 🧑‍💻 NestJS et PostgreSQL côté backend, Angular côté frontend.\n\n• ☁️ Infrastructure cloud GCP\n\n• 💠 Méthodo inspirée de Shape Up, adaptée à notre contexte\n\n🚀 Ton équipe\nTu rejoindras le Domaine Compta Core et plus précisément la Squad Compta Engagement, en charge de la comptabilité des plus grandes entreprises clientes chez Dougs : conformité, fiabilité, automatisation… que des sujets clés avec d’énormes impacts business et utilisateur.\n💡 En parlant de nos utilisateurs, chez Compta Engagement il y a aussi les équipes comptables en interne, idéal pour avoir accès à des explications ou des feedbacks. \nNos clients ne sont pas en reste car la Squad développe aussi des fonctionnalités pour nos plus de 35 000 clients (et en constante croissance).\nAvec qui travailleras-tu au quotidien ? \nLa Squad est aujourd’hui composée d’une PM (Valérie), de 2 SE (Alexis, Guillaume) et un Lead SE (Jonathan).\nEt aussi des collaborateurs au rôle transverse :\n• Marlène (Product Designer)\n\n• Baptiste et Nicolas (Expert Angular)\n\n• Valérie (Lead PM)\n\n• Sam et Lucas (Architectes)\n\n• Paloma (Lead Product Designer)\n\n• Alec (Engineering Manager)\n\n🚀 Tes missions\n• Concevoir, développer, tester et faire évoluer notre périmètre ;\n\n• Créer de nouvelles fonctionnalités robustes, lisibles et maintenables ;\n\n• Contribuer aux revues de code, proposer des améliorations produit et techniques ;\n\n• Veiller à la performance et à la scalabilité de la plateforme ;\n\n• Soutenir nos collaborateurs comptables au quotidien ;\n\n• Participer à la veille technologique, à l’amélioration continue de notre stack et de nos pratiques ;\n\n• Être actif·ve dans le recrutement de tes futur·es collègues.\n\nProfil recherché\n🚀 Et toi dans tout ça ? \n• Tu as au moins 5 ans d’expérience professionnelle en développement web, avec une solide maîtrise de NodeJS / TypeScript et PostgreSQL ;\n\n• Tu es curieux·se, capable de discuter avec des comptables avec leur langage (vulgarisation) pour comprendre leur besoin et vulgariser tes demandes ;\n\n• Tu crois à la force du collectif, à la bienveillance et au feedback constructif ;\n\n• Tu es autonome, mais tu aimes aussi faire du pair programming ;\n\n• Tu sais collaborer avec des profils variés (tech, produit, métier) ;\n\n• Tu veux pratiquer le DDD, Clean Code et des approches modernes ;\n\n• Tu considères que chaque problème a une solution simple ;\n\n🙌 Encore mieux si:\n• Tu as l’habitude de travailler dans un esprit start-up / scale-up en forte croissance ;\n\n• Tu connais déjà la comptabilité ;\n\n💙 Pourquoi nous rejoindre ?\nParce que Dougs c’est ",
+    "description_excerpt": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française.…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://careers.dougs.fr/jobs/8957226-software-engineer-squad-compta-engagement-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/mCgq5xoGK5ca7MIZdr38SZpWWZK0gzaIqRbRlrtWqRc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83MzQ5LzE1NzE5Mi9mMWVhMDg5Ni1mODRhLTQ2OTEtYWZjMi02YjdiMzcwYzUyODAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4451651",
+    "title": "Software Engineer - Squad Compta Engagement H/F",
+    "company": "Dougs",
+    "company_slug": "dougs",
+    "city": "Bron",
+    "cities": [
+      "Bron"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "50000–55000 EUR",
+    "experience_min_years": null,
+    "published_at": "2027-01-01T04:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/software-engineer-squad-compta-engagement-h-f_bron?o=DOUGS_3D0XxLb",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française. Aujourd’hui, nous sommes plus de 900 à accompagner plus de 50 000 entrepreneurs, avec notre propre outil et des équipes qui les conseillent en comptabilité, en paie, en droit et en fiscalité.\n\nEt ça se construit ensemble. Quand une tâche fait perdre du temps à l’équipe compta, une comptable s’assoit avec l’équipe tech et lui montre où ça coince. Chaque saisie supprimée, c’est du temps retrouvé pour appeler une cliente qui hésite à embaucher.\n\nEt dans l’équipe que tu rejoindras, sur quoi vas-tu travailler ?\n\nDescriptif du poste\n🚀 Rejoins la Squad Compta Engagement chez Dougs\nTu es passionné·e par le clean code, le travail en équipe et les produits à fort impact ? Tu veux contribuer à moderniser la comptabilité pour la rendre plus simple et plus humaine ? Le mantra simplifier la vie des entrepreneurs pour qu’ils réussissent résonne en toi ?\n👉 Ce poste est pour toi !\nChez Compta Engagement, on révolutionne la comptabilité avec une solution pensée pour simplifier la vie des entrepreneurs, mais aussi de nos collaborateurs comptables !\nNotre stack technique est moderne et en constante évolution :\n• 🧑‍💻 NestJS et PostgreSQL côté backend, Angular côté frontend.\n\n• ☁️ Infrastructure cloud GCP\n\n• 💠 Méthodo inspirée de Shape Up, adaptée à notre contexte\n\n🚀 Ton équipe\nTu rejoindras le Domaine Compta Core et plus précisément la Squad Compta Engagement, en charge de la comptabilité des plus grandes entreprises clientes chez Dougs : conformité, fiabilité, automatisation… que des sujets clés avec d’énormes impacts business et utilisateur.\n💡 En parlant de nos utilisateurs, chez Compta Engagement il y a aussi les équipes comptables en interne, idéal pour avoir accès à des explications ou des feedbacks. \nNos clients ne sont pas en reste car la Squad développe aussi des fonctionnalités pour nos plus de 35 000 clients (et en constante croissance).\nAvec qui travailleras-tu au quotidien ? \nLa Squad est aujourd’hui composée d’une PM (Valérie), de 2 SE (Alexis, Guillaume) et un Lead SE (Jonathan).\nEt aussi des collaborateurs au rôle transverse :\n• Marlène (Product Designer)\n\n• Baptiste et Nicolas (Expert Angular)\n\n• Valérie (Lead PM)\n\n• Sam et Lucas (Architectes)\n\n• Paloma (Lead Product Designer)\n\n• Alec (Engineering Manager)\n\n🚀 Tes missions\n• Concevoir, développer, tester et faire évoluer notre périmètre ;\n\n• Créer de nouvelles fonctionnalités robustes, lisibles et maintenables ;\n\n• Contribuer aux revues de code, proposer des améliorations produit et techniques ;\n\n• Veiller à la performance et à la scalabilité de la plateforme ;\n\n• Soutenir nos collaborateurs comptables au quotidien ;\n\n• Participer à la veille technologique, à l’amélioration continue de notre stack et de nos pratiques ;\n\n• Être actif·ve dans le recrutement de tes futur·es collègues.\n\nProfil recherché\n🚀 Et toi dans tout ça ? \n• Tu as au moins 5 ans d’expérience professionnelle en développement web, avec une solide maîtrise de NodeJS / TypeScript et PostgreSQL ;\n\n• Tu es curieux·se, capable de discuter avec des comptables avec leur langage (vulgarisation) pour comprendre leur besoin et vulgariser tes demandes ;\n\n• Tu crois à la force du collectif, à la bienveillance et au feedback constructif ;\n\n• Tu es autonome, mais tu aimes aussi faire du pair programming ;\n\n• Tu sais collaborer avec des profils variés (tech, produit, métier) ;\n\n• Tu veux pratiquer le DDD, Clean Code et des approches modernes ;\n\n• Tu considères que chaque problème a une solution simple ;\n\n🙌 Encore mieux si:\n• Tu as l’habitude de travailler dans un esprit start-up / scale-up en forte croissance ;\n\n• Tu connais déjà la comptabilité ;\n\n💙 Pourquoi nous rejoindre ?\nParce que Dougs c’est ",
+    "description_excerpt": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française.…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://careers.dougs.fr/jobs/8957226-software-engineer-squad-compta-engagement-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/mCgq5xoGK5ca7MIZdr38SZpWWZK0gzaIqRbRlrtWqRc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83MzQ5LzE1NzE5Mi9mMWVhMDg5Ni1mODRhLTQ2OTEtYWZjMi02YjdiMzcwYzUyODAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4451650",
+    "title": "Software Engineer - Squad Compta Engagement H/F",
+    "company": "Dougs",
+    "company_slug": "dougs",
+    "city": "Bron",
+    "cities": [
+      "Bron"
+    ],
+    "department": "Rhône",
+    "region": "Auvergne-Rhone-Alpes",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "eng",
+    "profession": null,
+    "salary": "50000–55000 EUR",
+    "experience_min_years": null,
+    "published_at": "2027-01-01T04:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/software-engineer-squad-compta-engagement-h-f_bron?o=DOUGS_3D0XxLb",
+    "source": "wttj",
+    "stack": [],
+    "soft_skills": [],
+    "description": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française. Aujourd’hui, nous sommes plus de 900 à accompagner plus de 50 000 entrepreneurs, avec notre propre outil et des équipes qui les conseillent en comptabilité, en paie, en droit et en fiscalité.\n\nEt ça se construit ensemble. Quand une tâche fait perdre du temps à l’équipe compta, une comptable s’assoit avec l’équipe tech et lui montre où ça coince. Chaque saisie supprimée, c’est du temps retrouvé pour appeler une cliente qui hésite à embaucher.\n\nEt dans l’équipe que tu rejoindras, sur quoi vas-tu travailler ?\n\nDescriptif du poste\n🚀 Rejoins la Squad Compta Engagement chez Dougs\nTu es passionné·e par le clean code, le travail en équipe et les produits à fort impact ? Tu veux contribuer à moderniser la comptabilité pour la rendre plus simple et plus humaine ? Le mantra simplifier la vie des entrepreneurs pour qu’ils réussissent résonne en toi ?\n👉 Ce poste est pour toi !\nChez Compta Engagement, on révolutionne la comptabilité avec une solution pensée pour simplifier la vie des entrepreneurs, mais aussi de nos collaborateurs comptables !\nNotre stack technique est moderne et en constante évolution :\n• 🧑‍💻 NestJS et PostgreSQL côté backend, Angular côté frontend.\n\n• ☁️ Infrastructure cloud GCP\n\n• 💠 Méthodo inspirée de Shape Up, adaptée à notre contexte\n\n🚀 Ton équipe\nTu rejoindras le Domaine Compta Core et plus précisément la Squad Compta Engagement, en charge de la comptabilité des plus grandes entreprises clientes chez Dougs : conformité, fiabilité, automatisation… que des sujets clés avec d’énormes impacts business et utilisateur.\n💡 En parlant de nos utilisateurs, chez Compta Engagement il y a aussi les équipes comptables en interne, idéal pour avoir accès à des explications ou des feedbacks. \nNos clients ne sont pas en reste car la Squad développe aussi des fonctionnalités pour nos plus de 35 000 clients (et en constante croissance).\nAvec qui travailleras-tu au quotidien ? \nLa Squad est aujourd’hui composée d’une PM (Valérie), de 2 SE (Alexis, Guillaume) et un Lead SE (Jonathan).\nEt aussi des collaborateurs au rôle transverse :\n• Marlène (Product Designer)\n\n• Baptiste et Nicolas (Expert Angular)\n\n• Valérie (Lead PM)\n\n• Sam et Lucas (Architectes)\n\n• Paloma (Lead Product Designer)\n\n• Alec (Engineering Manager)\n\n🚀 Tes missions\n• Concevoir, développer, tester et faire évoluer notre périmètre ;\n\n• Créer de nouvelles fonctionnalités robustes, lisibles et maintenables ;\n\n• Contribuer aux revues de code, proposer des améliorations produit et techniques ;\n\n• Veiller à la performance et à la scalabilité de la plateforme ;\n\n• Soutenir nos collaborateurs comptables au quotidien ;\n\n• Participer à la veille technologique, à l’amélioration continue de notre stack et de nos pratiques ;\n\n• Être actif·ve dans le recrutement de tes futur·es collègues.\n\nProfil recherché\n🚀 Et toi dans tout ça ? \n• Tu as au moins 5 ans d’expérience professionnelle en développement web, avec une solide maîtrise de NodeJS / TypeScript et PostgreSQL ;\n\n• Tu es curieux·se, capable de discuter avec des comptables avec leur langage (vulgarisation) pour comprendre leur besoin et vulgariser tes demandes ;\n\n• Tu crois à la force du collectif, à la bienveillance et au feedback constructif ;\n\n• Tu es autonome, mais tu aimes aussi faire du pair programming ;\n\n• Tu sais collaborer avec des profils variés (tech, produit, métier) ;\n\n• Tu veux pratiquer le DDD, Clean Code et des approches modernes ;\n\n• Tu considères que chaque problème a une solution simple ;\n\n🙌 Encore mieux si:\n• Tu as l’habitude de travailler dans un esprit start-up / scale-up en forte croissance ;\n\n• Tu connais déjà la comptabilité ;\n\n💙 Pourquoi nous rejoindre ?\nParce que Dougs c’est ",
+    "description_excerpt": "Qui sont-ils ?\n🚀 Accompagner les entrepreneurs pour qu’ils réussissent.\nBienvenue chez Dougs 👋\n\nDepuis 2015, nous avons une conviction : un comptable est plus utile au téléphone avec un entrepreneur que devant une saisie.\n\nC’est pour ça que nous sommes à la fois un cabinet d’expertise comptable inscrit à l’Ordre et une fintech française.…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://careers.dougs.fr/jobs/8957226-software-engineer-squad-compta-engagement-h-f?utm_source=welcometothejungle",
+    "ats": "kombo",
+    "logo": "https://cdn-images.welcometothejungle.com/mCgq5xoGK5ca7MIZdr38SZpWWZK0gzaIqRbRlrtWqRc/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby83MzQ5LzE1NzE5Mi9mMWVhMDg5Ni1mODRhLTQ2OTEtYWZjMi02YjdiMzcwYzUyODAucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4350138",
+    "title": "AI Growth Manager Ads",
+    "company": "lemlist",
+    "company_slug": "lemlist",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2027-01-01T01:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/lemlist/jobs/ai-growth-manager-ads_paris?o=LEMLI_RQmbGle",
+    "source": "wttj",
+    "stack": [
+      "Google Ads",
+      "ChatGpt",
+      "Slack",
+      "Claude",
+      "lemlist"
+    ],
+    "soft_skills": [
+      "Aptitudes à motiver les autres",
+      "Gestion des entretiens",
+      "A/B testing"
+    ],
+    "description": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next generation of outbound: AI-first, multi-channel, highly personalized, and deeply integrated into the way modern sales teams work.\nAnd we’re just getting started.\n\nWe are hiring an AI Growth Manager, Ads to double our paid acquisition: €1M spent in 2026 → $2M/year, driving signups, purchases and expansion.\nPaid is already our #2 revenue channel, and we're probably using 1% of it. Our competitors spend up to 10x more than us. We've been too bottom-funnel and way too careful.\nSo we made the call: paid is a PLG channel. Think subscription-app playbook for B2B SaaS → hundreds of creatives a month, ad → free trial → purchase, ROAS to the cent, and ads that create demand on top of catching it.\nYou'll own the whole thing. Meta and Google today, YouTube, TikTok, Reddit and ChatGPT ads next. Big budget, full ownership, zero media buyers. You'll build the agents that let one person run what most companies staff with five.\nYou'll report to Erwan (VP Growth) and work with Lifecycle, Website, Influence and the GTM Club.\n\nWhat your impact will look like\nWithin 3 months, you'll have:\n• Taken over Meta and Google Ads end to end, audited both and shipped a V1 strategy (audiences, funnels, angles, budget ramp-up by geo)\n\n• Rebuilt tracking so every creative, landing and geo is measured from click to first payment\n\n• Launched the creative engine (creators, AI, UGC) → 200+ creatives shipped in a month\n\n• Plugged Adkit (already live on Google) into Meta and shipped your first agents: daily perf in Slack, creative briefs fed by reviews and competitor ads, auto-rules\n\n• Tested one new channel: YouTube, TikTok, Reddit or ChatGPT ads\n\nWithin 12 months, you'll have:\n• Scaled paid to a $2M/year run rate with LTV/CAC above 6\n\n• Hit 500+ creatives a month, half new concepts, half iterations on winners\n\n• Handed 80% of day-to-day ops (launches, copy, keywords, reporting) to agents you built\n\n• Given every geo × persona × use case its own hooks, ads and landing, all tracked\n\n• Tested 3+ new channels and turned at least one into an evergreen program\n\n• Built one measurement framework everyone trusts: signup → paid → expansion\n\n• Bonus: shared your playbooks publicly on Linkedin\n\nWhat you'll do concretely\nBuild the system first\n• Map what running paid at lemlist really looks like day to day, spot what's slow or broken, automate it\n\n• Build agents that brief, produce, launch, analyse and iterate, and get better every week. Stack: Adkit, Claude, Storyblok + Meta + Google Ads MCPs\n\n• Your weekly question: \"how does this run without me, and how does it learn?\"\n\nOwn paid end to end\n• Meta first, Google right behind\n\n• Audience first, channel second: find where our buyers hang out, then pick YouTube, TikTok, Reddit, ChatGPT ads or whatever comes next\n\n• Run campaigns across channels with one message and one funnel\n\nRun the creative engine\n• Build a creator pool (paid per creative or on perf) + AI production + agencies\n\n• 400–500 creatives a month: 50% new, 50% iterations on winners, 3–5 hooks per concept\n\n• Turn everything we produce (GTM Club videos, influencer posts, webinars) into ads. Kill losers fast, milk winners until they die\n\nWrite ads people actually click\n• Thumb-stoppers that stand out in a feed full of AI SDR ads\n\n• Emotional and MOFU angles: traction, quotas, commissions, \"how do I close my first 50 customers?\"\n\n• Our customers' words, pulled from G2 reviews, sales calls and prospect replies\n\n• On Google, copy that matches what people really type. They search like they prompt ChatGPT now\n\n• Steal ideas from fashion, sport and food brands. Never from our competitors\n\nShip your own funnel\n• One ad, one hook, one landing. You bui",
+    "description_excerpt": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ashbyhq.com/lemlist/23d1f0dc-f2af-4924-b3e5-629c8c87696d?utm_source=Z9eJl8Llvw",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/YOh0D7JZlbj5hE3kAvMTfP6CJv2ZBPDJK4MhCkcMFgs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82OTc0LzE1NTY3MS82ZDA2MDI0My0wZWY0LTQ0ODQtYjdiMC02OTkwYjNlM2U0YWUucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4350137",
+    "title": "AI Growth Manager Ads",
+    "company": "lemlist",
+    "company_slug": "lemlist",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2027-01-01T01:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/lemlist/jobs/ai-growth-manager-ads_paris?o=LEMLI_RQmbGle",
+    "source": "wttj",
+    "stack": [
+      "Google Ads",
+      "ChatGpt",
+      "Slack",
+      "Claude",
+      "lemlist"
+    ],
+    "soft_skills": [
+      "Aptitudes à motiver les autres",
+      "Gestion des entretiens",
+      "A/B testing"
+    ],
+    "description": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next generation of outbound: AI-first, multi-channel, highly personalized, and deeply integrated into the way modern sales teams work.\nAnd we’re just getting started.\n\nWe are hiring an AI Growth Manager, Ads to double our paid acquisition: €1M spent in 2026 → $2M/year, driving signups, purchases and expansion.\nPaid is already our #2 revenue channel, and we're probably using 1% of it. Our competitors spend up to 10x more than us. We've been too bottom-funnel and way too careful.\nSo we made the call: paid is a PLG channel. Think subscription-app playbook for B2B SaaS → hundreds of creatives a month, ad → free trial → purchase, ROAS to the cent, and ads that create demand on top of catching it.\nYou'll own the whole thing. Meta and Google today, YouTube, TikTok, Reddit and ChatGPT ads next. Big budget, full ownership, zero media buyers. You'll build the agents that let one person run what most companies staff with five.\nYou'll report to Erwan (VP Growth) and work with Lifecycle, Website, Influence and the GTM Club.\n\nWhat your impact will look like\nWithin 3 months, you'll have:\n• Taken over Meta and Google Ads end to end, audited both and shipped a V1 strategy (audiences, funnels, angles, budget ramp-up by geo)\n\n• Rebuilt tracking so every creative, landing and geo is measured from click to first payment\n\n• Launched the creative engine (creators, AI, UGC) → 200+ creatives shipped in a month\n\n• Plugged Adkit (already live on Google) into Meta and shipped your first agents: daily perf in Slack, creative briefs fed by reviews and competitor ads, auto-rules\n\n• Tested one new channel: YouTube, TikTok, Reddit or ChatGPT ads\n\nWithin 12 months, you'll have:\n• Scaled paid to a $2M/year run rate with LTV/CAC above 6\n\n• Hit 500+ creatives a month, half new concepts, half iterations on winners\n\n• Handed 80% of day-to-day ops (launches, copy, keywords, reporting) to agents you built\n\n• Given every geo × persona × use case its own hooks, ads and landing, all tracked\n\n• Tested 3+ new channels and turned at least one into an evergreen program\n\n• Built one measurement framework everyone trusts: signup → paid → expansion\n\n• Bonus: shared your playbooks publicly on Linkedin\n\nWhat you'll do concretely\nBuild the system first\n• Map what running paid at lemlist really looks like day to day, spot what's slow or broken, automate it\n\n• Build agents that brief, produce, launch, analyse and iterate, and get better every week. Stack: Adkit, Claude, Storyblok + Meta + Google Ads MCPs\n\n• Your weekly question: \"how does this run without me, and how does it learn?\"\n\nOwn paid end to end\n• Meta first, Google right behind\n\n• Audience first, channel second: find where our buyers hang out, then pick YouTube, TikTok, Reddit, ChatGPT ads or whatever comes next\n\n• Run campaigns across channels with one message and one funnel\n\nRun the creative engine\n• Build a creator pool (paid per creative or on perf) + AI production + agencies\n\n• 400–500 creatives a month: 50% new, 50% iterations on winners, 3–5 hooks per concept\n\n• Turn everything we produce (GTM Club videos, influencer posts, webinars) into ads. Kill losers fast, milk winners until they die\n\nWrite ads people actually click\n• Thumb-stoppers that stand out in a feed full of AI SDR ads\n\n• Emotional and MOFU angles: traction, quotas, commissions, \"how do I close my first 50 customers?\"\n\n• Our customers' words, pulled from G2 reviews, sales calls and prospect replies\n\n• On Google, copy that matches what people really type. They search like they prompt ChatGPT now\n\n• Steal ideas from fashion, sport and food brands. Never from our competitors\n\nShip your own funnel\n• One ad, one hook, one landing. You bui",
+    "description_excerpt": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ashbyhq.com/lemlist/23d1f0dc-f2af-4924-b3e5-629c8c87696d?utm_source=Z9eJl8Llvw",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/YOh0D7JZlbj5hE3kAvMTfP6CJv2ZBPDJK4MhCkcMFgs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82OTc0LzE1NTY3MS82ZDA2MDI0My0wZWY0LTQ0ODQtYjdiMC02OTkwYjNlM2U0YWUucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
+  },
+  {
+    "id": "wttj:4350136",
+    "title": "AI Growth Manager Ads",
+    "company": "lemlist",
+    "company_slug": "lemlist",
+    "city": "Paris",
+    "cities": [
+      "Paris"
+    ],
+    "department": "Paris",
+    "region": "Ile-de-France",
+    "contract": "CDI",
+    "remote": "full remote",
+    "category": "tech-adjacent",
+    "profession": null,
+    "salary": null,
+    "experience_min_years": null,
+    "published_at": "2027-01-01T01:00:00.000+01:00",
+    "url": "https://www.welcometothejungle.com/fr/companies/lemlist/jobs/ai-growth-manager-ads_paris?o=LEMLI_RQmbGle",
+    "source": "wttj",
+    "stack": [
+      "Google Ads",
+      "ChatGpt",
+      "Slack",
+      "Claude",
+      "lemlist"
+    ],
+    "soft_skills": [
+      "Aptitudes à motiver les autres",
+      "Gestion des entretiens",
+      "A/B testing"
+    ],
+    "description": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next generation of outbound: AI-first, multi-channel, highly personalized, and deeply integrated into the way modern sales teams work.\nAnd we’re just getting started.\n\nWe are hiring an AI Growth Manager, Ads to double our paid acquisition: €1M spent in 2026 → $2M/year, driving signups, purchases and expansion.\nPaid is already our #2 revenue channel, and we're probably using 1% of it. Our competitors spend up to 10x more than us. We've been too bottom-funnel and way too careful.\nSo we made the call: paid is a PLG channel. Think subscription-app playbook for B2B SaaS → hundreds of creatives a month, ad → free trial → purchase, ROAS to the cent, and ads that create demand on top of catching it.\nYou'll own the whole thing. Meta and Google today, YouTube, TikTok, Reddit and ChatGPT ads next. Big budget, full ownership, zero media buyers. You'll build the agents that let one person run what most companies staff with five.\nYou'll report to Erwan (VP Growth) and work with Lifecycle, Website, Influence and the GTM Club.\n\nWhat your impact will look like\nWithin 3 months, you'll have:\n• Taken over Meta and Google Ads end to end, audited both and shipped a V1 strategy (audiences, funnels, angles, budget ramp-up by geo)\n\n• Rebuilt tracking so every creative, landing and geo is measured from click to first payment\n\n• Launched the creative engine (creators, AI, UGC) → 200+ creatives shipped in a month\n\n• Plugged Adkit (already live on Google) into Meta and shipped your first agents: daily perf in Slack, creative briefs fed by reviews and competitor ads, auto-rules\n\n• Tested one new channel: YouTube, TikTok, Reddit or ChatGPT ads\n\nWithin 12 months, you'll have:\n• Scaled paid to a $2M/year run rate with LTV/CAC above 6\n\n• Hit 500+ creatives a month, half new concepts, half iterations on winners\n\n• Handed 80% of day-to-day ops (launches, copy, keywords, reporting) to agents you built\n\n• Given every geo × persona × use case its own hooks, ads and landing, all tracked\n\n• Tested 3+ new channels and turned at least one into an evergreen program\n\n• Built one measurement framework everyone trusts: signup → paid → expansion\n\n• Bonus: shared your playbooks publicly on Linkedin\n\nWhat you'll do concretely\nBuild the system first\n• Map what running paid at lemlist really looks like day to day, spot what's slow or broken, automate it\n\n• Build agents that brief, produce, launch, analyse and iterate, and get better every week. Stack: Adkit, Claude, Storyblok + Meta + Google Ads MCPs\n\n• Your weekly question: \"how does this run without me, and how does it learn?\"\n\nOwn paid end to end\n• Meta first, Google right behind\n\n• Audience first, channel second: find where our buyers hang out, then pick YouTube, TikTok, Reddit, ChatGPT ads or whatever comes next\n\n• Run campaigns across channels with one message and one funnel\n\nRun the creative engine\n• Build a creator pool (paid per creative or on perf) + AI production + agencies\n\n• 400–500 creatives a month: 50% new, 50% iterations on winners, 3–5 hooks per concept\n\n• Turn everything we produce (GTM Club videos, influencer posts, webinars) into ads. Kill losers fast, milk winners until they die\n\nWrite ads people actually click\n• Thumb-stoppers that stand out in a feed full of AI SDR ads\n\n• Emotional and MOFU angles: traction, quotas, commissions, \"how do I close my first 50 customers?\"\n\n• Our customers' words, pulled from G2 reviews, sales calls and prospect replies\n\n• On Google, copy that matches what people really type. They search like they prompt ChatGPT now\n\n• Steal ideas from fashion, sport and food brands. Never from our competitors\n\nShip your own funnel\n• One ad, one hook, one landing. You bui",
+    "description_excerpt": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next…",
+    "profile_excerpt": null,
+    "experience": null,
+    "education_level": null,
+    "remote_detail": "full remote",
+    "apply_url": "https://jobs.ashbyhq.com/lemlist/23d1f0dc-f2af-4924-b3e5-629c8c87696d?utm_source=Z9eJl8Llvw",
+    "ats": "external",
+    "logo": "https://cdn-images.welcometothejungle.com/YOh0D7JZlbj5hE3kAvMTfP6CJv2ZBPDJK4MhCkcMFgs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82OTc0LzE1NTY3MS82ZDA2MDI0My0wZWY0LTQ0ODQtYjdiMC02OTkwYjNlM2U0YWUucG5n",
+    "benefits_preview": [],
+    "benefits_count": null,
+    "start_date": null,
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4333757",
@@ -285,7 +639,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4333756",
@@ -329,7 +683,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4342538",
@@ -383,7 +737,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4342537",
@@ -437,7 +791,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4342536",
@@ -491,7 +845,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3882426",
@@ -538,7 +892,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -594,7 +948,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -648,7 +1002,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4350141",
@@ -693,7 +1047,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4350140",
@@ -738,7 +1092,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4350139",
@@ -783,7 +1137,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3981027",
@@ -826,7 +1180,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3980939",
@@ -868,7 +1222,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4257387",
@@ -920,7 +1274,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4257386",
@@ -972,7 +1326,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4110678",
@@ -1030,7 +1384,7 @@
     ],
     "benefits_count": 18,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4445299",
@@ -1071,7 +1425,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4445298",
@@ -1112,7 +1466,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3554984",
@@ -1164,7 +1518,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3442523",
@@ -1216,7 +1570,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -1262,7 +1616,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -1308,7 +1662,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4444880",
@@ -1352,7 +1706,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4444879",
@@ -1396,7 +1750,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4043241",
@@ -1456,7 +1810,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4043240",
@@ -1516,7 +1870,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4043239",
@@ -1576,7 +1930,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4043238",
@@ -1636,7 +1990,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4043237",
@@ -1696,7 +2050,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4444132",
@@ -1743,7 +2097,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4443991",
@@ -1795,7 +2149,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2025-04-30T22:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4443682",
@@ -1908,7 +2262,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4442901",
@@ -1958,7 +2312,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4442142",
@@ -2004,7 +2358,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4442141",
@@ -2050,7 +2404,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4442140",
@@ -2096,7 +2450,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3442533",
@@ -2147,7 +2501,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4440999",
@@ -2201,7 +2555,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4440953",
@@ -2253,7 +2607,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4440952",
@@ -2305,7 +2659,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4440951",
@@ -2357,7 +2711,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:35+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4255388",
@@ -2412,7 +2766,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4255387",
@@ -2467,7 +2821,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4255386",
@@ -2522,7 +2876,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -2575,7 +2929,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-27T21:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4228991",
@@ -2624,7 +2978,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4228990",
@@ -2673,7 +3027,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4117102",
@@ -2723,7 +3077,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4117101",
@@ -2773,7 +3127,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4117100",
@@ -2823,7 +3177,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4438686",
@@ -2872,7 +3226,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4437563",
@@ -2917,7 +3271,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4437562",
@@ -2962,7 +3316,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4437561",
@@ -3007,7 +3361,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4437560",
@@ -3052,7 +3406,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4437559",
@@ -3097,7 +3451,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4243771",
@@ -3148,7 +3502,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4437181",
@@ -3195,7 +3549,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4437180",
@@ -3242,7 +3596,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4255301",
@@ -3291,7 +3645,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-07T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4436696",
@@ -3339,7 +3693,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4436254",
@@ -3375,7 +3729,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4436253",
@@ -3411,7 +3765,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4435735",
@@ -3457,7 +3811,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4435600",
@@ -3501,7 +3855,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4337860",
@@ -3546,7 +3900,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4337859",
@@ -3591,7 +3945,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4337858",
@@ -3636,7 +3990,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4337857",
@@ -3681,7 +4035,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4337856",
@@ -3726,7 +4080,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3973553",
@@ -3766,7 +4120,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4432138",
@@ -3813,7 +4167,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4432137",
@@ -3860,7 +4214,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4432059",
@@ -3918,7 +4272,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4432058",
@@ -3976,7 +4330,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4432057",
@@ -4034,7 +4388,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4226553",
@@ -4083,7 +4437,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4226552",
@@ -4132,7 +4486,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3675172",
@@ -4178,7 +4532,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3675171",
@@ -4224,7 +4578,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4431370",
@@ -4274,7 +4628,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4431369",
@@ -4324,7 +4678,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4431368",
@@ -4374,7 +4728,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4431367",
@@ -4424,7 +4778,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4431366",
@@ -4474,7 +4828,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4431365",
@@ -4524,7 +4878,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430843",
@@ -4579,7 +4933,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430842",
@@ -4634,7 +4988,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430841",
@@ -4689,7 +5043,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430840",
@@ -4744,7 +5098,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430839",
@@ -4799,7 +5153,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430833",
@@ -4854,7 +5208,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430832",
@@ -4909,7 +5263,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430831",
@@ -4964,7 +5318,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430830",
@@ -5019,7 +5373,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4430829",
@@ -5074,7 +5428,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4377516",
@@ -5122,7 +5476,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4377515",
@@ -5170,7 +5524,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4377514",
@@ -5218,7 +5572,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4318449",
@@ -5268,7 +5622,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4318448",
@@ -5318,7 +5672,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4318447",
@@ -5368,7 +5722,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4427150",
@@ -5417,7 +5771,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4427149",
@@ -5466,7 +5820,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4427148",
@@ -5515,7 +5869,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4427147",
@@ -5564,7 +5918,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4427146",
@@ -5613,7 +5967,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4426610",
@@ -5660,7 +6014,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4426609",
@@ -5707,7 +6061,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4317266",
@@ -5758,7 +6112,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4317265",
@@ -5809,7 +6163,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4317264",
@@ -5860,7 +6214,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4317263",
@@ -5911,7 +6265,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4317262",
@@ -5962,7 +6316,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4317261",
@@ -6013,7 +6367,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4426439",
@@ -6049,7 +6403,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4426438",
@@ -6085,7 +6439,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4426437",
@@ -6121,7 +6475,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4425760",
@@ -6169,7 +6523,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4425759",
@@ -6217,7 +6571,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:36+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4322353",
@@ -6260,7 +6614,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4322352",
@@ -6303,7 +6657,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4322351",
@@ -6346,7 +6700,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4293992",
@@ -6396,7 +6750,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4293991",
@@ -6446,7 +6800,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4319517",
@@ -6495,7 +6849,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4319516",
@@ -6544,7 +6898,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4319515",
@@ -6593,7 +6947,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4370728",
@@ -6640,7 +6994,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4370727",
@@ -6687,7 +7041,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4370726",
@@ -6734,7 +7088,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4370725",
@@ -6781,7 +7135,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4370724",
@@ -6828,7 +7182,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4422939",
@@ -6877,7 +7231,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4422938",
@@ -6926,7 +7280,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4421437",
@@ -6968,7 +7322,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4219101",
@@ -7072,7 +7426,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4207050",
@@ -7134,7 +7488,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3560356",
@@ -7179,7 +7533,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3560355",
@@ -7224,7 +7578,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:3560354",
@@ -7269,7 +7623,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4416079",
@@ -7318,7 +7672,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4416078",
@@ -7367,7 +7721,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4414742",
@@ -7407,7 +7761,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:54+00:00"
   },
   {
     "id": "wttj:4412910",
@@ -7458,7 +7812,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4303661",
@@ -7515,7 +7869,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4303660",
@@ -7572,7 +7926,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4304429",
@@ -7681,7 +8035,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4303880",
@@ -7733,7 +8087,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4302366",
@@ -7790,7 +8144,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -7843,7 +8197,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:37+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3460868",
@@ -7889,7 +8243,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3460867",
@@ -7935,7 +8289,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3460866",
@@ -7981,48 +8335,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
-  },
-  {
-    "id": "wttj:4409810",
-    "title": "Stage - Junior Global Product Manager Oncology",
-    "company": "SERVIER",
-    "company_slug": "servier",
-    "city": "Suresnes",
-    "cities": [
-      "Suresnes"
-    ],
-    "department": "Hauts-de-Seine",
-    "region": "Ile-de-France",
-    "contract": "Stage",
-    "remote": "full remote",
-    "category": "product",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": 0,
-    "published_at": "2026-12-01T15:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/servier/jobs/stage-junior-global-product-manager-oncology_suresnes?o=SERVI_8zq5NrL",
-    "source": "wttj",
-    "stack": [
-      "Excel",
-      "Powerpoint"
-    ],
-    "soft_skills": [
-      "Communication"
-    ],
-    "description": "Internship- Junior Global Product Manager Oncology\n Your Mission/Impact: \n Within our Global Gastro-Intestinal Oncology Marketing Franchise, you work transversally with three Product Teams to support the international marketing strategy and tactics, including promotional materials, congress communications and global projects. You will contribute to:\n • Prepare internal disease awareness activities and internal marketing meetings with countries.\n • Assist in development of global brand plan:  identify tools and activities that will be adapted to countries' needs.\n • Support organizing international events (Congresses, conferences, symposiums)\n • Follow-up with creative agencies in the development of promotional materials adapted to strategy and active participation in the implementation of the Omnichannel approach.\n • Own and maintain key stakeholder databases and distribution lists across GI franchises, ensuring accurate audience segmentation and efficient communication for global projects, events, and cross-functional initiatives.",
-    "description_excerpt": "Internship- Junior Global Product Manager Oncology\n Your Mission/Impact: \n Within our Global Gastro-Intestinal Oncology Marketing Franchise, you work transversally with three Product Teams to support the international marketing strategy and tactics, including promotional materials, congress communications and global projects. You will…",
-    "profile_excerpt": "Description du profil :\n\nYour profile:\n We are looking for an autonomous and proactive individual, with a strong willingness to learn, take ownership and continuously explore new ways of working. The ideal candidate is comfortable navigating an international environment, taking…",
-    "experience": "Débutant",
-    "education_level": "bac_5",
-    "remote_detail": "full remote",
-    "apply_url": "https://servier-group.contactrh.com/jobs/10425/44606855",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/sJP9ykuEEmvXJfWgSbr3-ocbOK7goCAwOeVFYTQ2qKM/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81ODE2LzE2MTI4NS9mOWEwMTdhOS0zMWYyLTRkMGEtYTQ4YS04ZTkwYjY2OTU2NTEucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370740",
@@ -8069,7 +8382,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370739",
@@ -8116,7 +8429,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370738",
@@ -8163,7 +8476,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370737",
@@ -8210,7 +8523,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370736",
@@ -8257,7 +8570,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:2612768",
@@ -8308,7 +8621,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:2612767",
@@ -8359,7 +8672,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:2612766",
@@ -8410,7 +8723,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:2612765",
@@ -8461,7 +8774,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4316022",
@@ -8577,7 +8890,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4186101",
@@ -8627,7 +8940,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4186100",
@@ -8677,7 +8990,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4186099",
@@ -8727,7 +9040,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4186098",
@@ -8777,7 +9090,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4186097",
@@ -8827,7 +9140,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4073284",
@@ -8885,7 +9198,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4073283",
@@ -8943,7 +9256,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4073282",
@@ -9001,7 +9314,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4073281",
@@ -9059,7 +9372,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4073280",
@@ -9117,7 +9430,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:38+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4403154",
@@ -9167,7 +9480,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4166461",
@@ -9230,7 +9543,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4166460",
@@ -9293,7 +9606,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4166459",
@@ -9356,7 +9669,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4166458",
@@ -9419,7 +9732,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4166457",
@@ -9482,7 +9795,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4166456",
@@ -9545,7 +9858,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3268652",
@@ -9591,7 +9904,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3268651",
@@ -9637,7 +9950,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3268650",
@@ -9683,7 +9996,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4296899",
@@ -9722,7 +10035,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4400746",
@@ -9776,7 +10089,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4399982",
@@ -9833,7 +10146,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4399058",
@@ -9886,7 +10199,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4399057",
@@ -9939,7 +10252,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4398653",
@@ -9999,7 +10312,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4398652",
@@ -10059,7 +10372,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4398651",
@@ -10119,7 +10432,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4398650",
@@ -10179,7 +10492,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4179046",
@@ -10223,7 +10536,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4179045",
@@ -10267,7 +10580,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4179044",
@@ -10311,7 +10624,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4319514",
@@ -10358,7 +10671,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4319513",
@@ -10405,7 +10718,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4319512",
@@ -10452,7 +10765,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4280490",
@@ -10507,7 +10820,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4280489",
@@ -10562,7 +10875,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4288809",
@@ -10620,7 +10933,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3039617",
@@ -10672,7 +10985,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3039616",
@@ -10724,7 +11037,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3039615",
@@ -10776,7 +11089,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3039614",
@@ -10828,7 +11141,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3039613",
@@ -10880,7 +11193,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3039612",
@@ -10932,7 +11245,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:39+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4179201",
@@ -10983,7 +11296,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4391100",
@@ -11029,7 +11342,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4390898",
@@ -11128,7 +11441,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4386215",
@@ -11219,7 +11532,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4385277",
@@ -11268,7 +11581,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4385276",
@@ -11317,7 +11630,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4385275",
@@ -11366,7 +11679,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4384769",
@@ -11411,7 +11724,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4384768",
@@ -11456,7 +11769,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4384767",
@@ -11501,7 +11814,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:495541",
@@ -11552,7 +11865,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:495540",
@@ -11603,7 +11916,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4169849",
@@ -11650,7 +11963,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4169848",
@@ -11697,7 +12010,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -11741,7 +12054,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4379399",
@@ -11796,7 +12109,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4379398",
@@ -11851,7 +12164,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3905049",
@@ -11892,7 +12205,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3905048",
@@ -11933,7 +12246,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3905047",
@@ -11974,7 +12287,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4378958",
@@ -12023,7 +12336,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4378957",
@@ -12072,7 +12385,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:1143849",
@@ -12119,7 +12432,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4378330",
@@ -12161,15 +12474,15 @@
     "logo": "https://cdn-images.welcometothejungle.com/0p0R6GVgn3GwkEymT_g50Llolb2hGBSe5m7RKETbgyQ/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby80ODg1LzE3NDQ5MC9iZTc1Y2JlZi0wNzY1LTQ0OWQtODFlOS0yMzA1NmE3ZGUzNDIucG5n",
     "benefits_preview": [
       "Restaurant d’entreprise / Cuisine pour les employés",
-      "Congés payés supplémentaires",
       "Plan d’achat d’actions / BSPCE / Stock options",
       "Aide au déménagement",
-      "Team building",
-      "Coaching"
+      "Congés payés supplémentaires",
+      "Coaching",
+      "Team building"
     ],
-    "benefits_count": 7,
+    "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4043321",
@@ -12229,7 +12542,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4043320",
@@ -12289,7 +12602,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4043319",
@@ -12349,7 +12662,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4043318",
@@ -12409,7 +12722,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4043317",
@@ -12469,7 +12782,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3436463",
@@ -12517,7 +12830,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3436462",
@@ -12565,7 +12878,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3268631",
@@ -12612,7 +12925,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3268630",
@@ -12659,7 +12972,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3268629",
@@ -12706,7 +13019,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:40+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4371264",
@@ -12755,7 +13068,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4371263",
@@ -12804,7 +13117,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370016",
@@ -12860,7 +13173,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370015",
@@ -12916,7 +13229,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370014",
@@ -12972,7 +13285,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370013",
@@ -13028,7 +13341,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370012",
@@ -13084,7 +13397,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4370011",
@@ -13140,7 +13453,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4364248",
@@ -13185,7 +13498,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4364247",
@@ -13234,7 +13547,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4364246",
@@ -13283,7 +13596,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4364032",
@@ -13345,7 +13658,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4363744",
@@ -13391,7 +13704,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4363743",
@@ -13437,7 +13750,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3067550",
@@ -13476,7 +13789,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3067549",
@@ -13515,7 +13828,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3067548",
@@ -13554,7 +13867,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3067547",
@@ -13593,7 +13906,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3067546",
@@ -13632,7 +13945,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3067545",
@@ -13671,7 +13984,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3588428",
@@ -13717,7 +14030,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3588427",
@@ -13763,7 +14076,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3588426",
@@ -13809,145 +14122,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
-  },
-  {
-    "id": "wttj:4350138",
-    "title": "AI Growth Manager Ads",
-    "company": "lemlist",
-    "company_slug": "lemlist",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-26T01:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/lemlist/jobs/ai-growth-manager-ads_paris?o=LEMLI_RQmbGle",
-    "source": "wttj",
-    "stack": [
-      "Google Ads",
-      "ChatGpt",
-      "Slack",
-      "Claude",
-      "lemlist"
-    ],
-    "soft_skills": [
-      "Aptitudes à motiver les autres",
-      "Gestion des entretiens",
-      "A/B testing"
-    ],
-    "description": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next generation of outbound: AI-first, multi-channel, highly personalized, and deeply integrated into the way modern sales teams work.\nAnd we’re just getting started.\n\nWe are hiring an AI Growth Manager, Ads to double our paid acquisition: €1M spent in 2026 → $2M/year, driving signups, purchases and expansion.\nPaid is already our #2 revenue channel, and we're probably using 1% of it. Our competitors spend up to 10x more than us. We've been too bottom-funnel and way too careful.\nSo we made the call: paid is a PLG channel. Think subscription-app playbook for B2B SaaS → hundreds of creatives a month, ad → free trial → purchase, ROAS to the cent, and ads that create demand on top of catching it.\nYou'll own the whole thing. Meta and Google today, YouTube, TikTok, Reddit and ChatGPT ads next. Big budget, full ownership, zero media buyers. You'll build the agents that let one person run what most companies staff with five.\nYou'll report to Erwan (VP Growth) and work with Lifecycle, Website, Influence and the GTM Club.\n\nWhat your impact will look like\nWithin 3 months, you'll have:\n• Taken over Meta and Google Ads end to end, audited both and shipped a V1 strategy (audiences, funnels, angles, budget ramp-up by geo)\n\n• Rebuilt tracking so every creative, landing and geo is measured from click to first payment\n\n• Launched the creative engine (creators, AI, UGC) → 200+ creatives shipped in a month\n\n• Plugged Adkit (already live on Google) into Meta and shipped your first agents: daily perf in Slack, creative briefs fed by reviews and competitor ads, auto-rules\n\n• Tested one new channel: YouTube, TikTok, Reddit or ChatGPT ads\n\nWithin 12 months, you'll have:\n• Scaled paid to a $2M/year run rate with LTV/CAC above 6\n\n• Hit 500+ creatives a month, half new concepts, half iterations on winners\n\n• Handed 80% of day-to-day ops (launches, copy, keywords, reporting) to agents you built\n\n• Given every geo × persona × use case its own hooks, ads and landing, all tracked\n\n• Tested 3+ new channels and turned at least one into an evergreen program\n\n• Built one measurement framework everyone trusts: signup → paid → expansion\n\n• Bonus: shared your playbooks publicly on Linkedin\n\nWhat you'll do concretely\nBuild the system first\n• Map what running paid at lemlist really looks like day to day, spot what's slow or broken, automate it\n\n• Build agents that brief, produce, launch, analyse and iterate, and get better every week. Stack: Adkit, Claude, Storyblok + Meta + Google Ads MCPs\n\n• Your weekly question: \"how does this run without me, and how does it learn?\"\n\nOwn paid end to end\n• Meta first, Google right behind\n\n• Audience first, channel second: find where our buyers hang out, then pick YouTube, TikTok, Reddit, ChatGPT ads or whatever comes next\n\n• Run campaigns across channels with one message and one funnel\n\nRun the creative engine\n• Build a creator pool (paid per creative or on perf) + AI production + agencies\n\n• 400–500 creatives a month: 50% new, 50% iterations on winners, 3–5 hooks per concept\n\n• Turn everything we produce (GTM Club videos, influencer posts, webinars) into ads. Kill losers fast, milk winners until they die\n\nWrite ads people actually click\n• Thumb-stoppers that stand out in a feed full of AI SDR ads\n\n• Emotional and MOFU angles: traction, quotas, commissions, \"how do I close my first 50 customers?\"\n\n• Our customers' words, pulled from G2 reviews, sales calls and prospect replies\n\n• On Google, copy that matches what people really type. They search like they prompt ChatGPT now\n\n• Steal ideas from fashion, sport and food brands. Never from our competitors\n\nShip your own funnel\n• One ad, one hook, one landing. You bui",
-    "description_excerpt": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/lemlist/23d1f0dc-f2af-4924-b3e5-629c8c87696d?utm_source=Z9eJl8Llvw",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/YOh0D7JZlbj5hE3kAvMTfP6CJv2ZBPDJK4MhCkcMFgs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82OTc0LzE1NTY3MS82ZDA2MDI0My0wZWY0LTQ0ODQtYjdiMC02OTkwYjNlM2U0YWUucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
-  },
-  {
-    "id": "wttj:4350137",
-    "title": "AI Growth Manager Ads",
-    "company": "lemlist",
-    "company_slug": "lemlist",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-26T01:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/lemlist/jobs/ai-growth-manager-ads_paris?o=LEMLI_RQmbGle",
-    "source": "wttj",
-    "stack": [
-      "Google Ads",
-      "ChatGpt",
-      "Slack",
-      "Claude",
-      "lemlist"
-    ],
-    "soft_skills": [
-      "Aptitudes à motiver les autres",
-      "Gestion des entretiens",
-      "A/B testing"
-    ],
-    "description": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next generation of outbound: AI-first, multi-channel, highly personalized, and deeply integrated into the way modern sales teams work.\nAnd we’re just getting started.\n\nWe are hiring an AI Growth Manager, Ads to double our paid acquisition: €1M spent in 2026 → $2M/year, driving signups, purchases and expansion.\nPaid is already our #2 revenue channel, and we're probably using 1% of it. Our competitors spend up to 10x more than us. We've been too bottom-funnel and way too careful.\nSo we made the call: paid is a PLG channel. Think subscription-app playbook for B2B SaaS → hundreds of creatives a month, ad → free trial → purchase, ROAS to the cent, and ads that create demand on top of catching it.\nYou'll own the whole thing. Meta and Google today, YouTube, TikTok, Reddit and ChatGPT ads next. Big budget, full ownership, zero media buyers. You'll build the agents that let one person run what most companies staff with five.\nYou'll report to Erwan (VP Growth) and work with Lifecycle, Website, Influence and the GTM Club.\n\nWhat your impact will look like\nWithin 3 months, you'll have:\n• Taken over Meta and Google Ads end to end, audited both and shipped a V1 strategy (audiences, funnels, angles, budget ramp-up by geo)\n\n• Rebuilt tracking so every creative, landing and geo is measured from click to first payment\n\n• Launched the creative engine (creators, AI, UGC) → 200+ creatives shipped in a month\n\n• Plugged Adkit (already live on Google) into Meta and shipped your first agents: daily perf in Slack, creative briefs fed by reviews and competitor ads, auto-rules\n\n• Tested one new channel: YouTube, TikTok, Reddit or ChatGPT ads\n\nWithin 12 months, you'll have:\n• Scaled paid to a $2M/year run rate with LTV/CAC above 6\n\n• Hit 500+ creatives a month, half new concepts, half iterations on winners\n\n• Handed 80% of day-to-day ops (launches, copy, keywords, reporting) to agents you built\n\n• Given every geo × persona × use case its own hooks, ads and landing, all tracked\n\n• Tested 3+ new channels and turned at least one into an evergreen program\n\n• Built one measurement framework everyone trusts: signup → paid → expansion\n\n• Bonus: shared your playbooks publicly on Linkedin\n\nWhat you'll do concretely\nBuild the system first\n• Map what running paid at lemlist really looks like day to day, spot what's slow or broken, automate it\n\n• Build agents that brief, produce, launch, analyse and iterate, and get better every week. Stack: Adkit, Claude, Storyblok + Meta + Google Ads MCPs\n\n• Your weekly question: \"how does this run without me, and how does it learn?\"\n\nOwn paid end to end\n• Meta first, Google right behind\n\n• Audience first, channel second: find where our buyers hang out, then pick YouTube, TikTok, Reddit, ChatGPT ads or whatever comes next\n\n• Run campaigns across channels with one message and one funnel\n\nRun the creative engine\n• Build a creator pool (paid per creative or on perf) + AI production + agencies\n\n• 400–500 creatives a month: 50% new, 50% iterations on winners, 3–5 hooks per concept\n\n• Turn everything we produce (GTM Club videos, influencer posts, webinars) into ads. Kill losers fast, milk winners until they die\n\nWrite ads people actually click\n• Thumb-stoppers that stand out in a feed full of AI SDR ads\n\n• Emotional and MOFU angles: traction, quotas, commissions, \"how do I close my first 50 customers?\"\n\n• Our customers' words, pulled from G2 reviews, sales calls and prospect replies\n\n• On Google, copy that matches what people really type. They search like they prompt ChatGPT now\n\n• Steal ideas from fashion, sport and food brands. Never from our competitors\n\nShip your own funnel\n• One ad, one hook, one landing. You bui",
-    "description_excerpt": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/lemlist/23d1f0dc-f2af-4924-b3e5-629c8c87696d?utm_source=Z9eJl8Llvw",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/YOh0D7JZlbj5hE3kAvMTfP6CJv2ZBPDJK4MhCkcMFgs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82OTc0LzE1NTY3MS82ZDA2MDI0My0wZWY0LTQ0ODQtYjdiMC02OTkwYjNlM2U0YWUucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
-  },
-  {
-    "id": "wttj:4350136",
-    "title": "AI Growth Manager Ads",
-    "company": "lemlist",
-    "company_slug": "lemlist",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "tech-adjacent",
-    "profession": null,
-    "salary": null,
-    "experience_min_years": null,
-    "published_at": "2026-10-26T01:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/lemlist/jobs/ai-growth-manager-ads_paris?o=LEMLI_RQmbGle",
-    "source": "wttj",
-    "stack": [
-      "Google Ads",
-      "ChatGpt",
-      "Slack",
-      "Claude",
-      "lemlist"
-    ],
-    "soft_skills": [
-      "Aptitudes à motiver les autres",
-      "Gestion des entretiens",
-      "A/B testing"
-    ],
-    "description": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next generation of outbound: AI-first, multi-channel, highly personalized, and deeply integrated into the way modern sales teams work.\nAnd we’re just getting started.\n\nWe are hiring an AI Growth Manager, Ads to double our paid acquisition: €1M spent in 2026 → $2M/year, driving signups, purchases and expansion.\nPaid is already our #2 revenue channel, and we're probably using 1% of it. Our competitors spend up to 10x more than us. We've been too bottom-funnel and way too careful.\nSo we made the call: paid is a PLG channel. Think subscription-app playbook for B2B SaaS → hundreds of creatives a month, ad → free trial → purchase, ROAS to the cent, and ads that create demand on top of catching it.\nYou'll own the whole thing. Meta and Google today, YouTube, TikTok, Reddit and ChatGPT ads next. Big budget, full ownership, zero media buyers. You'll build the agents that let one person run what most companies staff with five.\nYou'll report to Erwan (VP Growth) and work with Lifecycle, Website, Influence and the GTM Club.\n\nWhat your impact will look like\nWithin 3 months, you'll have:\n• Taken over Meta and Google Ads end to end, audited both and shipped a V1 strategy (audiences, funnels, angles, budget ramp-up by geo)\n\n• Rebuilt tracking so every creative, landing and geo is measured from click to first payment\n\n• Launched the creative engine (creators, AI, UGC) → 200+ creatives shipped in a month\n\n• Plugged Adkit (already live on Google) into Meta and shipped your first agents: daily perf in Slack, creative briefs fed by reviews and competitor ads, auto-rules\n\n• Tested one new channel: YouTube, TikTok, Reddit or ChatGPT ads\n\nWithin 12 months, you'll have:\n• Scaled paid to a $2M/year run rate with LTV/CAC above 6\n\n• Hit 500+ creatives a month, half new concepts, half iterations on winners\n\n• Handed 80% of day-to-day ops (launches, copy, keywords, reporting) to agents you built\n\n• Given every geo × persona × use case its own hooks, ads and landing, all tracked\n\n• Tested 3+ new channels and turned at least one into an evergreen program\n\n• Built one measurement framework everyone trusts: signup → paid → expansion\n\n• Bonus: shared your playbooks publicly on Linkedin\n\nWhat you'll do concretely\nBuild the system first\n• Map what running paid at lemlist really looks like day to day, spot what's slow or broken, automate it\n\n• Build agents that brief, produce, launch, analyse and iterate, and get better every week. Stack: Adkit, Claude, Storyblok + Meta + Google Ads MCPs\n\n• Your weekly question: \"how does this run without me, and how does it learn?\"\n\nOwn paid end to end\n• Meta first, Google right behind\n\n• Audience first, channel second: find where our buyers hang out, then pick YouTube, TikTok, Reddit, ChatGPT ads or whatever comes next\n\n• Run campaigns across channels with one message and one funnel\n\nRun the creative engine\n• Build a creator pool (paid per creative or on perf) + AI production + agencies\n\n• 400–500 creatives a month: 50% new, 50% iterations on winners, 3–5 hooks per concept\n\n• Turn everything we produce (GTM Club videos, influencer posts, webinars) into ads. Kill losers fast, milk winners until they die\n\nWrite ads people actually click\n• Thumb-stoppers that stand out in a feed full of AI SDR ads\n\n• Emotional and MOFU angles: traction, quotas, commissions, \"how do I close my first 50 customers?\"\n\n• Our customers' words, pulled from G2 reviews, sales calls and prospect replies\n\n• On Google, copy that matches what people really type. They search like they prompt ChatGPT now\n\n• Steal ideas from fashion, sport and food brands. Never from our competitors\n\nShip your own funnel\n• One ad, one hook, one landing. You bui",
-    "description_excerpt": "About lemlist\nlemlist is the AI-powered sales engagement platform helping sales teams build pipeline smarter, not harder.\nBootstrapped from day one, we’ve grown from 0 to $50M+ ARR in 8 years without raising a single dollar. Today, 40,000+ sales teams use lemlist to book more meetings and close more deals.\nWe’re building the next…",
-    "profile_excerpt": null,
-    "experience": null,
-    "education_level": null,
-    "remote_detail": "full remote",
-    "apply_url": "https://jobs.ashbyhq.com/lemlist/23d1f0dc-f2af-4924-b3e5-629c8c87696d?utm_source=Z9eJl8Llvw",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/YOh0D7JZlbj5hE3kAvMTfP6CJv2ZBPDJK4MhCkcMFgs/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby82OTc0LzE1NTY3MS82ZDA2MDI0My0wZWY0LTQ0ODQtYjdiMC02OTkwYjNlM2U0YWUucG5n",
-    "benefits_preview": [],
-    "benefits_count": null,
-    "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4331105",
@@ -13993,7 +14168,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4331104",
@@ -14054,7 +14229,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4331099",
@@ -14100,7 +14275,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4029006",
@@ -14145,7 +14320,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:41+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4028989",
@@ -14188,7 +14363,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4029004",
@@ -14231,7 +14406,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4249842",
@@ -14270,7 +14445,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4249841",
@@ -14309,7 +14484,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4249840",
@@ -14348,7 +14523,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4249839",
@@ -14387,7 +14562,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4249838",
@@ -14426,7 +14601,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:4249837",
@@ -14465,7 +14640,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   },
   {
     "id": "wttj:3800828",
@@ -14518,6 +14693,6 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2026-12-31T13:10:42+00:00"
+    "enriched_at": "2027-01-01T13:42:55+00:00"
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "last_generated_date": "2026-12-31",
+  "last_generated_date": "2027-01-01",
   "bucket_last_used": {
     "eng-13": "2026-12-29",
     "eng-06": "2026-12-28",
     "eng-83": "2026-12-31",
     "eng-84": "2026-11-17",
     "eng-paca": "2026-12-25",
-    "data-13": "2026-12-10",
+    "data-13": "2027-01-01",
     "data-06": "2026-12-14",
     "data-83": "2026-12-22",
     "data-paca": "2026-12-27",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "groupe-sii-chef-de-projet-it-senior-delivery-manager-f-h-f2a2e1": "2026-12-17",
-    "phenix-customer-success-manager-nice-e24456": "2026-12-17",
-    "nalios-france-consultant-e-fonctionnel-odoo-69a267": "2026-12-17",
-    "deloitte-ou-alternance-consultant-informatique-et-financement-de-l-inn-ed2ec1": "2026-12-17",
-    "scalian-pmo-it-h-f-8635e7": "2026-12-17",
     "b-hive-ingenieur-electronique-rf-hyperfrequence-0f5539": "2026-12-18",
     "greenerwave-hardware-engineer-f-m-internship-96cdb9": "2026-12-18",
     "greenerwave-ingenieur-hardware-f-h-stage-206e39": "2026-12-18",
@@ -93,7 +88,12 @@
     "cs-ingenieur-e-developpement-logiciel-cpp-defense-securite-toulon-f57227": "2026-12-31",
     "thales-ingenieur-developpeur-java-h-f-d76b17": "2026-12-31",
     "naval-group-fr-tech-lead-developpeur-logiciel-h-f-5d27c1": "2026-12-31",
-    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-31"
+    "b-hive-ingenieur-conception-electronique-analogique-radiofrequence-8e2f3d": "2026-12-31",
+    "assystem-ingenieur-gmao-data-industrielle-h-f-6911f4": "2027-01-01",
+    "eurofins-chef-de-projet-it-ia-business-analyst-be2b91": "2027-01-01",
+    "eurofins-it-ai-project-manager-business-analyst-9cabfe": "2027-01-01",
+    "capgemini-ingenieur-ingenieure-physical-ai-ca3470": "2027-01-01",
+    "roads-ai-product-engineer-freelance-3c371e": "2027-01-01"
   },
   "last_published_date": "2026-12-31"
 }
