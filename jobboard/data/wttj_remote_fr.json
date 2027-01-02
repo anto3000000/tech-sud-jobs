@@ -19,7 +19,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2027-01-01T10:00:00.000+01:00",
+    "published_at": "2027-01-02T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -54,7 +54,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3878399",
@@ -76,7 +76,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 1,
-    "published_at": "2027-01-01T10:00:00.000+01:00",
+    "published_at": "2027-01-02T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/ingenieur-ia-freelance?o=GALAD_DpRwl9M",
     "source": "wttj",
     "stack": [
@@ -111,7 +111,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3849070",
@@ -136,7 +136,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2027-01-01T10:00:00.000+01:00",
+    "published_at": "2027-01-02T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -176,7 +176,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3849069",
@@ -201,7 +201,7 @@
     "profession": null,
     "salary": "300 EUR",
     "experience_min_years": 0.5,
-    "published_at": "2027-01-01T10:00:00.000+01:00",
+    "published_at": "2027-01-02T10:00:00.000+01:00",
     "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/software-engineer-full-stack-freelance?o=GALAD_V4qDbPJ",
     "source": "wttj",
     "stack": [
@@ -241,7 +241,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4451655",
@@ -277,7 +277,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4451654",
@@ -313,7 +313,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4451653",
@@ -349,7 +349,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4451652",
@@ -385,7 +385,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4451651",
@@ -421,7 +421,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4451650",
@@ -457,7 +457,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4350138",
@@ -503,7 +503,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4350137",
@@ -549,7 +549,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4350136",
@@ -595,7 +595,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4333757",
@@ -639,7 +639,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4333756",
@@ -683,7 +683,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4342538",
@@ -737,7 +737,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4342537",
@@ -791,7 +791,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4342536",
@@ -845,7 +845,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3882426",
@@ -892,7 +892,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3930962",
@@ -948,7 +948,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:1353298",
@@ -1002,7 +1002,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4350141",
@@ -1047,7 +1047,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4350140",
@@ -1092,7 +1092,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4350139",
@@ -1137,7 +1137,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3981027",
@@ -1180,7 +1180,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3980939",
@@ -1222,7 +1222,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4257387",
@@ -1274,7 +1274,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4257386",
@@ -1326,7 +1326,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4110678",
@@ -1384,7 +1384,7 @@
     ],
     "benefits_count": 18,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4445299",
@@ -1425,7 +1425,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4445298",
@@ -1466,7 +1466,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3554984",
@@ -1518,7 +1518,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3442523",
@@ -1570,7 +1570,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4291705",
@@ -1616,7 +1616,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4291704",
@@ -1662,7 +1662,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4444880",
@@ -1706,7 +1706,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4444879",
@@ -1750,7 +1750,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4043241",
@@ -1810,7 +1810,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4043240",
@@ -1870,7 +1870,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4043239",
@@ -1930,7 +1930,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4043238",
@@ -1990,7 +1990,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4043237",
@@ -2050,7 +2050,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4444132",
@@ -2097,7 +2097,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-01-17T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4443991",
@@ -2149,7 +2149,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2025-04-30T22:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4443682",
@@ -2262,7 +2262,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4442901",
@@ -2312,7 +2312,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4442142",
@@ -2358,7 +2358,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4442141",
@@ -2404,7 +2404,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4442140",
@@ -2450,7 +2450,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3442533",
@@ -2501,7 +2501,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2027-02-28T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4440999",
@@ -2555,7 +2555,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4440953",
@@ -2607,7 +2607,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4440952",
@@ -2659,7 +2659,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4440951",
@@ -2711,7 +2711,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4255388",
@@ -2766,7 +2766,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4255387",
@@ -2821,7 +2821,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4255386",
@@ -2876,7 +2876,7 @@
     ],
     "benefits_count": 17,
     "start_date": "2026-09-30T22:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3496612",
@@ -2929,7 +2929,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-12-27T21:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4228991",
@@ -2978,7 +2978,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4228990",
@@ -3027,7 +3027,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4117102",
@@ -3077,7 +3077,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4117101",
@@ -3127,7 +3127,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4117100",
@@ -3177,7 +3177,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4438686",
@@ -3226,7 +3226,7 @@
     ],
     "benefits_count": 12,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437563",
@@ -3271,7 +3271,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437562",
@@ -3316,7 +3316,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437561",
@@ -3361,7 +3361,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437560",
@@ -3406,7 +3406,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437559",
@@ -3451,7 +3451,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4243771",
@@ -3502,7 +3502,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437181",
@@ -3549,7 +3549,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4437180",
@@ -3596,7 +3596,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4255301",
@@ -3645,7 +3645,7 @@
     ],
     "benefits_count": 28,
     "start_date": "2027-02-07T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4436696",
@@ -3693,7 +3693,7 @@
     ],
     "benefits_count": 11,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4436254",
@@ -3729,7 +3729,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4436253",
@@ -3765,7 +3765,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4435735",
@@ -3811,7 +3811,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4435600",
@@ -3855,7 +3855,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4337860",
@@ -3900,7 +3900,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4337859",
@@ -3945,7 +3945,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4337858",
@@ -3990,7 +3990,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4337857",
@@ -4035,7 +4035,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4337856",
@@ -4080,7 +4080,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3973553",
@@ -4120,7 +4120,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4432138",
@@ -4167,7 +4167,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4432137",
@@ -4214,7 +4214,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4432059",
@@ -4272,7 +4272,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4432058",
@@ -4330,7 +4330,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4432057",
@@ -4388,7 +4388,7 @@
     ],
     "benefits_count": 29,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4226553",
@@ -4437,7 +4437,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4226552",
@@ -4486,7 +4486,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3675172",
@@ -4532,7 +4532,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3675171",
@@ -4578,7 +4578,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": "2026-06-30T22:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4431370",
@@ -4628,7 +4628,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4431369",
@@ -4678,7 +4678,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4431368",
@@ -4728,7 +4728,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4431367",
@@ -4778,7 +4778,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4431366",
@@ -4828,7 +4828,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4431365",
@@ -4878,7 +4878,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430843",
@@ -4933,7 +4933,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430842",
@@ -4988,7 +4988,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430841",
@@ -5043,7 +5043,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430840",
@@ -5098,7 +5098,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430839",
@@ -5153,7 +5153,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430833",
@@ -5208,7 +5208,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430832",
@@ -5263,7 +5263,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430831",
@@ -5318,7 +5318,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430830",
@@ -5373,7 +5373,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4430829",
@@ -5428,7 +5428,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4377516",
@@ -5476,7 +5476,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4377515",
@@ -5524,7 +5524,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4377514",
@@ -5572,7 +5572,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4318449",
@@ -5622,7 +5622,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4318448",
@@ -5672,7 +5672,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4318447",
@@ -5722,7 +5722,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4427150",
@@ -5771,7 +5771,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4427149",
@@ -5820,7 +5820,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4427148",
@@ -5869,7 +5869,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4427147",
@@ -5918,7 +5918,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4427146",
@@ -5967,7 +5967,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4426610",
@@ -6014,7 +6014,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4426609",
@@ -6061,7 +6061,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4317266",
@@ -6112,7 +6112,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4317265",
@@ -6163,7 +6163,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4317264",
@@ -6214,7 +6214,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4317263",
@@ -6265,7 +6265,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4317262",
@@ -6316,7 +6316,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4317261",
@@ -6367,7 +6367,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4426439",
@@ -6403,7 +6403,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4426438",
@@ -6439,7 +6439,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4426437",
@@ -6475,7 +6475,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4425760",
@@ -6523,7 +6523,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4425759",
@@ -6571,7 +6571,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4322353",
@@ -6614,7 +6614,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4322352",
@@ -6657,7 +6657,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4322351",
@@ -6700,7 +6700,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4293992",
@@ -6750,7 +6750,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4293991",
@@ -6800,7 +6800,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4319517",
@@ -6849,7 +6849,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4319516",
@@ -6898,7 +6898,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4319515",
@@ -6947,7 +6947,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370728",
@@ -6994,7 +6994,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370727",
@@ -7041,7 +7041,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370726",
@@ -7088,7 +7088,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370725",
@@ -7135,7 +7135,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370724",
@@ -7182,7 +7182,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4422939",
@@ -7231,7 +7231,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4422938",
@@ -7280,7 +7280,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4421437",
@@ -7322,7 +7322,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4219101",
@@ -7426,7 +7426,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4207050",
@@ -7488,7 +7488,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3560356",
@@ -7533,7 +7533,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3560355",
@@ -7578,7 +7578,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3560354",
@@ -7623,7 +7623,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4416079",
@@ -7672,7 +7672,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4416078",
@@ -7721,7 +7721,7 @@
     ],
     "benefits_count": 7,
     "start_date": "2027-01-03T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4414742",
@@ -7761,7 +7761,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:54+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4412910",
@@ -7812,7 +7812,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4303661",
@@ -7869,7 +7869,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4303660",
@@ -7926,7 +7926,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4304429",
@@ -8035,7 +8035,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4303880",
@@ -8087,7 +8087,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4302366",
@@ -8144,7 +8144,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4299676",
@@ -8197,7 +8197,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3460868",
@@ -8243,7 +8243,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3460867",
@@ -8289,7 +8289,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3460866",
@@ -8335,7 +8335,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370740",
@@ -8382,7 +8382,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370739",
@@ -8429,7 +8429,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370738",
@@ -8476,7 +8476,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370737",
@@ -8523,7 +8523,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4370736",
@@ -8570,7 +8570,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:2612768",
@@ -8621,7 +8621,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:2612767",
@@ -8672,7 +8672,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:2612766",
@@ -8723,7 +8723,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:2612765",
@@ -8774,7 +8774,7 @@
     ],
     "benefits_count": 8,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4316022",
@@ -8890,7 +8890,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4186101",
@@ -8940,7 +8940,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4186100",
@@ -8990,7 +8990,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4186099",
@@ -9040,7 +9040,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4186098",
@@ -9090,7 +9090,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4186097",
@@ -9140,7 +9140,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4073284",
@@ -9198,7 +9198,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4073283",
@@ -9256,7 +9256,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4073282",
@@ -9314,7 +9314,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4073281",
@@ -9372,7 +9372,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4073280",
@@ -9430,7 +9430,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4403154",
@@ -9480,7 +9480,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4166461",
@@ -9543,7 +9543,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4166460",
@@ -9606,7 +9606,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4166459",
@@ -9669,7 +9669,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4166458",
@@ -9732,7 +9732,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4166457",
@@ -9795,7 +9795,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4166456",
@@ -9858,7 +9858,7 @@
     ],
     "benefits_count": 25,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3268652",
@@ -9904,7 +9904,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3268651",
@@ -9950,7 +9950,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3268650",
@@ -9996,7 +9996,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4296899",
@@ -10035,7 +10035,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4400746",
@@ -10089,7 +10089,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4399982",
@@ -10146,7 +10146,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4399058",
@@ -10199,7 +10199,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4399057",
@@ -10252,7 +10252,7 @@
     ],
     "benefits_count": 10,
     "start_date": "2026-12-31T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4398653",
@@ -10312,7 +10312,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4398652",
@@ -10372,7 +10372,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4398651",
@@ -10432,7 +10432,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4398650",
@@ -10492,7 +10492,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4179046",
@@ -10536,7 +10536,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4179045",
@@ -10580,7 +10580,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4179044",
@@ -10624,7 +10624,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4319514",
@@ -10671,7 +10671,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4319513",
@@ -10718,7 +10718,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4319512",
@@ -10765,7 +10765,7 @@
     ],
     "benefits_count": 10,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4280490",
@@ -10820,7 +10820,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4280489",
@@ -10875,7 +10875,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4288809",
@@ -10933,7 +10933,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3039617",
@@ -10985,7 +10985,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3039616",
@@ -11037,7 +11037,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3039615",
@@ -11089,7 +11089,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3039614",
@@ -11141,7 +11141,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3039613",
@@ -11193,7 +11193,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3039612",
@@ -11245,7 +11245,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4179201",
@@ -11296,7 +11296,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4391100",
@@ -11342,49 +11342,7 @@
     ],
     "benefits_count": 37,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
-  },
-  {
-    "id": "wttj:4390898",
-    "title": "Stage de 6 mois, dès que possible : pilote d'agents IA, données de mode (AI Operations), télétravail",
-    "company": "LIVETREND",
-    "company_slug": "livetrend",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Stage",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "1000 EUR",
-    "experience_min_years": 0,
-    "published_at": "2026-11-19T09:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/livetrend/jobs/stage-de-6-mois-des-que-possible-pilote-d-agents-ia-donnees-de-mode-ai-operations-teletravail_paris?o=LIVET_dMZkdD7",
-    "source": "wttj"
-  },
-  {
-    "id": "wttj:4390897",
-    "title": "Stage de 6 mois, dès que possible : pilote d'agents IA, données de mode (AI Operations), télétravail",
-    "company": "LIVETREND",
-    "company_slug": "livetrend",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Stage",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "1000 EUR",
-    "experience_min_years": 0,
-    "published_at": "2026-11-19T09:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/livetrend/jobs/stage-de-6-mois-des-que-possible-pilote-d-agents-ia-donnees-de-mode-ai-operations-teletravail_paris?o=LIVET_dMZkdD7",
-    "source": "wttj"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4223236",
@@ -11441,49 +11399,7 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
-  },
-  {
-    "id": "wttj:4386215",
-    "title": "Stage de fin d'études, développeur Python, agents IA et données de mode (6 mois, à partir de janvier ou mars 2027)",
-    "company": "LIVETREND",
-    "company_slug": "livetrend",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Stage",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "1200 EUR",
-    "experience_min_years": 0,
-    "published_at": "2026-11-17T16:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/livetrend/jobs/stage-de-fin-d-etudes-developpeur-python-agents-ia-et-donnees-de-mode-6-mois-a-partir-de-fevrier-2027_paris?o=LIVET_bRNDX70",
-    "source": "wttj"
-  },
-  {
-    "id": "wttj:4386214",
-    "title": "Stage de fin d'études, développeur Python, agents IA et données de mode (6 mois, à partir de janvier ou mars 2027)",
-    "company": "LIVETREND",
-    "company_slug": "livetrend",
-    "city": "Paris",
-    "cities": [
-      "Paris"
-    ],
-    "department": "Paris",
-    "region": "Ile-de-France",
-    "contract": "Stage",
-    "remote": "full remote",
-    "category": "data",
-    "profession": null,
-    "salary": "1200 EUR",
-    "experience_min_years": 0,
-    "published_at": "2026-11-17T16:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/livetrend/jobs/stage-de-fin-d-etudes-developpeur-python-agents-ia-et-donnees-de-mode-6-mois-a-partir-de-fevrier-2027_paris?o=LIVET_bRNDX70",
-    "source": "wttj"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4385278",
@@ -11532,7 +11448,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4385277",
@@ -11581,7 +11497,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4385276",
@@ -11630,7 +11546,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4385275",
@@ -11679,7 +11595,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4384769",
@@ -11724,7 +11640,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4384768",
@@ -11769,7 +11685,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4384767",
@@ -11814,7 +11730,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:495541",
@@ -11865,7 +11781,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:495540",
@@ -11916,7 +11832,7 @@
     ],
     "benefits_count": 6,
     "start_date": "2027-01-10T23:00:00Z",
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4169849",
@@ -11963,7 +11879,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4169848",
@@ -12010,7 +11926,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4368317",
@@ -12054,7 +11970,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4379399",
@@ -12109,7 +12025,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4379398",
@@ -12164,7 +12080,7 @@
     ],
     "benefits_count": 18,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3905049",
@@ -12205,7 +12121,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3905048",
@@ -12246,7 +12162,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:3905047",
@@ -12287,7 +12203,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4378958",
@@ -12336,7 +12252,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4378957",
@@ -12385,7 +12301,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:1143849",
@@ -12432,7 +12348,7 @@
     ],
     "benefits_count": 7,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4378330",
@@ -12482,7 +12398,7 @@
     ],
     "benefits_count": 15,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:35+00:00"
   },
   {
     "id": "wttj:4043321",
@@ -12542,7 +12458,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4043320",
@@ -12602,7 +12518,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4043319",
@@ -12662,7 +12578,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4043318",
@@ -12722,7 +12638,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4043317",
@@ -12782,7 +12698,7 @@
     ],
     "benefits_count": 14,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3436463",
@@ -12830,7 +12746,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3436462",
@@ -12878,7 +12794,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3268631",
@@ -12925,7 +12841,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3268630",
@@ -12972,7 +12888,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3268629",
@@ -13019,7 +12935,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4371264",
@@ -13068,7 +12984,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4371263",
@@ -13117,7 +13033,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4370016",
@@ -13173,7 +13089,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4370015",
@@ -13229,7 +13145,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4370014",
@@ -13285,7 +13201,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4370013",
@@ -13341,7 +13257,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4370012",
@@ -13397,7 +13313,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4370011",
@@ -13453,52 +13369,7 @@
     ],
     "benefits_count": 16,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
-  },
-  {
-    "id": "wttj:4364248",
-    "title": "Analyste SOC",
-    "company": "Orange Cyberdefense",
-    "company_slug": "orange-cyberdefense",
-    "city": "Nanterre",
-    "cities": [
-      "Nanterre"
-    ],
-    "department": "Hauts-de-Seine",
-    "region": "Ile-de-France",
-    "contract": "CDI",
-    "remote": "full remote",
-    "category": "cybersecurite",
-    "profession": null,
-    "salary": "40000–50000 EUR",
-    "experience_min_years": 2,
-    "published_at": "2026-11-03T11:00:00.000+01:00",
-    "url": "https://www.welcometothejungle.com/fr/companies/orange-cyberdefense/jobs/analyste-soc_nanterre?o=OC_zY8Pzd0",
-    "source": "wttj",
-    "stack": [],
-    "soft_skills": [
-      "Connaissances en cybersécurité"
-    ],
-    "description": "Au sein de notre agence, vous intégrer les équipes Xtended SOC Nord en tant qu’Analyste Confirmé pour y renforcer le dispositif existant, apportant vos connaissances et votre expérience dans la réponse à incident. Vos missions seront :\nParticiper à la construction du service :\n- Prendre en main les solutions EDR, XDR et SIEM (administration et exploitation) ;\n- Éprouver et formaliser les processus d’exploitation du service ;\n- Contribuer à l’intégration de la Threat Intelligence aux solutions de détection ;\n- Accompagner les clients dans l’intégration de l’IA au sein de leurs processus de détection.\nExploiter le service :\n- Prendre en charge, qualifier et analyser les alertes de sécurité, puis notifier les clients ;\n- Évaluer l’impact des incidents, engager les premières actions de remédiation et escalader au CSIRT si nécessaire ;\n- Participer à la gestion des incidents majeurs et aux cellules de crise client ;\n- Orienter les équipes techniques clients sur les palliatifs et correctifs à mettre en oeuvre ;\n- Mener des recherches de compromission (Threat Hunting) sur bulletin World Watch ou vulnérabilité critique ;\n- Assurer une veille continue sur les menaces et vulnérabilités.\nContribuer à l’amélioration du service :\n- Maintenir les solutions de détection et améliorer leur qualité (règles, playbooks, IA, etc.) ;\n- Identifier des pistes d’enrichissement (outillage, veille, processus) ;\n- Rédiger et structurer les bases de connaissances et les procédures de traitement ;\n- Accompagner la montée en compétences des analystes juniors.",
-    "description_excerpt": "Au sein de notre agence, vous intégrer les équipes Xtended SOC Nord en tant qu’Analyste Confirmé pour y renforcer le dispositif existant, apportant vos connaissances et votre expérience dans la réponse à incident. Vos missions seront :\nParticiper à la construction du service :\n- Prendre en main les solutions EDR, XDR et SIEM…",
-    "profile_excerpt": "Vous êtes diplômé(e) d’un Bac+4/5 d’une école d’ingénieur ou d’une université dans le domaine de l’informatique, des systèmes d’information ou idéalement de la Cybersécurité.\nVous avez plus de 2 ans d’expérience dans les métiers de la supervision et la réponse à incident.\nVous…",
-    "experience": null,
-    "education_level": "bac_5",
-    "remote_detail": "full remote",
-    "apply_url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=8be7ad42-7d3b-465b-bac5-9ba3c55bbb21",
-    "ats": "external",
-    "logo": "https://cdn-images.welcometothejungle.com/ixVWqdhdmyTmFuOE00fIAEfqaptHDYmBEay1DxbF5sM/rs:auto:70/q:85/czM6Ly93dHRqLXByb2R1Y3Rpb24vdXBsb2Fkcy9vcmdhbml6YXRpb24vbG9nby81MjY5LzE2NjY4Ni81ZDQ0NDVhZS04YTdiLTQzYmYtODU4NS0yY2Q0YmU0ZWM0ZTAucG5n",
-    "benefits_preview": [
-      "Entre 1-2 jours de télétravail",
-      "Congés pour enfant malade",
-      "Compte épargne-temps (CET)",
-      "Plan de développement professionnel",
-      "Équipe dédiée à la Diversité & inclusivité",
-      "Prime de cooptation"
-    ],
-    "benefits_count": 37,
-    "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4364247",
@@ -13547,7 +13418,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4364246",
@@ -13596,7 +13467,7 @@
     ],
     "benefits_count": 3,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4364032",
@@ -13658,7 +13529,7 @@
     ],
     "benefits_count": 6,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4363744",
@@ -13704,7 +13575,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4363743",
@@ -13750,7 +13621,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3067550",
@@ -13789,7 +13660,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3067549",
@@ -13828,7 +13699,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3067548",
@@ -13867,7 +13738,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3067547",
@@ -13906,7 +13777,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3067546",
@@ -13945,7 +13816,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3067545",
@@ -13984,7 +13855,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3588428",
@@ -14030,7 +13901,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3588427",
@@ -14076,7 +13947,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3588426",
@@ -14122,7 +13993,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4331105",
@@ -14168,7 +14039,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4331104",
@@ -14229,7 +14100,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4331099",
@@ -14275,7 +14146,7 @@
     "benefits_preview": [],
     "benefits_count": null,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4029006",
@@ -14320,7 +14191,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4028989",
@@ -14363,7 +14234,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4029004",
@@ -14406,7 +14277,7 @@
     ],
     "benefits_count": 21,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4249842",
@@ -14445,7 +14316,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4249841",
@@ -14484,7 +14355,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4249840",
@@ -14523,7 +14394,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4249839",
@@ -14562,7 +14433,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4249838",
@@ -14601,7 +14472,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:4249837",
@@ -14640,7 +14511,7 @@
     ],
     "benefits_count": 20,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   },
   {
     "id": "wttj:3800828",
@@ -14693,6 +14564,6 @@
     ],
     "benefits_count": 9,
     "start_date": null,
-    "enriched_at": "2027-01-01T13:42:55+00:00"
+    "enriched_at": "2027-01-02T12:18:36+00:00"
   }
 ]

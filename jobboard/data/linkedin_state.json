@@ -1,11 +1,11 @@
 {
-  "last_generated_date": "2027-01-01",
+  "last_generated_date": "2027-01-02",
   "bucket_last_used": {
     "eng-13": "2026-12-29",
     "eng-06": "2026-12-28",
     "eng-83": "2026-12-31",
     "eng-84": "2026-11-17",
-    "eng-paca": "2026-12-25",
+    "eng-paca": "2027-01-02",
     "data-13": "2027-01-01",
     "data-06": "2026-12-14",
     "data-83": "2026-12-22",
@@ -20,11 +20,6 @@
     "product-06": "2026-12-19"
   },
   "recent_slugs": {
-    "b-hive-ingenieur-electronique-rf-hyperfrequence-0f5539": "2026-12-18",
-    "greenerwave-hardware-engineer-f-m-internship-96cdb9": "2026-12-18",
-    "greenerwave-ingenieur-hardware-f-h-stage-206e39": "2026-12-18",
-    "cs-developpeur-se-back-java-transport-aix-en-provence-1abb19": "2026-12-18",
-    "cs-ingenieur-e-developpement-evolution-des-logiciels-dun-recepteur-gns-1f9730": "2026-12-18",
     "septeo-graphiste-brand-motion-designer-f-h-ecbe6a": "2026-12-19",
     "thales-product-owner-batiments-de-surface-f-h-3bf055": "2026-12-19",
     "exalt-product-designer-h-f-exalt-azur-64063f": "2026-12-19",
@@ -93,7 +88,12 @@
     "eurofins-chef-de-projet-it-ia-business-analyst-be2b91": "2027-01-01",
     "eurofins-it-ai-project-manager-business-analyst-9cabfe": "2027-01-01",
     "capgemini-ingenieur-ingenieure-physical-ai-ca3470": "2027-01-01",
-    "roads-ai-product-engineer-freelance-3c371e": "2027-01-01"
+    "roads-ai-product-engineer-freelance-3c371e": "2027-01-01",
+    "atos-tech-lead-java-h-f-27d710": "2027-01-02",
+    "naval-group-fr-developpeur-cpp-et-csharp-simulateurs-h-f-930fb4": "2027-01-02",
+    "sopra-steria-developpeur-euse-experimente-e-java-angular-toulon-cb2ece": "2027-01-02",
+    "naval-group-fr-developpeur-logiciel-h-f-32eccc": "2027-01-02",
+    "thales-senior-software-engineer-ingenieur-senior-en-developpement-de-l-cffbd6": "2027-01-02"
   },
   "last_published_date": "2027-01-01"
 }
